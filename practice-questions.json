@@ -823,5 +823,280 @@
       }
     ],
     "checkedAt": "2026-11-28"
+  },
+  {
+    "id": "practice-0016",
+    "kind": "practice",
+    "number": 16,
+    "domain": "技術",
+    "topic": "分解限界の計算",
+    "title": "分解限界の計算",
+    "prompt": "適切に調整した光学顕微鏡で、分解できる最小距離rを r＝0.61×波長λ／開口数NA として計算します。λ＝500 nm、NA＝1.00の場合、rに最も近い値を1つ選んでください。",
+    "options": [
+      "0.0305 µm",
+      "0.305 µm",
+      "0.610 µm",
+      "3.05 µm",
+      "30.5 µm"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      2
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "500 nmは0.500 µmなので、r＝0.61×0.500／1.00＝0.305 µmです。これは提示された式で求める理論上の最小距離であり、照明の調整や標本のコントラストによって実際の分解能は低下します。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "単位換算後の値をさらに10分の1にしています。"
+      },
+      {
+        "label": "2",
+        "text": "nmからµmへ換算して式に代入した値です。"
+      },
+      {
+        "label": "3",
+        "text": "0.61という係数だけでなく、波長0.500 µmを掛ける必要があります。"
+      },
+      {
+        "label": "4",
+        "text": "計算値の10倍です。"
+      },
+      {
+        "label": "5",
+        "text": "計算値の100倍です。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nikon MicroscopyU・Resolution",
+        "url": "https://www.microscopyu.com/microscopy-basics/resolution",
+        "locator": "Formula 2、Formula 3後の説明およびTable 1後の段落を本文確認。光学系を適切に調整した理論値を扱い、実標本での達成値は保証しない。",
+        "kind": "メーカー光学教育資料（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-11-29"
+  },
+  {
+    "id": "practice-0017",
+    "kind": "practice",
+    "number": 17,
+    "domain": "技術",
+    "topic": "被写界深度と開口数",
+    "title": "被写界深度と開口数",
+    "prompt": "被写界深度の波動光学項を d＝λn／NA² とします。波長λと媒質の屈折率nを一定にしてNAを0.40から0.80へ変えたとき、この項は元の何倍になりますか。1つ選んでください。",
+    "options": [
+      "4倍",
+      "2倍",
+      "1倍",
+      "1/2倍",
+      "1/4倍"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      5
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "NAを2倍にすると、分母のNA²は4倍となり、この項は1/4になります。高NAでは標本の厚さ方向に同時に合焦する範囲が狭くなることを理解する計算です。総被写界深度には別の項もあるため、その全体が常に厳密に1/4になるとは限りません。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "分母が増えるので、深度が増加する方向ではありません。"
+      },
+      {
+        "label": "2",
+        "text": "NAと深度が比例するとした誤りです。"
+      },
+      {
+        "label": "3",
+        "text": "NAを変えると波動光学項も変化します。"
+      },
+      {
+        "label": "4",
+        "text": "NAの二乗ではなく一次に反比例させた値です。"
+      },
+      {
+        "label": "5",
+        "text": "1／2²＝1/4となります。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Nikon MicroscopyU・Depth of Field and Depth of Focus",
+        "url": "https://www.microscopyu.com/microscopy-basics/depth-of-field-and-depth-of-focus",
+        "locator": "冒頭の物体側と像側の区別、Formula 1直後のNA二乗に関する段落を確認。波動光学項のみの比較で、総被写界深度の実測値ではない。",
+        "kind": "メーカー光学教育資料（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-11-29"
+  },
+  {
+    "id": "practice-0018",
+    "kind": "practice",
+    "number": 18,
+    "domain": "呼吸器",
+    "topic": "気管の粘液線毛輸送",
+    "title": "気管の粘液線毛輸送",
+    "prompt": "正常気管で、吸入された粒子の排出に関わる上皮の働きとして適切な組合せを1つ選んでください。",
+    "options": [
+      "粘液が粒子を捕捉し、線毛が咽頭側へ運ぶ。",
+      "粘液が粒子を捕捉し、線毛が肺胞側へ運ぶ。",
+      "線毛が粘液を分泌し、杯細胞が粒子を咽頭側へ運ぶ。",
+      "杯細胞が線毛を形成し、漿液腺が粒子を肺胞側へ運ぶ。",
+      "粘液が粒子を溶かし、軟骨が上皮表面を咽頭側へ移動する。"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      1
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "気管の杯細胞や粘液腺由来の粘液は粒子を捕捉し、線毛運動はその粘液を咽頭方向へ輸送します。分泌と輸送は異なる働きです。気道の防御を理解する際には、粘液の産生部位と輸送方向を組み合わせて覚えます。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "捕捉と輸送の役割・方向が一致します。"
+      },
+      {
+        "label": "2",
+        "text": "線毛輸送の方向が逆です。"
+      },
+      {
+        "label": "3",
+        "text": "粘液分泌と線毛運動の担当を取り違えています。"
+      },
+      {
+        "label": "4",
+        "text": "杯細胞は粘液分泌を担い、この輸送の説明にはなりません。"
+      },
+      {
+        "label": "5",
+        "text": "粘液の粒子捕捉と線毛輸送の仕組みに一致しません。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Leeds・Conducting portion",
+        "url": "https://histology.leeds.ac.uk/home/respiratory/conducting/",
+        "locator": "Mucosa and sub-mucosa of Tracheaの本文を確認。正常気管の粘液捕捉・線毛輸送を対象とし、病変の診断基準は扱わない。",
+        "kind": "大学教育教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-11-29"
+  },
+  {
+    "id": "practice-0019",
+    "kind": "practice",
+    "number": 19,
+    "domain": "呼吸器",
+    "topic": "終末細気管支の位置づけ",
+    "title": "終末細気管支の位置づけ",
+    "prompt": "正常の呼吸器を中枢から末梢へたどったとき、伝導部の最後に位置し、その先が呼吸細気管支へ続く構造を1つ選んでください。",
+    "options": [
+      "気管",
+      "主気管支",
+      "終末細気管支",
+      "呼吸細気管支",
+      "肺胞"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      3
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "終末細気管支は空気を運ぶ伝導部の末端です。その先に呼吸細気管支が続き、最終的に肺胞へつながります。細気管支では軟骨や腺を欠く点も、より中枢側の気道との区別に役立ちます。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "伝導部ですが、末端ではありません。"
+      },
+      {
+        "label": "2",
+        "text": "気管から分岐する中枢側の気道です。"
+      },
+      {
+        "label": "3",
+        "text": "伝導部の末端にあたり、その先が呼吸細気管支です。"
+      },
+      {
+        "label": "4",
+        "text": "終末細気管支の先に続く構造です。"
+      },
+      {
+        "label": "5",
+        "text": "終末細気管支より末梢に位置します。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Leeds・Conducting portion",
+        "url": "https://histology.leeds.ac.uk/home/respiratory/conducting/",
+        "locator": "冒頭のterminal bronchiolesとrespiratory bronchiolesの順序、Bronchioles節の軟骨・腺の欠如を本文確認。正常組織の構造についての確認。",
+        "kind": "大学教育教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-11-29"
+  },
+  {
+    "id": "practice-0020",
+    "kind": "practice",
+    "number": 20,
+    "domain": "婦人科",
+    "topic": "子宮頸部の正常上皮",
+    "title": "子宮頸部の正常上皮",
+    "prompt": "正常子宮頸部の基本的な上皮構成として、頸管側と腟側の組合せが適切なものを1つ選んでください。",
+    "options": [
+      "頸管側：重層扁平上皮／腟側：単層円柱上皮",
+      "頸管側：尿路上皮／腟側：非角化重層扁平上皮",
+      "頸管側：単層円柱上皮／腟側：尿路上皮",
+      "頸管側：単層円柱上皮／腟側：非角化重層扁平上皮",
+      "頸管側：単層扁平上皮／腟側：角化重層扁平上皮"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      4
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "頸管側は単層円柱上皮、腟に近い側は非角化重層扁平上皮が基本です。両者の境界が扁平円柱上皮接合部です。ここでは正常上皮の種類を確認しており、化生を含む個々の標本での境界位置を固定するものではありません。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "頸管側と腟側の基本構成が逆です。"
+      },
+      {
+        "label": "2",
+        "text": "頸管側の基本は単層円柱上皮です。"
+      },
+      {
+        "label": "3",
+        "text": "腟側の基本は非角化重層扁平上皮です。"
+      },
+      {
+        "label": "4",
+        "text": "正常の基本構成に一致します。"
+      },
+      {
+        "label": "5",
+        "text": "頸管側は単層円柱上皮で、腟側の重層扁平上皮には通常角化を認めません。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Duke University・Female reproductive system",
+        "url": "https://pathology.oit.duke.edu/PATHOL725/female/female-annotated.html",
+        "locator": "Specimen No.20 Cervixの本文を確認。頸管側の単層円柱上皮、腟側の非角化重層扁平上皮を対象とする。移行帯の位置や細胞診診断基準は扱わない。",
+        "kind": "大学教育教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-11-29"
   }
 ]
