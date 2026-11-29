@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -4620,6 +4620,281 @@
         }
       ],
       "checkedAt": "2026-11-29"
+    },
+    {
+      "id": "practice-0021",
+      "kind": "practice",
+      "number": 21,
+      "domain": "総論",
+      "topic": "アポトーシス小体の形成",
+      "title": "アポトーシス小体の形成",
+      "prompt": "細胞死の経過で、細胞が縮小し、核のクロマチンが凝集した後、細胞成分が膜に包まれた小片に分かれて貪食されました。この経過に最も合う現象を1つ選んでください。",
+      "options": [
+        "可逆的な細胞腫脹",
+        "生理的な細胞分裂",
+        "アポトーシス",
+        "細胞肥大",
+        "壊死に伴う細胞内容の無秩序な流出"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "細胞縮小、クロマチン凝集、膜に包まれたアポトーシス小体の形成はアポトーシスの典型的な経過です。小体が貪食・除去される点も特徴で、膜破綻による内容の流出を主体とする壊死とは区別します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "腫脹の回復ではなく、細胞が小体に分かれ除去されています。"
+        },
+        {
+          "label": "2",
+          "text": "増殖して娘細胞を作る経過ではありません。"
+        },
+        {
+          "label": "3",
+          "text": "縮小・凝集・小体形成という組合せが一致します。"
+        },
+        {
+          "label": "4",
+          "text": "細胞サイズが増す現象ではありません。"
+        },
+        {
+          "label": "5",
+          "text": "設問では内容が膜に包まれて処理されています。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Edinburgh・Apoptosis",
+          "url": "https://pathologia.ed.ac.uk/topic/apoptosis/",
+          "locator": "Part 1およびPart 6のCytoplasmic changes、Nuclear changesを確認。典型的形態を扱い、形態だけによる分子機序の確定は意図しない。",
+          "kind": "大学教育教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "practice-0022",
+      "kind": "practice",
+      "number": 22,
+      "domain": "総論",
+      "topic": "アポトーシスの開始経路",
+      "title": "アポトーシスの開始経路",
+      "prompt": "アポトーシスの代表的な開始経路について、ミトコンドリアからのシトクロムc放出に続く開始カスパーゼと、Fasを介した経路の開始カスパーゼの組合せを1つ選んでください。",
+      "options": [
+        "前者：8／後者：9",
+        "前者：9／後者：8",
+        "前者：3／後者：3",
+        "前者：8／後者：8",
+        "前者：9／後者：9"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "教材で示される代表的経路では、ミトコンドリア経路はカスパーゼ9、Fasなどの受容体経路はカスパーゼ8の活性化につながります。両経路は実行カスパーゼへ合流します。経路間の相互作用もあり、完全に独立した仕組みという意味ではありません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "代表的な対応が逆です。"
+        },
+        {
+          "label": "2",
+          "text": "ミトコンドリア側9、受容体側8が一致します。"
+        },
+        {
+          "label": "3",
+          "text": "3は代表的な実行カスパーゼで、求める開始側の組合せではありません。"
+        },
+        {
+          "label": "4",
+          "text": "ミトコンドリア側が9です。"
+        },
+        {
+          "label": "5",
+          "text": "Fas側が8です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Edinburgh・Apoptosis",
+          "url": "https://pathologia.ed.ac.uk/topic/apoptosis/",
+          "locator": "Part 4 Mitochondrial pathway / Extrinsic pathway、Part 5の開始・実行カスパーゼを本文確認。代表経路に限定し、全カスパーゼの分類は扱わない。",
+          "kind": "大学教育教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "practice-0023",
+      "kind": "practice",
+      "number": 23,
+      "domain": "婦人科",
+      "topic": "子宮内膜の分泌初期像",
+      "title": "子宮内膜の分泌初期像",
+      "prompt": "正常月経周期に伴う子宮内膜の変化を学習しています。腺上皮の基底側にグリコーゲンが目立つ像は、次のどれを支持しますか。1つ選んでください。",
+      "options": [
+        "頸部の扁平上皮への置換",
+        "増殖期に特徴的な直線状腺のみの像",
+        "卵巣表面上皮の像",
+        "分泌初期の子宮内膜",
+        "腟の重層扁平上皮の像"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "分泌初期の内膜では腺上皮の基底側にグリコーゲンが目立ちます。増殖期の比較的直線状の腺との違いを理解する学習項目です。ここでは正常周期像の手掛かりを問うもので、単一所見だけで周期日や疾患を確定するものではありません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "子宮内膜腺の周期変化を説明しません。"
+        },
+        {
+          "label": "2",
+          "text": "基底側グリコーゲンが目立つ分泌初期像との区別が必要です。"
+        },
+        {
+          "label": "3",
+          "text": "設問の対象は子宮内膜腺です。"
+        },
+        {
+          "label": "4",
+          "text": "分泌初期の手掛かりです。"
+        },
+        {
+          "label": "5",
+          "text": "腟上皮ではなく子宮内膜腺の所見です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Duke University・Female Reproductive System",
+          "url": "https://histology.oit.duke.edu/NormalBody/FemaleRepro/FemaleRepro.html",
+          "locator": "II. UTERUS：Webslide 0305_Iの基底側グリコーゲンと0066_I / 0041_Iの増殖期腺を本文確認。ヒト0305_Iを正答の根拠とし、周期日の数値指定はしない。",
+          "kind": "大学教育教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "practice-0024",
+      "kind": "practice",
+      "number": 24,
+      "domain": "婦人科",
+      "topic": "卵管上皮の細胞構成",
+      "title": "卵管上皮の細胞構成",
+      "prompt": "正常卵管の粘膜上皮について、大学の組織学教材で区別される2種類の細胞の組合せを1つ選んでください。",
+      "options": [
+        "線毛細胞と分泌細胞",
+        "尿路上皮細胞と筋上皮細胞",
+        "角化細胞と色素細胞",
+        "合胞体栄養膜細胞と細胞性栄養膜細胞",
+        "杯細胞とパネート細胞"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "正常卵管上皮では線毛細胞と分泌細胞を区別します。粘膜にひだが多いことと併せて卵管の正常構造を学びます。線毛を持つ細胞が存在すること自体を病的所見と考えないことが重要です。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "教材が示す正常卵管上皮の組合せです。"
+        },
+        {
+          "label": "2",
+          "text": "卵管上皮の2種類の説明ではありません。"
+        },
+        {
+          "label": "3",
+          "text": "この組合せで卵管上皮を構成するとは説明されていません。"
+        },
+        {
+          "label": "4",
+          "text": "胎盤の栄養膜に関する組合せです。"
+        },
+        {
+          "label": "5",
+          "text": "卵管の線毛細胞・分泌細胞という区別に一致しません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Duke University・Female Reproductive System",
+          "url": "https://histology.oit.duke.edu/NormalBody/FemaleRepro/FemaleRepro.html",
+          "locator": "I. OVARY and OVIDUCT：Webslide 198のciliated / secretory (peg) cellsを確認。VI. PLACENTAの2種類の栄養膜を誤答4との区別に確認。画像は転載しない。",
+          "kind": "大学教育教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "practice-0025",
+      "kind": "practice",
+      "number": 25,
+      "domain": "技術",
+      "topic": "Ki67陽性率の分母",
+      "title": "Ki67陽性率の分母",
+      "prompt": "乳癌組織の浸潤癌細胞を対象に、重み付けをしないKi67陽性率の計算を練習します。評価した浸潤癌細胞核は計200個、そのうち陽性は40個でした。別に見えた非腫瘍細胞核100個を除外すると、陽性率はいくつですか。1つ選んでください。",
+      "options": [
+        "約13.3％",
+        "25％",
+        "40％",
+        "80％",
+        "20％"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "分母は評価した浸潤癌細胞核200個、分子はその陽性核40個なので、40÷200×100＝20％です。非腫瘍細胞は分母に加えません。単純な計算演習であり、検体全体の領域選択、重み付け法、治療判断の閾値を示す問題ではありません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "非腫瘍細胞100個まで分母に加えた値です。"
+        },
+        {
+          "label": "2",
+          "text": "陽性40個を陰性160個で割った値で、分母が異なります。"
+        },
+        {
+          "label": "3",
+          "text": "陽性核の個数をそのまま百分率にしています。"
+        },
+        {
+          "label": "4",
+          "text": "陰性核160個の割合です。"
+        },
+        {
+          "label": "5",
+          "text": "陽性核40個を全評価腫瘍核200個で割ります。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "International Ki67 Working Group・Whole section scoring protocol",
+          "url": "https://www.ki67inbreastcancerwg.org/wp-content/uploads/2018/12/Ki67-Phase-3b-WS-protocol-v1.pdf",
+          "locator": "2018-11-29版PDF1ページStep 1の評価対象、4ページStep 3の腫瘍核計数、5ページStep 4のunweighted式を本文確認。架空の計数値による計算演習に限定。",
+          "kind": "国際ワーキンググループ手順書（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-11-30"
     }
   ]
 }
