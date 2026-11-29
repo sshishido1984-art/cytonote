@@ -22,12 +22,12 @@
     <div class="side-footer">非公式の学習支援アプリ<br>一次試験の筆記分野に対応</div>
   </aside>
   <div class="workspace">
-    <header class="topbar"><div><span class="topbar-kicker">LEARNING SPACE</span><span id="page-label">学習ホーム</span></div><span class="private-note"><i></i>この端末に学習記録を保存</span></header>
+    <header class="topbar"><div><span class="topbar-kicker">LEARNING SPACE</span><span id="page-label">学習ホーム</span></div><button class="button secondary" data-action="settings" id="account-status">ログイン・学習データ</button></header>
     <main id="main" tabindex="-1"><div class="empty"><h1>学習ノートを開いています</h1><p>教材データを読み込んでいます。</p></div></main>
     <footer class="footer">CytoNote <span>根拠をたどり、知識を積み重ねる。</span><a href="#sources">教材・解答について</a></footer>
   </div>
   <div id="toast" role="status" aria-live="polite"></div>
-  <dialog id="settings"><div class="dialog-head"><h2>学習データ</h2><button data-action="close-settings" class="icon-button" aria-label="閉じる">×</button></div><p>回答履歴・メモは、この端末のこのブラウザに保存します。端末間の同期はありません。ブラウザのデータを消す前に、バックアップを保存してください。</p><div class="settings-actions"><button class="button primary" data-action="export">バックアップを書き出す</button><label class="button secondary">バックアップを読み込む<input id="import-file" type="file" accept="application/json,.json" hidden></label></div><p class="small">読み込み前に確認します。現在の履歴を自動で上書きすることはありません。</p><div id="import-preview"></div><hr><h3>教材について</h3><p class="small">学会の公式過去問PDFを参照する学習形式です。採点には出典を調査した独自解答を使用し、学会の公式正答とは区別しています。問題本文はこのアプリへ転載していません。</p><button class="button quiet" data-action="close-settings">学習に戻る</button></dialog>
+  <dialog id="settings"><div class="dialog-head"><h2>学習データ</h2><button data-action="close-settings" class="icon-button" aria-label="閉じる">×</button></div><h3>アカウント</h3><section id="account-panel"><p>ログイン機能を読み込み中です。</p></section><hr><p id="storage-description">記録の保存先を確認しています。</p><div class="settings-actions"><button class="button primary" data-action="export">バックアップを書き出す</button><label class="button secondary">バックアップを読み込む<input id="import-file" type="file" accept="application/json,.json" hidden></label></div><p class="small">読み込み前に確認します。現在の履歴を自動で上書きすることはありません。</p><div id="import-preview"></div><hr><h3>教材について</h3><p class="small">学会の公式過去問PDFを参照する学習形式です。採点には出典を調査した独自解答を使用し、学会の公式正答とは区別しています。問題本文はこのアプリへ転載していません。</p><button class="button quiet" data-action="close-settings">学習に戻る</button></dialog>
   <noscript>このアプリを利用するには、ブラウザのJavaScriptを有効にしてください。</noscript>
   <script type="module" src="./app.mjs"></script>
 </body>
