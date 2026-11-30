@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -4895,6 +4895,281 @@
         }
       ],
       "checkedAt": "2026-11-30"
+    },
+    {
+      "id": "practice-0026",
+      "kind": "practice",
+      "number": 26,
+      "domain": "呼吸器",
+      "topic": "I型肺胞上皮の形態と機能",
+      "title": "I型肺胞上皮の形態と機能",
+      "prompt": "正常肺胞の構造を復習しています。I型肺胞上皮細胞について、形態と機能の対応が適切なものを1つ選んでください。",
+      "options": [
+        "厚い多層構造を作り、気体の拡散距離を増やす。",
+        "広く扁平な細胞として、気体が通過する薄い障壁を構成する。",
+        "C字形の軟骨を作り、肺胞内腔を支える。",
+        "線毛を密生させ、肺胞から粘液を運ぶ。",
+        "肺胞面を角化層で覆い、水分の蒸発を防ぐ。"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "I型肺胞上皮は薄く広がる形態により、ガス拡散に適した薄い障壁を構成します。肺胞面の被覆面積と細胞数の割合は区別します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "多層化して拡散距離を増やす説明は、薄い上皮という特徴と逆です。"
+        },
+        {
+          "label": "2",
+          "text": "扁平な形態と拡散障壁としての役割が対応します。"
+        },
+        {
+          "label": "3",
+          "text": "肺胞上皮の機能を気管の支持構造に置き換えています。"
+        },
+        {
+          "label": "4",
+          "text": "肺胞の薄い上皮を気道の線毛上皮と混同しています。"
+        },
+        {
+          "label": "5",
+          "text": "正常肺胞の上皮は角化による被覆ではありません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Leeds・Alveoli",
+          "url": "https://histology.leeds.ac.uk/home/respiratory/alveoli/",
+          "locator": "The epithelium of the alveoli のtype I pneumocytesの説明を本文確認。薄い拡散障壁のみを採用。末尾の拡散経路の記載には不整合があり採用しない。",
+          "kind": "大学教育教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "practice-0027",
+      "kind": "practice",
+      "number": 27,
+      "domain": "呼吸器",
+      "topic": "細気管支の壁構造",
+      "title": "細気管支の壁構造",
+      "prompt": "正常の気道断面を分類しています。細気管支の壁構造として適切な組合せを1つ選んでください。",
+      "options": [
+        "軟骨あり・腺あり・平滑筋なし。",
+        "軟骨あり・腺なし・平滑筋なし。",
+        "軟骨なし・腺あり・平滑筋なし。",
+        "軟骨なし・腺なし・平滑筋あり。",
+        "軟骨なし・腺なし・平滑筋なし。"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "細気管支には軟骨と腺がなく、壁に平滑筋が存在します。気道の分類では内腔の大きさだけでなく、壁の構成要素を組み合わせて観察します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "軟骨・腺を伴う点と平滑筋を欠く点が合いません。"
+        },
+        {
+          "label": "2",
+          "text": "軟骨を伴い平滑筋を欠くという組合せが合いません。"
+        },
+        {
+          "label": "3",
+          "text": "腺を伴い平滑筋を欠くという組合せが合いません。"
+        },
+        {
+          "label": "4",
+          "text": "軟骨・腺の欠如と平滑筋の存在が対応します。"
+        },
+        {
+          "label": "5",
+          "text": "平滑筋まで欠如するとした点が誤りです。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Leeds・Conducting portion",
+          "url": "https://histology.leeds.ac.uk/home/respiratory/conducting/",
+          "locator": "Bronchioles と Terminal Bronchioles の軟骨・腺・平滑筋の記述を本文確認。杯細胞や線毛の分布の一般化は対象外。",
+          "kind": "大学教育教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "practice-0028",
+      "kind": "practice",
+      "number": 28,
+      "domain": "技術",
+      "topic": "油浸と屈折率",
+      "title": "油浸と屈折率",
+      "prompt": "油浸用対物レンズを指定の油で使用する理由を考えます。カバーガラスと対物レンズの間の媒質について、最も適切な説明を1つ選んでください。",
+      "options": [
+        "油の色が核を追加染色するため。",
+        "油を入れると接眼レンズの倍率だけが上がるため。",
+        "ガラスに近い屈折率の媒質により、広い角度の光を対物レンズに取り込めるため。",
+        "油を入れると光の回折が完全に消えるため。",
+        "油の粘度だけで開口数が決まるため。"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "油浸は媒質の屈折率を利用します。開口数はNA=n sinθで表され、指定の油と対応するレンズ設計により集光と分解能を改善します。倍率の変更や追加染色ではありません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "浸油の目的は核の染色ではありません。"
+        },
+        {
+          "label": "2",
+          "text": "接眼倍率を変更する操作ではありません。"
+        },
+        {
+          "label": "3",
+          "text": "屈折率と光の取り込みを対応させています。"
+        },
+        {
+          "label": "4",
+          "text": "油浸でも回折による限界は残ります。"
+        },
+        {
+          "label": "5",
+          "text": "開口数の式に関わるのは屈折率と開口角で、粘度だけでは決まりません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nikon MicroscopyU・Immersion Oil and Refractive Index",
+          "url": "https://www.microscopyu.com/tutorials/immersion",
+          "locator": "Formula 1 - Numerical Aperture と油・カバーガラスの屈折率の段落を本文確認。指定油に対応した対物レンズの原理に限定。",
+          "kind": "メーカー光学技術資料（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "practice-0029",
+      "kind": "practice",
+      "number": 29,
+      "domain": "総論",
+      "topic": "ミトコンドリア内膜のひだ",
+      "title": "ミトコンドリア内膜のひだ",
+      "prompt": "電子顕微鏡で、二重膜に囲まれ、内側の膜が多数のひだを形成する細胞小器官を認めました。ATP供給に関わるこの小器官のひだの名称を1つ選んでください。",
+      "options": [
+        "クリステ。",
+        "粗面小胞体。",
+        "ゴルジ装置。",
+        "リソソーム。",
+        "分泌小胞。"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "ミトコンドリア内膜のひだをクリステと呼びます。小器官全体の名称と、その内部構造の名称を区別します。 二重膜と内膜のひだを一緒に捉えることが、形態を見分ける手掛かりになります。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "内膜が折れ込んだ構造の名称です。"
+        },
+        {
+          "label": "2",
+          "text": "粗面小胞体は別の小器官で、内膜のひだの名称ではありません。"
+        },
+        {
+          "label": "3",
+          "text": "ゴルジ装置は別の膜系です。"
+        },
+        {
+          "label": "4",
+          "text": "リソソームは分解に関わる別の小器官です。"
+        },
+        {
+          "label": "5",
+          "text": "分泌小胞はクリステの別名ではありません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Leeds・Organelles",
+          "url": "https://histology.leeds.ac.uk/home/cell/cell_organelles/",
+          "locator": "Mitochondrium の二重膜・cristae・ATP、および各小器官の説明を本文確認。電子顕微鏡の画像自体は転載しない。",
+          "kind": "大学教育教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "practice-0030",
+      "kind": "practice",
+      "number": 30,
+      "domain": "総論",
+      "topic": "リソソーム内の環境",
+      "title": "リソソーム内の環境",
+      "prompt": "取り込まれた物質や不要になった細胞小器官の分解を学習しています。リソソームの説明として適切なものを1つ選んでください。",
+      "options": [
+        "内部を強いアルカリ性にして酸性加水分解酵素を働かせる。",
+        "酵素を使わず、膜の圧力だけで内容物を分解する。",
+        "分泌蛋白質の翻訳を主に担う。",
+        "細胞内の小器官の分解には関与しない。",
+        "酸性の内部環境で加水分解酵素が働く。"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "リソソームは酸性の環境で働く加水分解酵素を含み、取り込んだ物質や不要な小器官の分解に関与します。蛋白質の合成と分解を区別します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "酸性加水分解酵素に適する環境を逆に説明しています。"
+        },
+        {
+          "label": "2",
+          "text": "酵素による分解を無視しています。"
+        },
+        {
+          "label": "3",
+          "text": "分泌蛋白質の合成は粗面小胞体に付着するリボソームに関わる働きです。"
+        },
+        {
+          "label": "4",
+          "text": "オートファジーで運ばれる小器官の分解にも関与します。"
+        },
+        {
+          "label": "5",
+          "text": "内部の酸性環境と酵素の働きが対応します。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Leeds・Organelles",
+          "url": "https://histology.leeds.ac.uk/home/cell/cell_organelles/",
+          "locator": "Lysosomes の酸性pH・酸性加水分解酵素・autophagy、rERの蛋白合成を本文確認。酵素の種類数や蓄積病の詳細は扱わない。",
+          "kind": "大学教育教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-01"
     }
   ]
 }
