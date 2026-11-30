@@ -2,11 +2,11 @@
 
 Supabaseは使用しません。Cloudflare Workersが学習画面・認証処理を提供し、D1にユーザーと学習記録を保存します。認証はBetter AuthとGoogle OAuth。独自ドメインなしのworkers.devで利用できます。
 
-既存GitHub Pagesは残します。Cookieを安全に使うため、ログイン後はCloudflare版の同じドメイン内で学習します。GitHub Pagesに残る端末記録はバックアップを書き出して移行先へ読み込めます。公開問題101問のID・内容は不変です。
+既存GitHub Pagesは残します。Cookieを安全に使うため、ログイン後はCloudflare版の同じドメイン内で学習します。GitHub Pagesに残る端末記録はバックアップを書き出して移行先へ読み込めます。既存問題のID・内容と学習履歴を維持します。
 
 ## 初回接続
 
-1. `npx wrangler login` で利用するCloudflareアカウントを承認。
+1. `npx wrangler login --device --browser=false --scopes account:read user:read workers:write workers_scripts:write d1:write --use-keyring` で利用するCloudflareアカウントを承認。Workerの公開には `workers_scripts:write` も必要。表示された確認用コードをCloudflareの認証ページに入力します。
 2. `npx wrangler d1 create cytonote` でDBを作成。既存の同名DBがある場合は先に調査し、無断で置換しない。返されたIDを `cloudflare/wrangler.jsonc` の database_id に設定。
 3. `npm run cloudflare:deploy` で初回公開。認証設定が揃うまではログインは準備中のまま。返された `https://cytonote.<account>.workers.dev` を同ファイルのAPP_ORIGINに設定。
 4. Google Cloud ConsoleでOAuthクライアント（ウェブアプリケーション）を作成。リダイレクトURIは `https://cytonote.<account>.workers.dev/api/auth/callback/google`。同意画面・公開状態・テストユーザーを確認。必要なスコープはユーザー識別用（openid/email/profile）のみ。
@@ -44,3 +44,14 @@ A/Bの別アカウントで記録が分離すること、同じAの別端末で�
 - Cloudflareの無料枠を超える利用や有料プランへの変更は別途判断し、自動では申し込みません。
 
 参考：[D1](https://developers.cloudflare.com/d1/)、[Google認証](https://better-auth.com/docs/authentication/google)、[セッション管理](https://better-auth.com/docs/concepts/session-management)
+
+## 接続状況（2026-12-01）
+
+- Cloudflare Worker: https://cytonote.cyto-note.workers.dev （配置完了）
+- D1作成・認証/学習記録の2マイグレーション適用済み。
+- APP_ORIGIN設定済み。BETTER_AUTH_SECRETはCloudflareの秘密値として登録済み。
+- Google Cloudは2段階認証未設定によりアクセスがブロックされている。本人の設定後にOAuthクライアントを準備する。
+- GoogleのリダイレクトURI: `https://cytonote.cyto-note.workers.dev/api/auth/callback/google`
+- GOOGLE_CLIENT_ID / GOOGLE_CLIENT_SECRETは未登録。Googleログインはまだ未開通。
+- 初回配置直後の公開HTTPS取得はTLS handshake failure。新規workers.devの反映後に公開JSONの一致を再確認する。
+- GitHub Pagesのログイン先リンクは接続確認後に有効化する。
