@@ -40,6 +40,6 @@ noindexを設定しているが、公開リポジトリとサイトは誰でも�
 
 ## ユーザー別の学習記録
 
-メール確認コードによるログイン、本人専用のクラウド記録、端末の履歴の引き継ぎに対応するコードを追加しました。接続先未設定では端末保存のままです。管理者の接続・検証手順は [ACCOUNT_SETUP.md](./ACCOUNT_SETUP.md) を参照してください。`npm ci` で開発依存関係を導入してから `npm run pages` を実行します。
+Cloudflare Workers + D1とGoogleログインへ切り替えました。Supabaseは使用しません。接続・公開手順は [ACCOUNT_SETUP.md](./ACCOUNT_SETUP.md) を参照してください。未接続では端末保存のままです。
 
-ローカル検証：32テスト（DBの権限制限、版番号競合、ユーザー切り替え、通信失敗、履歴の引き継ぎを含む）。認証メール送信と実際の複数端末同期は、Supabase接続後に確認が必要です。
+`npm ci` → `npm run pages` で32テストと公開ファイルを準備。`npm run cloudflare:check` でWorkerのパッケージ検証。接続後はGitHub Pagesに加えて `npm run cloudflare:deploy` でCloudflare版も更新します。

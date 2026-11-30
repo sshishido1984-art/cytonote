@@ -1,3 +1,4 @@
+import {createCloudflareClient} from './cloudflare-client.mjs';
 import {AccountStore,mergeGuest} from './account-store.mjs';
 import {STORAGE_KEY,freshState,normalizeState} from './core.mjs';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -7,21 +8,15 @@ export async function initAccount({questions,getState,applyState,toast,clientFac
  const normalize=raw=>normalizeState(raw,questions);
  const guest=()=>{const raw=localStorage.getItem(STORAGE_KEY);return raw?normalize(JSON.parse(raw)):freshState();};
  const store=new AccountStore({storage:localStorage,normalize,onStatus:()=>draw(),remote:{
-  async read(id){const {data,error}=await client.from('cytonote_records').select('state,version').eq('user_id',id).maybeSingle().abortSignal(AbortSignal.timeout(20000));if(error)throw error;return data;},
-  async save(id,state,version){
-   const {data:{session},error}=await client.auth.getSession();
-   if(error||session?.user.id!==id)throw new Error('認証の確認が必要です');
-   // Bind each request to its captured token, never a later user's session.
-   const response=await fetch(`${config.supabaseUrl}/rest/v1/rpc/cytonote_save`,{method:'POST',headers:{apikey:config.publishableKey,Authorization:`Bearer ${session.access_token}`,'Content-Type':'application/json'},body:JSON.stringify({p_state:state,p_version:version}),signal:AbortSignal.timeout(20000)});
-   const data=await response.json();if(!response.ok)throw new Error(data.message??'保存できませんでした');return data;
-  }
+  read:id=>client.read(id),
+  save:(id,state,version)=>client.save(id,state,version)
  }});
  function draw(){
   badge.textContent=user?(store.statusText||'記録を確認中'):'ログインなし・この端末に保存';
   document.querySelector('#storage-description').textContent=user?'回答・メモ・お気に入りは、このアカウントの記録として保存します。保存状態を確認してから画面を閉じてください。共有端末では利用後にログアウトしてください。':'ログインなしの記録はこのブラウザに保存します。ログイン後、本人の記録をクラウドから読み込めます。端末の履歴を移す場合は「引き継ぐ」を選んでください。';
   if(!enabled){box.innerHTML='<p>アカウント機能は準備中です。現在は端末内の記録で学習できます。</p>';return;}
   if(user){box.innerHTML=`<p><strong>${esc(user.email)}</strong></p><p role="status">${esc(store.statusText)}</p><div class="settings-actions"><button class="button secondary" data-account="sync" ${switching?'disabled':''}>記録を再確認・再送</button><button class="button secondary" data-account="logout" ${switching?'disabled':''}>ログアウト</button></div>${store.conflict?'<p class="error">別端末の記録は上書きしていません。この端末のバックアップを保存した後、クラウドの記録を読み込んでください。</p><button class="button secondary" data-account="cloud">クラウドの記録を使う</button>':''}<button class="button quiet" data-account="migrate" ${!store.ready||store.conflict||switching?'disabled':''}>ログイン前の端末の履歴を引き継ぐ</button>`;}
-  else box.innerHTML=`<p>メールで届く確認コードでログインします。初めての方はアカウントを作成します。</p><form id="account-email"><label for="login-email">メールアドレス</label><input id="login-email" type="email" autocomplete="email" required maxlength="254" value="${esc(mail)}"><button class="button primary" ${authBusy?'disabled':''}>確認コードを送る</button></form>${mail?`<form id="account-code"><label for="login-code">確認コード</label><input id="login-code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" minlength="6" maxlength="10" required><button class="button primary" ${authBusy?'disabled':''}>ログイン</button></form>`:''}<p class="small">メールアドレスは認証サービスに、回答・メモ・お気に入りは本人の記録として保存します。メモには患者情報などを書かないでください。</p>`;
+  else box.innerHTML=`<p>Googleアカウントでログインし、ご本人の学習記録を保存します。</p><button class="button primary" data-account="login">Googleでログイン</button><p class="small">ログインに使うメールアドレスと学習記録をCloudflareに保存します。Googleのパスワードをこのサイトで入力することはありません。メモには患者情報などを書かないでください。</p>`;
  }
  async function acquire(id){
   if(!navigator.locks)throw new Error('このブラウザではログイン記録を安全に開けません。最新のブラウザをご利用ください。');
@@ -35,8 +30,8 @@ export async function initAccount({questions,getState,applyState,toast,clientFac
   const gen=++generation;switching=true;store.close();release?.();release=null;user=next;applyState(freshState());draw();
   try{
    if(next){
-    const {data,error}=await client.auth.getUser();if(gen!==generation)return;
-    if(error||data.user?.id!==next.id)throw new Error('本人確認ができません。再ログインしてください。');
+    const verified=await client.user();if(gen!==generation)return;
+    if(verified?.id!==next.id)throw new Error('本人確認ができません。再ログインしてください。');
     await acquire(next.id);if(gen!==generation){release?.();release=null;return;}
     await store.open(next);if(gen!==generation)return;
     applyState(store.ready?store.state:freshState());
@@ -44,21 +39,13 @@ export async function initAccount({questions,getState,applyState,toast,clientFac
   }catch(err){toast(err.message);store.status(err.message);}
   finally{if(gen===generation){switching=false;draw();}}
  }
- box.addEventListener('submit',async e=>{
-  e.preventDefault();if(authBusy)return;const id=e.target.id;
-  const email=id==='account-email'?document.querySelector('#login-email').value.trim():mail;
-  const token=id==='account-code'?document.querySelector('#login-code').value.trim():null;
-  authBusy=true;mail=email;draw();
-  try{const {error}=id==='account-email'?await client.auth.signInWithOtp({email}):await client.auth.verifyOtp({email,token,type:'email'});if(error)throw error;toast(id==='account-email'?'確認コードを送信しました。届かない場合は迷惑メールも確認してください。':'ログインしました。');}
-  catch{toast(id==='account-email'?'送信できませんでした。メールアドレスを確認し、時間をおいてお試しください。':'確認コードが無効または期限切れです。もう一度送信してください。');}
-  finally{authBusy=false;draw();}
- });
  box.addEventListener('click',async e=>{
   const action=e.target.closest('[data-account]')?.dataset.account;if(!action||switching)return;
   try{
+   if(action==='login'){await client.signIn();return;}
    if(action==='logout'){
     await store.flush();if(store.dirty){toast('未送信の記録があります。再送または競合の確認を行ってください。');return;}
-    const {error}=await client.auth.signOut({scope:'local'});if(error)throw error;
+    await client.signOut();
     if(user)localStorage.removeItem(`cytonote.account.v1.${user.id}`);
     await switchUser(null);toast('ログアウトしました。');
    }
@@ -74,13 +61,16 @@ export async function initAccount({questions,getState,applyState,toast,clientFac
  const api={canEdit:()=>!switching&&(!user||(store.ready&&!store.conflict)),save(state){if(user)store.save(state);else localStorage.setItem(STORAGE_KEY,JSON.stringify(state));},isLoggedIn:()=>!!user,identity:()=>`${user?.id??'guest'}:${generation}`};
  try{
   const response=await fetch('./account-config.json',{cache:'no-store'});if(!response.ok)throw new Error();config=await response.json();
-  if(!config.supabaseUrl||!config.publishableKey){draw();return api;}
-  if(!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(config.supabaseUrl)||!config.publishableKey.startsWith('sb_publishable_'))throw new Error();
-  const createClient=clientFactory??(await import('./vendor/supabase.mjs')).createClient;
-  client=createClient(config.supabaseUrl,config.publishableKey,{auth:{storage:sessionStorage,storageKey:'cytonote.auth.v1',persistSession:true,detectSessionInUrl:false}});enabled=true;
-  client.auth.onAuthStateChange((event,session)=>{if(event!=='INITIAL_SESSION')setTimeout(()=>switchUser(session?.user??null),0);});
-  const {data,error}=await client.auth.getSession();if(error)throw error;
-  if(data.session)await switchUser(data.session.user);else draw();
+  if(!config.cloudflareUrl){draw();return api;}
+  const target=new URL(config.cloudflareUrl);
+  if(target.protocol!=='https:'&&target.hostname!=='localhost')throw new Error();
+  if(target.origin!==location.origin){
+   box.innerHTML=`<p>ログインと同期はCloudflare版で利用できます。初回は下のボタンで現在の記録を書き出し、移動先で読み込んでください。</p><button class="button secondary" data-action="export">現在の記録をバックアップ</button><p><a class="button primary" href="${esc(target.origin)}">ログインできるCytoNoteを開く</a></p>`;
+   return api;
+  }
+  client=(clientFactory??createCloudflareClient)(target.origin);enabled=true;
+  const current=await client.user();if(current)await switchUser(current);else draw();
+  window.addEventListener('focus',async()=>{try{const current=await client.user();await switchUser(current);}catch{toast('ログイン状態を確認できませんでした。');}});
  }catch{box.innerHTML='<p class="error">ログイン機能を読み込めませんでした。再読み込みしてください。</p>';}
  window.addEventListener('online',()=>store.flush());
  window.addEventListener('beforeunload',e=>{if(store.dirty){e.preventDefault();e.returnValue='';}});

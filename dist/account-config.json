@@ -1,4 +1,3 @@
 {
-  "supabaseUrl": "",
-  "publishableKey": ""
+  "cloudflareUrl": ""
 }
