@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-07",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -6551,6 +6551,281 @@
         }
       ],
       "checkedAt": "2026-12-06"
+    },
+    {
+      "id": "practice-0056",
+      "kind": "practice",
+      "number": 56,
+      "domain": "総論",
+      "topic": "核DNAの複製と細胞周期",
+      "title": "核DNAの複製と細胞周期",
+      "prompt": "増殖中の細胞について、核DNAの複製を行う時期を細胞周期の図に示します。対応する時期を1つ選んでください。",
+      "options": [
+        "G1期",
+        "S期",
+        "G2期",
+        "M期の中期",
+        "M期の終期"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "核DNAの複製はS期に行われます。G1期は分裂後からDNA合成開始まで、G2期はDNA合成終了から次の分裂開始までに位置します。DNAを複製する過程と、複製後の染色体を娘細胞へ分配する分裂期の過程を区別して理解します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "G1期は分裂の終了からDNA合成の開始までの時期です。"
+        },
+        {
+          "label": "2",
+          "text": "正解です。Sは合成を意味し、核DNA複製に対応します。"
+        },
+        {
+          "label": "3",
+          "text": "G2期はDNA合成が終わってから分裂が始まるまでの時期です。"
+        },
+        {
+          "label": "4",
+          "text": "中期は分裂期の段階であり、核DNAを複製するS期とは区別します。"
+        },
+        {
+          "label": "5",
+          "text": "終期も分裂期の段階です。DNA複製を行う時期としてはS期を選びます。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Leeds · Cell cycle",
+          "url": "https://histology.leeds.ac.uk/home/cell/cell_cycle/",
+          "locator": "M・G1・S・G2の定義を本文確認。細胞周期の所要時間や休止細胞の分類は本問では扱わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "practice-0057",
+      "kind": "practice",
+      "number": 57,
+      "domain": "技術",
+      "topic": "パラフィン包埋前の脱水",
+      "title": "パラフィン包埋前の脱水",
+      "prompt": "固定した組織を通常のパラフィン包埋へ進めます。脱水・透徹・パラフィン浸透の関係として適切なものを1つ選んでください。",
+      "options": [
+        "パラフィンは水と自由に混ざるので、脱水する理由はない。",
+        "脱水とは、組織へ水を加えて含水量を増やす操作である。",
+        "透徹剤の主目的は核を青紫色に染めることである。",
+        "脱水で水を除き、透徹剤でアルコールを置換した後、パラフィンを浸透させる。",
+        "パラフィン包埋を終えた後に初めて組織の水を除く。"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "パラフィンは水と混ざらないため、組織から水を除く必要があります。一般的な処理では濃度を上げたエタノールで脱水し、キシレンなどの透徹剤でアルコールを置換してからパラフィンを浸透させます。各工程の目的と順序を結び付けて覚えます。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "パラフィンは水と混ざらないため、包埋前の脱水が必要です。"
+        },
+        {
+          "label": "2",
+          "text": "脱水は水を除く工程です。含水量を増やす説明は逆です。"
+        },
+        {
+          "label": "3",
+          "text": "透徹は脱水後のアルコールを置換する工程であり、核染色とは目的が異なります。"
+        },
+        {
+          "label": "4",
+          "text": "正解です。水、アルコール、透徹剤、パラフィンという置換の関係が適切です。"
+        },
+        {
+          "label": "5",
+          "text": "水はパラフィン浸透前に除きます。提示された順序は逆です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Pennsylvania · Tips and Tricks for Better Histology Results",
+          "url": "https://www.med.upenn.edu/pcmd/histologycore-histologytips",
+          "locator": "Ensure adequate dehydration and paraffin infiltration during tissue processingの水とパラフィンの非混和性、エタノール・透徹剤・溶融パラフィンの順序を本文確認。個別装置の処理時間・温度は指定しない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "practice-0058",
+      "kind": "practice",
+      "number": 58,
+      "domain": "体腔液・尿・その他",
+      "topic": "副腎皮質の三層の順序",
+      "title": "副腎皮質の三層の順序",
+      "prompt": "副腎を被膜側から髄質へ向かって観察します。皮質の三層を外側から並べたものとして適切なものを1つ選んでください。",
+      "options": [
+        "球状帯 → 束状帯 → 網状帯",
+        "束状帯 → 球状帯 → 網状帯",
+        "網状帯 → 束状帯 → 球状帯",
+        "球状帯 → 網状帯 → 束状帯",
+        "束状帯 → 網状帯 → 球状帯"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "副腎皮質は外側から球状帯、束状帯、網状帯の順に配置され、その内側に髄質があります。被膜直下の球状帯、比較的広い束状帯、髄質に近い網状帯という位置関係を、低倍率で全体像を確認しながら整理すると理解しやすくなります。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "正解です。被膜側から髄質側への三層の順序が一致します。"
+        },
+        {
+          "label": "2",
+          "text": "球状帯と束状帯が逆です。球状帯が被膜直下にあります。"
+        },
+        {
+          "label": "3",
+          "text": "外側と内側が逆です。網状帯は髄質側に位置します。"
+        },
+        {
+          "label": "4",
+          "text": "束状帯と網状帯が逆です。束状帯が両者の中間にあります。"
+        },
+        {
+          "label": "5",
+          "text": "外側は束状帯ではなく球状帯です。球状帯を最後に置くことも誤りです。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Adrenal Gland",
+          "url": "https://histologylab.ctl.columbia.edu/lab13/adrenal-gland/",
+          "locator": "classical zonationの被膜、球状帯、束状帯、網状帯、髄質の順序の本文を確認。層の割合や腫瘍の鑑別、ホルモン産生は本問の対象外。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "practice-0059",
+      "kind": "practice",
+      "number": 59,
+      "domain": "婦人科",
+      "topic": "原始卵胞の基本形態",
+      "title": "原始卵胞の基本形態",
+      "prompt": "卵胞の発育を学ぶため、原始卵胞の模式図を描きます。卵母細胞を囲む細胞の基本的な配置として適切なものを1つ選んでください。",
+      "options": [
+        "多数の黄体細胞が結合組織性瘢痕の周囲に並ぶ。",
+        "大きな卵胞腔が中心を占め、卵母細胞が卵丘に位置する。",
+        "血管内皮が赤血球を囲む。",
+        "卵母細胞が周囲の細胞を全く伴わず、血管腔内に遊離する。",
+        "一層の扁平な卵胞細胞が卵母細胞を囲む。"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "原始卵胞では卵母細胞を一層の扁平な卵胞細胞が囲みます。発育に伴って周囲の細胞は立方状となり、増殖や卵胞腔形成などが進みます。原始卵胞と、発育した卵胞や黄体・白体を、卵母細胞の周囲の構造から区別します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "原始卵胞は黄体細胞や退縮後の瘢痕を主体とする構造ではありません。"
+        },
+        {
+          "label": "2",
+          "text": "大きな卵胞腔と卵丘は成熟した卵胞の特徴であり、原始卵胞とは異なります。"
+        },
+        {
+          "label": "3",
+          "text": "これは血管と血球の関係であり、卵母細胞を囲む卵胞の構造ではありません。"
+        },
+        {
+          "label": "4",
+          "text": "原始卵胞には卵母細胞を囲む細胞層があります。血管腔内に遊離する構造ではありません。"
+        },
+        {
+          "label": "5",
+          "text": "正解です。一層の扁平な卵胞細胞が卵母細胞を囲む構成が原始卵胞に対応します。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Histology Laboratory Manual: Ovary",
+          "url": "https://www.columbia.edu/itc/hs/medical/sbpm_histology_old/lab/lab19_ovary.html",
+          "locator": "#61 Ovary, Adult MonkeyのPrimordial follicles、Primary follicle、antral follicles、Graafian follicleの本文を確認。サル標本で示す基本構造の教材を参照し、ヒトの卵胞数や発育期間に外挿しない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-07"
+    },
+    {
+      "id": "practice-0060",
+      "kind": "practice",
+      "number": 60,
+      "domain": "呼吸器",
+      "topic": "気管後壁の軟骨と平滑筋",
+      "title": "気管後壁の軟骨と平滑筋",
+      "prompt": "正常ヒト気管の横断面で、軟骨輪の後方が開いた形を確認しました。この後方の開放部と関係する構造として適切なものを1つ選んでください。",
+      "options": [
+        "後方まで切れ目なく連続する完全な軟骨輪だけがある。",
+        "肺胞の集まりが軟骨輪の開放部を置換する。",
+        "気管筋と呼ばれる平滑筋が後方の開放部に位置する。",
+        "心筋細胞が介在板で連結している。",
+        "卵管の線毛上皮が軟骨輪の開放部をつなぐ。"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "正常気管の軟骨輪はC字状で、後方の開放部には気管筋と呼ばれる平滑筋があります。軟骨が全周を完全な輪として取り囲むわけではありません。気管の内腔側から壁の層構造をたどり、軟骨の形と筋の位置関係を整理します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "気管軟骨輪は後方が開いたC字状です。完全な輪だけがあるという説明は適合しません。"
+        },
+        {
+          "label": "2",
+          "text": "気管後壁に肺胞が並ぶ構造ではありません。開放部には平滑筋が位置します。"
+        },
+        {
+          "label": "3",
+          "text": "正解です。C字状軟骨輪の後方開放部と気管筋の関係が適切です。"
+        },
+        {
+          "label": "4",
+          "text": "気管筋は平滑筋であり、介在板をもつ心筋ではありません。"
+        },
+        {
+          "label": "5",
+          "text": "卵管上皮は別の臓器の構造です。気管後壁の筋を説明するものではありません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Duke University · Respiratory System",
+          "url": "https://histology.oit.duke.edu/NormalBody/Respiratory/Respiratory.html",
+          "locator": "Webslide 0026_R: Trachea, human, H&EのC-shaped cartilage ringsと後方開放部のtrachealis muscleの本文を確認。教材末尾の練習問題は使用せず、後壁の筋と軟骨の位置関係を独自に設問化。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-07"
     }
   ]
 }
