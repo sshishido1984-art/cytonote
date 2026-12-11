@@ -3579,5 +3579,280 @@
       }
     ],
     "checkedAt": "2026-12-11"
+  },
+  {
+    "id": "practice-0066",
+    "kind": "practice",
+    "number": 66,
+    "domain": "婦人科",
+    "topic": "初期絨毛の栄養膜層の位置関係",
+    "title": "初期絨毛の栄養膜層の位置関係",
+    "prompt": "妊娠初期の正常絨毛の表面から内部へ構造をたどります。合胞体栄養膜と細胞性栄養膜の位置関係として適切な記述を1つ選んでください。",
+    "options": [
+      "細胞性栄養膜が最外層で、合胞体栄養膜は胎児毛細血管の内腔にある。",
+      "合胞体栄養膜が最外層で、その内側に細胞性栄養膜がある。",
+      "両者は胎児毛細血管の内皮の別名である。",
+      "合胞体栄養膜は絨毛の中心だけに存在する。",
+      "両者は絨毛内の血液中に浮遊し、絨毛表面の層を形成しない。"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      2
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "妊娠初期の絨毛では、最外側の合胞体栄養膜の内側に細胞性栄養膜が位置します。さらに内側には基底膜、胎児結合組織、胎児毛細血管などがあります。栄養膜と毛細血管内皮は異なる構造です。妊娠時期による細胞性栄養膜の分布の変化もあるため、初期の基本配置として理解します。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "外側と内側が逆です。合胞体栄養膜は胎児血管内腔の構造ではありません。"
+      },
+      {
+        "label": "2",
+        "text": "正解です。絨毛の外側から合胞体栄養膜、細胞性栄養膜の順です。"
+      },
+      {
+        "label": "3",
+        "text": "栄養膜と胎児毛細血管内皮は別の層です。"
+      },
+      {
+        "label": "4",
+        "text": "合胞体栄養膜は絨毛表面を覆う最外層です。"
+      },
+      {
+        "label": "5",
+        "text": "栄養膜は絨毛表面の構造を形成し、単なる浮遊血球ではありません。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Columbia University · Placenta",
+        "url": "https://ftp.columbia.edu/itc/hs/medical/sbpm_histology_old/lab/lab19_placenta.html",
+        "locator": "#98 Placenta, Human, 2.5 monthsの層構造1〜5を確認。初期絨毛の配置に限定。末尾の既存練習問題や画像は使用せず、層の相互関係から独自に作成。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-12"
+  },
+  {
+    "id": "practice-0067",
+    "kind": "practice",
+    "number": 67,
+    "domain": "技術",
+    "topic": "Feulgen反応の酵素消化対照",
+    "title": "Feulgen反応の酵素消化対照",
+    "prompt": "同一組織の切片を用い、一方をDNaseで処理し、他方は処理せず、同じ条件でFeulgen反応を行いました。対照切片でみられた核の発色がDNase処理後に消失しました。この結果が直接支持する解釈を1つ選んでください。",
+    "options": [
+      "発色の主な標的は細胞内の中性脂肪である。",
+      "発色の主な標的は細網線維である。",
+      "DNase処理により核のDNA量が増加した。",
+      "観察された核の発色はDNAの存在に依存していた。",
+      "核の発色が消えたので、元の組織は悪性である。"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      4
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "Feulgen反応はDNAを検出する組織化学反応です。DNaseでDNAを分解し、断片が除去されると核の発色が失われるため、未処理対照との比較は標的特異性の確認に役立ちます。これは染色の標的を検討する実験であり、良悪性の判定や元のDNA量の増加を示すものではありません。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "脂質を標的とする結果ではありません。DNAを分解する対照を用いています。"
+      },
+      {
+        "label": "2",
+        "text": "細網線維ではなく核内のDNAに関する反応です。"
+      },
+      {
+        "label": "3",
+        "text": "DNaseはDNAを分解するので、増量という解釈は逆です。"
+      },
+      {
+        "label": "4",
+        "text": "正解です。DNase処理による発色消失はDNA依存性を支持します。"
+      },
+      {
+        "label": "5",
+        "text": "消化対照での発色消失は良悪性の診断基準ではありません。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Histology Guide（University of Minnesota由来標本）· MH 012 Nucleic Acids",
+        "url": "https://histologyguide.com/slideview/MH-012-nucleic-acids/01-slide-1.html",
+        "locator": "Feulgen ReactionおよびPancreas (DNase Control Treatment)本文を確認。ラット膵の教材を染色原理の確認に使用。核の大きさから倍数性を推定する記述、肉眼的濃度からDNA量を定量する推論は採用しない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-12"
+  },
+  {
+    "id": "practice-0068",
+    "kind": "practice",
+    "number": 68,
+    "domain": "消化器",
+    "topic": "Kupffer細胞と肝星細胞の区別",
+    "title": "Kupffer細胞と肝星細胞の区別",
+    "prompt": "正常肝にある非実質細胞について、細胞名と特徴の対応が適切なものを1つ選んでください。",
+    "options": [
+      "Kupffer細胞は胆管上皮を形成する細胞である。",
+      "Ito細胞はKupffer細胞の別名で、両者を区別する必要はない。",
+      "Kupffer細胞は類洞にみられるマクロファージである。",
+      "類洞内皮細胞は肝細胞と同じ細胞種である。",
+      "Ito細胞のビタミンA貯蔵機能は、胆汁を流す管腔そのものの働きを指す。"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      3
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "Kupffer細胞は類洞に位置するマクロファージです。一方、肝星細胞（Ito細胞）は類洞周囲に存在し、ビタミンAの貯蔵と関係します。近い場所にある細胞でも種類や役割は異なります。肝細胞、類洞内皮、Kupffer細胞、Ito細胞を、位置と機能の両方から整理します。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "Kupffer細胞はマクロファージであり、胆管の上皮細胞ではありません。"
+      },
+      {
+        "label": "2",
+        "text": "肝星細胞とKupffer細胞は別の細胞種です。"
+      },
+      {
+        "label": "3",
+        "text": "正解です。類洞のマクロファージという対応が適切です。"
+      },
+      {
+        "label": "4",
+        "text": "類洞内皮は血液が通る類洞を覆う細胞で、肝実質の肝細胞とは区別します。"
+      },
+      {
+        "label": "5",
+        "text": "ビタミンA貯蔵はIto細胞の機能であり、胆汁を流す管腔の機能と同一ではありません。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Columbia University · Gastrointestinal System II: Liver",
+        "url": "https://www.columbia.edu/itc/hs/medical/sbpm_histology_2009/lab/lab14_liver.html",
+        "locator": "肝細胞板・類洞内皮・Kupffer cells (macrophages)・hepatic stellate cell (Ito cell)の本文を確認。細胞の位置と基本機能に限定し、線維化疾患の診断や治療には拡張しない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-12"
+  },
+  {
+    "id": "practice-0069",
+    "kind": "practice",
+    "number": 69,
+    "domain": "総論",
+    "topic": "核小体の境界と膜",
+    "title": "核小体の境界と膜",
+    "prompt": "間期の細胞核に、周囲の核質と区別できる核小体を認めました。核小体を囲む構造について適切な説明を1つ選んでください。",
+    "options": [
+      "核小体は独立した限界膜に囲まれない。",
+      "核小体は必ず二重膜で囲まれる。",
+      "核小体の境界は細胞全体を囲む細胞膜そのものである。",
+      "核小体はクリステをもつ内膜で囲まれる。",
+      "核小体は膜がないため、核内で構造として区別できない。"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      1
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "核小体は独立した限界膜をもたない核内の構造です。膜がなくてもRNAや蛋白質などが集まる領域として、周囲の核質と形態的に区別できます。核全体を囲む核膜と、核小体そのものの境界を混同しないことが重要です。この設問では核小体の大きさによる病変の診断は扱いません。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "正解です。核小体そのものを囲む限界膜はありません。"
+      },
+      {
+        "label": "2",
+        "text": "核全体を囲む膜と核小体の境界を混同しています。"
+      },
+      {
+        "label": "3",
+        "text": "細胞膜は細胞全体の境界であり、核内の核小体を囲む膜ではありません。"
+      },
+      {
+        "label": "4",
+        "text": "クリステをもつ膜構造は核小体の特徴ではありません。"
+      },
+      {
+        "label": "5",
+        "text": "膜がないことと構造を識別できないことは同義ではありません。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Vigo · Atlas of plant and animal histology: Nucleolus",
+        "url": "https://mmegias.webs.uvigo.es/02-english/5-celulas/4-nucleolo.php?tema=b",
+        "locator": "導入のnot limited by a membraneとRNA・蛋白質の凝集体の記載を確認。膜の有無と構造的な識別に限定。「核小体のない細胞は死ぬ」等の広い断定やrRNA図の表記は採用しない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-12"
+  },
+  {
+    "id": "practice-0070",
+    "kind": "practice",
+    "number": 70,
+    "domain": "婦人科",
+    "topic": "妊娠時期による絨毛の変化",
+    "title": "妊娠時期による絨毛の変化",
+    "prompt": "正常胎盤の絨毛を妊娠初期と妊娠が進んだ時期で比較します。妊娠の進行に伴う一般的な変化として適切なものを1つ選んでください。",
+    "options": [
+      "絨毛の分枝は減少し、すべて単一の大きな塊になる。",
+      "絨毛内の胎児毛細血管はすべて消失する。",
+      "細胞性栄養膜はすべての絨毛で一様に厚い多層を形成するようになる。",
+      "合胞体結節は正常胎盤には生じないため、認めれば必ず悪性である。",
+      "絨毛の分枝が増し、細胞性栄養膜は疎になる傾向がある。"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      5
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "妊娠の進行に伴って絨毛の分枝が増え、個々の絨毛は小さくなり、細胞性栄養膜は疎になる傾向があります。合胞体結節も増加し得ます。初期と同じ層の目立ち方を期待するのではなく、妊娠時期を考慮して観察します。個々の所見だけで病的変化や悪性を断定する問題ではありません。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "教材では妊娠の進行に伴う分枝の増加が示されています。"
+      },
+      {
+        "label": "2",
+        "text": "胎児毛細血管は観察対象として存在し、全消失が正常な成熟ではありません。"
+      },
+      {
+        "label": "3",
+        "text": "細胞性栄養膜は疎になる傾向があり、一様な多層化という記述は適切ではありません。"
+      },
+      {
+        "label": "4",
+        "text": "合胞体結節は正常胎盤の時期的変化としても記載され、存在のみで悪性とはいえません。"
+      },
+      {
+        "label": "5",
+        "text": "正解です。分枝の増加と細胞性栄養膜が疎になる変化の組合せです。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Columbia University · Placenta",
+        "url": "https://ftp.columbia.edu/itc/hs/medical/sbpm_histology_old/lab/lab19_placenta.html",
+        "locator": "#98（2.5 months）と#100（6 months）の本文、increased branching / sparsity of cytotrophoblast / syncytial knotsを確認。一般的な成熟変化に限定し、病的増加の数値基準や在胎週数の推定は扱わない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-12"
   }
 ]
