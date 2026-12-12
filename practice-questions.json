@@ -3854,5 +3854,280 @@
       }
     ],
     "checkedAt": "2026-12-12"
+  },
+  {
+    "id": "practice-0071",
+    "kind": "practice",
+    "number": 71,
+    "domain": "呼吸器",
+    "topic": "嗅覚受容細胞の細胞種",
+    "title": "嗅覚受容細胞の細胞種",
+    "prompt": "鼻腔の嗅粘膜にある嗅覚受容細胞を、細胞の種類から整理します。適切な分類を1つ選んでください。",
+    "options": [
+      "粘液分泌に特化した杯細胞",
+      "粘膜固有層の線維芽細胞",
+      "血管内皮細胞",
+      "双極性の神経細胞",
+      "気道壁の平滑筋細胞"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      4
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "嗅粘膜の嗅覚受容細胞は双極性の神経細胞です。鼻腔に存在するというだけで、すべてを一般的な呼吸上皮の分泌細胞として扱うことはできません。受容細胞そのものと、周囲の結合組織・血管・筋の細胞を区別します。この設問は細胞種の基本分類に限定しています。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "嗅覚受容細胞は神経細胞であり、杯細胞とは別の細胞種です。"
+      },
+      {
+        "label": "2",
+        "text": "線維芽細胞ではなく、嗅覚に関与する受容神経細胞です。"
+      },
+      {
+        "label": "3",
+        "text": "血管を覆う内皮細胞とは区別されます。"
+      },
+      {
+        "label": "4",
+        "text": "正解です。嗅覚受容細胞は双極性神経細胞に分類されます。"
+      },
+      {
+        "label": "5",
+        "text": "受容細胞を筋細胞とする分類は適切ではありません。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Leeds · Olfactory mucosa",
+        "url": "https://histology.leeds.ac.uk/home/respiratory/olfact_musoca/",
+        "locator": "嗅粘膜の局在とolfactory receptor cells / bipolar neuronesの本文を確認。教材中の線毛機能を問う練習問題は使用せず、受容細胞の分類を独自に設問化。画像転載なし。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-13"
+  },
+  {
+    "id": "practice-0072",
+    "kind": "practice",
+    "number": 72,
+    "domain": "体腔液・尿・その他",
+    "topic": "尿管の上皮と尿輸送",
+    "title": "尿管の上皮と尿輸送",
+    "prompt": "正常尿管の内腔を覆う上皮と、尿を膀胱へ送る仕組みの組合せとして適切なものを1つ選んでください。",
+    "options": [
+      "尿路上皮（移行上皮）と、壁の平滑筋による蠕動",
+      "単層扁平上皮と、上皮細胞の線毛運動",
+      "重層扁平上皮と、壁の骨格筋による随意運動",
+      "尿路上皮（移行上皮）と、上皮細胞の運動線毛による輸送",
+      "多列線毛円柱上皮と、粘液線毛輸送"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      1
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "正常尿管は尿路上皮（移行上皮）で覆われ、壁には平滑筋があります。尿を膀胱に送る仕組みには、この平滑筋による蠕動が関与します。上皮の名称と輸送機構を別々に整理すると、気道の粘液線毛輸送や骨格筋の随意運動との混同を避けられます。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "正解です。尿管の上皮と蠕動による輸送の対応が適切です。"
+      },
+      {
+        "label": "2",
+        "text": "正常尿管の被覆上皮は単層扁平上皮ではなく、輸送の説明も一致しません。"
+      },
+      {
+        "label": "3",
+        "text": "正常尿管は重層扁平上皮ではなく、壁の筋は平滑筋です。"
+      },
+      {
+        "label": "4",
+        "text": "上皮名は適切ですが、尿管の輸送を運動線毛によるものとする点が誤りです。"
+      },
+      {
+        "label": "5",
+        "text": "正常尿管を多列線毛円柱上皮で覆われた粘液線毛輸送系とする説明は適切ではありません。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Leeds · Ureter",
+        "url": "https://histology.leeds.ac.uk/home/urinary/ureter/",
+        "locator": "Urinary system: Ureterのstratified transitional epithelium、smooth muscle、peristalsisの本文を確認。正常の組織構造と輸送機構に限定。教材内の問いや図は転載しない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-13"
+  },
+  {
+    "id": "practice-0073",
+    "kind": "practice",
+    "number": 73,
+    "domain": "総論",
+    "topic": "好酸球の核と顆粒の組合せ",
+    "title": "好酸球の核と顆粒の組合せ",
+    "prompt": "適切に染色された末梢血塗抹標本で、正常成熟好酸球を確認します。典型的な核と細胞質顆粒の組合せとして適切なものを1つ選んでください。",
+    "options": [
+      "核を欠き、赤橙色の顆粒だけをもつ。",
+      "核は円形で、細胞質顆粒を認めない。",
+      "核は通常二葉性で、粗大な好酸性顆粒をもつ。",
+      "核は通常二葉性で、濃青紫色の好塩基性顆粒が主体である。",
+      "核は腎形で、細かな淡い顆粒だけをもつ。"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      3
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "成熟好酸球では、通常二葉性の核と粗大な好酸性顆粒の組合せが特徴です。二葉性という核形だけに注目すると他の顆粒球と混同し得るため、顆粒の染色性も合わせて観察します。ここでは典型的な正常形態を扱い、核形の個体差や疾患に伴う変化を否定するものではありません。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "好酸球には核があります。無核という記述が誤りです。"
+      },
+      {
+        "label": "2",
+        "text": "典型的な好酸球は二葉性核と目立つ好酸性顆粒をもちます。"
+      },
+      {
+        "label": "3",
+        "text": "正解です。核形と顆粒の性状の両方が典型像に一致します。"
+      },
+      {
+        "label": "4",
+        "text": "濃青紫色の好塩基性顆粒は好塩基球との混同に注意する所見です。"
+      },
+      {
+        "label": "5",
+        "text": "腎形核と微細な顆粒の記載は、典型的な好酸球の組合せではありません。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Leeds · White Blood cells",
+        "url": "https://histology.leeds.ac.uk/home/blood/blood_wbc/",
+        "locator": "Eosinophilsの二葉性核とlarge acidophilic specific granules、BasophilsとMonocyteの形態説明を確認。好酸球が必ず二葉であるという断定、細胞径の倍率表現、好中球に蛋白合成がないという記述は採用しない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-13"
+  },
+  {
+    "id": "practice-0074",
+    "kind": "practice",
+    "number": 74,
+    "domain": "技術",
+    "topic": "弾性線維の染色法",
+    "title": "弾性線維の染色法",
+    "prompt": "組織切片中の弾性線維を強調して観察するため、エラスチンが暗褐色〜黒色に染まる方法を選びます。適切な染色を1つ選んでください。",
+    "options": [
+      "Sudan染色",
+      "PAS反応",
+      "Wright染色",
+      "Malloryの三重染色",
+      "Verhoeff染色"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      5
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "Verhoeff染色は弾性線維の観察に用いられ、エラスチンが暗褐色から黒色を呈します。染色法を選ぶ際は、組織に色がつくことだけでなく、観察したい成分と発色の対応を確認します。PAS反応や脂肪染色、血液塗抹の染色とは、主な観察対象が異なります。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "Sudan系色素は脂質の可視化に用いられ、設問のエラスチンの発色とは一致しません。"
+      },
+      {
+        "label": "2",
+        "text": "PAS反応は糖質に富む構造を赤紫色に示す方法で、設問の組合せではありません。"
+      },
+      {
+        "label": "3",
+        "text": "Wright染色は血球の形態観察に使う染色で、設問の弾性線維染色ではありません。"
+      },
+      {
+        "label": "4",
+        "text": "参照教材のMallory染色では弾性線維は桃色とされ、指定された発色に一致しません。"
+      },
+      {
+        "label": "5",
+        "text": "正解です。エラスチンを暗褐色〜黒色に示すという説明に合います。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Boston University · Staining and Commonly Used Stains",
+        "url": "https://www.bu.edu/phpbin/medlib/histology/m/append02.htm",
+        "locator": "9. Verhoeff Stainのelastin / dark brown-black、3. Mallory、4. PAS、7. Sudan、8. Wrightの本文を確認。教材に示された染色と発色の対応に限定し、変法ごとの処方や条件は指定しない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-13"
+  },
+  {
+    "id": "practice-0075",
+    "kind": "practice",
+    "number": 75,
+    "domain": "消化器",
+    "topic": "正常結腸粘膜の陰窩と絨毛",
+    "title": "正常結腸粘膜の陰窩と絨毛",
+    "prompt": "成人の正常結腸粘膜を組織学的に評価します。粘膜表面と腺構造について適切な説明を1つ選んでください。",
+    "options": [
+      "長い指状の絨毛が密に並び、陰窩はない。",
+      "陰窩が存在し、小腸のような絨毛は形成しない。",
+      "絨毛も陰窩もなく、全面が重層扁平上皮で覆われる。",
+      "粘膜には杯細胞が存在しない。",
+      "粘膜は軟骨細胞だけから構成される。"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      2
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "正常結腸の粘膜には深い陰窩があり、小腸のような絨毛はありません。上皮には吸収に関与する円柱細胞や多くの杯細胞が含まれます。粘膜全体の構築と上皮細胞の種類を組み合わせて整理することが重要です。この設問は正常結腸を対象とし、腫瘍の絨毛状構築とは区別します。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "正常結腸は陰窩をもち、長い絨毛が並ぶ構築ではありません。"
+      },
+      {
+        "label": "2",
+        "text": "正解です。陰窩の存在と絨毛を欠く点の組合せが適切です。"
+      },
+      {
+        "label": "3",
+        "text": "陰窩があり、正常結腸の被覆上皮を全面重層扁平上皮とする説明も誤りです。"
+      },
+      {
+        "label": "4",
+        "text": "正常結腸には多くの杯細胞があります。"
+      },
+      {
+        "label": "5",
+        "text": "粘膜は上皮と固有層などからなり、軟骨細胞のみで構成されるものではありません。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Leeds · Large Intestine",
+        "url": "https://histology.leeds.ac.uk/home/digestive/large_intestine/",
+        "locator": "結腸のdeep crypts / no villi、columnar absorptive cells / many goblet cellsの本文を確認。正常結腸の基本構築に限定。教材のPaneth細胞がないという一律の記述と上皮更新日数は採用せず、画像や問いは転載しない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-13"
   }
 ]
