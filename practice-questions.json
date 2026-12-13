@@ -4129,5 +4129,280 @@
       }
     ],
     "checkedAt": "2026-12-13"
+  },
+  {
+    "id": "practice-0076",
+    "kind": "practice",
+    "number": 76,
+    "domain": "呼吸器",
+    "topic": "II型肺胞上皮細胞の層板小体",
+    "title": "II型肺胞上皮細胞の層板小体",
+    "prompt": "正常肺胞の超微形態を学習しています。II型肺胞上皮細胞の層板小体について適切な説明を1つ選んでください。",
+    "options": [
+      "細胞外のコラーゲン線維束そのものである。",
+      "リン脂質を含み、肺胞表面への分泌と関係する。",
+      "核内クロマチンが凝集してできる構造である。",
+      "毛細血管の内腔にある赤血球を指す。",
+      "運動線毛の軸糸に並ぶ微小管を指す。"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      2
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "II型肺胞上皮細胞の層板小体にはリン脂質が含まれ、分泌された成分は肺胞表面に広がります。層板小体は細胞内の分泌に関係する構造であり、細胞外線維や核内クロマチンとは区別します。この問題は正常細胞の超微形態と内容物の対応を扱い、腫瘍の診断を問うものではありません。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "コラーゲン線維束は細胞外の支持構造であり、層板小体とは別です。"
+      },
+      {
+        "label": "2",
+        "text": "正解です。層板小体のリン脂質と肺胞表面への分泌の対応が適切です。"
+      },
+      {
+        "label": "3",
+        "text": "核内のクロマチンと細胞質内の層板小体を混同しています。"
+      },
+      {
+        "label": "4",
+        "text": "層板小体は血管内の赤血球ではなく、II型細胞の細胞内構造です。"
+      },
+      {
+        "label": "5",
+        "text": "線毛の軸糸と分泌に関係する層板小体は異なる構造です。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Columbia University · Respiratory System: Micrographs",
+        "url": "https://www.columbia.edu/itc/hs/medical/sbpm_histology_old/lab/lab10_micrograph.html",
+        "locator": "Type II Pneumocyteのlamellar bodies containing phospholipidsと肺胞表面への放出を本文確認。線毛のcentral pairsに関する誤記は採用せず、画像転載なし。既存の表面張力の問題とは学習目標を分け、細胞内構造を問う。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "practice-0077",
+    "kind": "practice",
+    "number": 77,
+    "domain": "体腔液・尿・その他",
+    "topic": "傍糸球体細胞の局在と分泌",
+    "title": "傍糸球体細胞の局在と分泌",
+    "prompt": "腎の傍糸球体装置でレニンを分泌する顆粒細胞について、代表的な局在として適切なものを1つ選んでください。",
+    "options": [
+      "ボウマン腔内に浮遊する尿路上皮細胞",
+      "近位尿細管の刷子縁の先端",
+      "糸球体血管極付近の輸入細動脈壁",
+      "腎盂内腔の粘液層",
+      "尿管の表層上皮"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      3
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "レニンを分泌する傍糸球体顆粒細胞は、糸球体血管極付近の輸入細動脈壁にある特殊化した平滑筋細胞です。近接する緻密斑は尿細管側の構造で、顆粒細胞とは区別します。ここでは代表的な局在を問うため、発生時期や病的状態での分布変化までは扱いません。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "レニン分泌顆粒細胞の代表的な局在は細動脈壁であり、ボウマン腔内の浮遊細胞ではありません。"
+      },
+      {
+        "label": "2",
+        "text": "刷子縁は尿細管上皮の頂端側構造で、傍糸球体顆粒細胞の位置ではありません。"
+      },
+      {
+        "label": "3",
+        "text": "正解です。輸入細動脈壁の特殊化した平滑筋細胞という位置づけが適切です。"
+      },
+      {
+        "label": "4",
+        "text": "腎盂内腔ではなく、糸球体に近い血管壁に位置します。"
+      },
+      {
+        "label": "5",
+        "text": "尿管の被覆上皮とは異なる細胞です。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Leeds · Juxtaglomerular complex",
+        "url": "https://histology.leeds.ac.uk/home/urinary/juxta_glom/",
+        "locator": "冒頭のmacula densaとafferent arteriole / specialised smooth muscle cells / secrete reninを本文確認。局在と細胞種に限定。教材後半のアンジオテンシン変換の説明は不正確なため採用しない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "practice-0078",
+    "kind": "practice",
+    "number": 78,
+    "domain": "婦人科",
+    "topic": "子宮筋層と内膜の区別",
+    "title": "子宮筋層と内膜の区別",
+    "prompt": "子宮体部の組織標本で、内膜より外側の筋層（myometrium）を確認しています。この層の主要な筋組織として適切なものを1つ選んでください。",
+    "options": [
+      "骨格筋",
+      "心筋",
+      "内膜腺上皮",
+      "平滑筋",
+      "軟骨"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      4
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "子宮筋層は平滑筋を主体とする層で、内側にある子宮内膜とは区別されます。内膜腺や内膜間質を筋層そのものとみなさず、子宮壁の層構造として整理します。この設問は正常子宮の構成を扱っており、平滑筋を認めることだけで腫瘍やその良悪性を判断するものではありません。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "子宮筋層の主要な筋組織は骨格筋ではありません。"
+      },
+      {
+        "label": "2",
+        "text": "子宮筋層を構成するのは心筋ではなく平滑筋です。"
+      },
+      {
+        "label": "3",
+        "text": "内膜腺上皮は内膜の構造で、筋層の主要な筋組織ではありません。"
+      },
+      {
+        "label": "4",
+        "text": "正解です。子宮筋層は平滑筋を主体とします。"
+      },
+      {
+        "label": "5",
+        "text": "軟骨は子宮筋層の主要構成組織ではありません。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Leeds · Uterus",
+        "url": "https://histology.leeds.ac.uk/home/female/uterus/",
+        "locator": "導入のsmooth muscle called the myometrium / internal layer called the endometriumを確認。筋層と内膜の区別に限定。外膜・漿膜を含む全層の列挙や月経調節機構の詳細は扱わない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "practice-0079",
+    "kind": "practice",
+    "number": 79,
+    "domain": "総論",
+    "topic": "密着結合の選択的バリア",
+    "title": "密着結合の選択的バリア",
+    "prompt": "上皮細胞間の密着結合（tight junction）について、物質の通過に関する適切な説明を1つ選んでください。",
+    "options": [
+      "細胞間を通る物質の移動を制限し、透過性は部位によって異なる。",
+      "どの組織でもすべての物質を完全に遮断する。",
+      "隣接細胞の細胞質を直接つなぐ開いた管だけからなる。",
+      "核膜の孔として核と細胞質の物質交換を担う。",
+      "細胞を基底膜に固定する構造だけを指す。"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      1
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "密着結合は上皮細胞間の通過を制限するバリアとして働き、その透過性は部位によって異なります。「密着」という名称だけから、どの物質にも完全に不透過と考えるのは適切ではありません。細胞同士の連絡を担うギャップ結合や、細胞と基底膜を結ぶ接着構造とも区別します。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "正解です。バリア機能と部位による透過性の違いを表しています。"
+      },
+      {
+        "label": "2",
+        "text": "部位によって選択的な透過性があるため、全物質の完全遮断という断定は誤りです。"
+      },
+      {
+        "label": "3",
+        "text": "隣接細胞間の直接的な連絡チャネルという説明はギャップ結合との混同です。"
+      },
+      {
+        "label": "4",
+        "text": "核膜孔は核と細胞質の境界にあり、上皮細胞間の密着結合ではありません。"
+      },
+      {
+        "label": "5",
+        "text": "基底膜への接着と、隣接細胞間の密着結合は区別されます。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Leeds · Junctions",
+        "url": "https://histology.leeds.ac.uk/home/cell/cell_junctions/",
+        "locator": "Tight junctionsのselective diffusion barrierとpermeability varies from site to siteを確認。Gap Junctionsの細胞間連絡、Hemidesmosomesの基底膜への接着も確認。教材の分子量単位や基底膜層のラベルの誤記は採用しない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "practice-0080",
+    "kind": "practice",
+    "number": 80,
+    "domain": "技術",
+    "topic": "透過電子顕微鏡用の電子染色",
+    "title": "透過電子顕微鏡用の電子染色",
+    "prompt": "透過電子顕微鏡で生物試料のコントラストを高める電子染色について、代表的な試薬の組合せを1つ選んでください。",
+    "options": [
+      "ヘマトキシリンとエオジン",
+      "メチレン青とエオジン",
+      "過ヨウ素酸とSchiff試薬",
+      "Sudan IVとエオジン",
+      "酢酸ウラニルとクエン酸鉛"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      5
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "透過電子顕微鏡用の電子染色には、酢酸ウラニルやクエン酸鉛などの重金属塩が用いられます。光学顕微鏡で色を観察する染色と、電子顕微鏡で電子密度の差を利用する方法を区別することが重要です。ここでは代表的な試薬の知識を扱い、具体的な調製や取扱い手順は示しません。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "HE染色に用いる色素の組合せで、問われた代表的な電子染色の組合せではありません。"
+      },
+      {
+        "label": "2",
+        "text": "血液塗抹などのRomanowsky系染色に関係する組合せです。"
+      },
+      {
+        "label": "3",
+        "text": "PAS反応に用いる組合せで、問われた電子染色ではありません。"
+      },
+      {
+        "label": "4",
+        "text": "Sudan IVは脂質染色に使われ、エオジンとの組合せは設問に一致しません。"
+      },
+      {
+        "label": "5",
+        "text": "正解です。どちらも代表的な電子染色に使用される重金属塩です。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Boston University · Staining and Commonly Used Stains",
+        "url": "https://www.bu.edu/phpbin/medlib/histology/m/append02.htm",
+        "locator": "導入とStains Used in Electron Microscopyのheavy metal salts / uranyl acetate / lead citrate、HE・PAS・Sudan・Wrightの本文を確認。名称と用途に限定し、特定分子の免疫標識や試薬の調製方法は扱わない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-14"
   }
 ]
