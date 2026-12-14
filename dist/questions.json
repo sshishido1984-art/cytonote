@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -7926,6 +7926,281 @@
         }
       ],
       "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "practice-0081",
+      "kind": "practice",
+      "number": 81,
+      "domain": "消化器",
+      "topic": "毛細胆管をつくる細胞膜",
+      "title": "毛細胆管をつくる細胞膜",
+      "prompt": "肝の毛細胆管を超微形態で確認します。毛細胆管の管腔を直接つくる構造として適切なものを1つ選んでください。",
+      "options": [
+        "隣接する肝細胞の細胞膜",
+        "類洞内皮細胞だけでできた管壁",
+        "赤血球の細胞膜",
+        "Kupffer細胞だけでできた連続した上皮",
+        "胆管上皮細胞からなる独立した管壁"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "毛細胆管は隣接する肝細胞の細胞膜で囲まれた小さな管腔です。接合装置が周囲の細胞間隙から管腔を隔てています。胆管上皮が管壁をつくる胆管や、血液の通路である類洞とは構成が異なります。胆汁の通る構造でも、部位によって管壁をつくる細胞が違う点に注目します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "正解です。隣り合う肝細胞の細胞膜が管腔をつくります。"
+        },
+        {
+          "label": "2",
+          "text": "類洞の内皮と、毛細胆管を囲む肝細胞膜を混同しています。"
+        },
+        {
+          "label": "3",
+          "text": "赤血球は毛細胆管の管壁を形成しません。"
+        },
+        {
+          "label": "4",
+          "text": "Kupffer細胞は毛細胆管を囲む連続上皮ではありません。"
+        },
+        {
+          "label": "5",
+          "text": "胆管と毛細胆管は区別します。毛細胆管は隣接肝細胞間に形成されます。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Gastrointestinal System II: Micrographs",
+          "url": "https://www.columbia.edu/itc/hs/medical/sbpm_histology_old/lab/lab14_micrograph.html",
+          "locator": "Hepatocytes and SinusoidとBile Canaliculusの本文を確認。後者はラット肝の教材で、毛細胆管の基本構築のみを採用。肝細胞極性の一部の用語表現や画像は使用しない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "id": "practice-0082",
+      "kind": "practice",
+      "number": 82,
+      "domain": "呼吸器",
+      "topic": "気管の基底細胞と内腔面",
+      "title": "気管の基底細胞と内腔面",
+      "prompt": "正常気管の多列上皮で、基底細胞と線毛細胞の位置関係を整理します。基底細胞について適切な説明を1つ選んでください。",
+      "options": [
+        "すべてが上皮表面まで達して運動線毛を出す。",
+        "基底部を離れて、気管軟骨の内部だけに存在する。",
+        "基底側に位置し、通常は内腔面まで達しない。",
+        "血管内皮細胞の別名である。",
+        "肺胞腔の遊離マクロファージと同じ細胞である。"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "気管の基底細胞は上皮の基底部に位置し、線毛細胞や杯細胞のように内腔面まで達しません。細胞核が異なる高さに並ぶ多列上皮を、細胞の位置関係から理解するための所見です。上皮内の基底細胞と、軟骨・血管・肺胞腔にある別の細胞を区別します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "内腔に達する線毛細胞の特徴を基底細胞に当てはめています。"
+        },
+        {
+          "label": "2",
+          "text": "基底細胞は気管上皮の構成細胞であり、軟骨内の細胞ではありません。"
+        },
+        {
+          "label": "3",
+          "text": "正解です。基底部に位置し、内腔面に達しないという対応が適切です。"
+        },
+        {
+          "label": "4",
+          "text": "血管内皮とは別の細胞種です。"
+        },
+        {
+          "label": "5",
+          "text": "基底細胞と肺胞マクロファージは、位置も細胞種も異なります。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Respiratory System: Micrographs",
+          "url": "https://www.columbia.edu/itc/hs/medical/sbpm_histology_old/lab/lab10_micrograph.html",
+          "locator": "Trachea (human)のbasal portionと内腔に達する他の細胞の記述を確認。Tracheal liningの補足例はコウモリと認識し、ヒト気管の基本配置に限定。線毛軸糸の中心微小管の誤記は採用しない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "id": "practice-0083",
+      "kind": "practice",
+      "number": 83,
+      "domain": "婦人科",
+      "topic": "頸管粘液細胞の核上部",
+      "title": "頸管粘液細胞の核上部",
+      "prompt": "正常頸管の粘液分泌上皮で、HE染色では淡明に見える核上部を観察しています。この領域の内容物と組織化学反応の組合せとして適切なものを1つ選んでください。",
+      "options": [
+        "コラーゲン線維束が充満し、核そのものを置換している。",
+        "粘液関連の糖蛋白を含み、PAS反応で赤紫色に示され得る。",
+        "赤血球が正常細胞の核上部を常に占める。",
+        "DNAだけからなり、粘液成分は含まない。",
+        "無構造な空隙なので、正常細胞でも必ず細胞壊死を意味する。"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "正常頸管の粘液分泌細胞の淡い核上部には、粘液関連の糖蛋白を含む顆粒が存在します。教材ではPAS反応による赤紫色の発色が示されています。HEで淡く見える細胞質を、直ちに内容物のない空隙や壊死とみなさず、分泌機能と染色の性質を合わせて理解します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "細胞内の粘液顆粒と、細胞外のコラーゲン線維束を混同しています。"
+        },
+        {
+          "label": "2",
+          "text": "正解です。核上部の粘液関連糖蛋白とPAS反応の対応が適切です。"
+        },
+        {
+          "label": "3",
+          "text": "赤血球が核上部を占めることは、正常頸管粘液細胞の基本像ではありません。"
+        },
+        {
+          "label": "4",
+          "text": "核上部の粘液顆粒の説明を核DNAに置き換えており、適切ではありません。"
+        },
+        {
+          "label": "5",
+          "text": "正常な分泌細胞でも淡明に見えるため、この所見だけで壊死とはいえません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Cervix Uteri",
+          "url": "https://www1.columbia.edu/itc/hs/medical/sbpm_histology_2009/lab/lab19_cervix.html",
+          "locator": "#67 Cervix, Humanのpale-staining supra-nuclear areas / mucoprotein granules / PAS magentaを本文確認。正常粘液細胞の染色性に限定。移行帯の定義や壁の筋量の記述、教材末尾の練習問題は採用しない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "id": "practice-0084",
+      "kind": "practice",
+      "number": 84,
+      "domain": "体腔液・尿・その他",
+      "topic": "正常乳腺導管の筋上皮",
+      "title": "正常乳腺導管の筋上皮",
+      "prompt": "正常乳腺の小導管を観察すると、内腔を覆う上皮細胞の外側に別の細胞層があります。この層を構成する細胞として適切なものを1つ選んでください。",
+      "options": [
+        "赤血球",
+        "軟骨細胞",
+        "神経節細胞",
+        "筋上皮細胞",
+        "破骨細胞"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "正常乳腺の小導管では、内腔側の上皮細胞の周囲に筋上皮細胞が位置します。内腔を覆う細胞と、その外側の細胞を区別する基本的な組織構築です。本問は正常小導管の構成を扱います。細胞層の有無だけから、個別の乳腺病変の良悪性を断定する問題ではありません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "赤血球は正常小導管を取り囲む細胞層を形成しません。"
+        },
+        {
+          "label": "2",
+          "text": "軟骨細胞は正常乳腺小導管の外側の細胞層ではありません。"
+        },
+        {
+          "label": "3",
+          "text": "神経節細胞が小導管を連続して囲む構築ではありません。"
+        },
+        {
+          "label": "4",
+          "text": "正解です。内腔側上皮の周囲に筋上皮細胞が位置します。"
+        },
+        {
+          "label": "5",
+          "text": "破骨細胞は正常乳腺小導管の構成細胞層ではありません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Leeds · Mammary gland",
+          "url": "https://histology.leeds.ac.uk/home/female/frs_breast/",
+          "locator": "冒頭のducts lined by cuboidal or low columnar epithelial cells / surrounded by myoepithelial cellsを本文確認。正常小導管の構築に限定し、腫瘍の筋上皮マーカーや良悪性判定に拡張しない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-15"
+    },
+    {
+      "id": "practice-0085",
+      "kind": "practice",
+      "number": 85,
+      "domain": "総論",
+      "topic": "ギャップ結合のコネクソン",
+      "title": "ギャップ結合のコネクソン",
+      "prompt": "ギャップ結合が隣接する細胞同士を直接連絡する仕組みについて、適切な説明を1つ選んでください。",
+      "options": [
+        "片側の細胞の核膜孔が相手の核内まで延長する。",
+        "細胞間にコラーゲン線維を分泌して、その内部に通路を作る。",
+        "隣接細胞の染色体同士が常に融合する。",
+        "細胞と基底膜の間だけに形成され、隣接細胞とは連絡しない。",
+        "両細胞膜のコネクソンが向かい合い、連続したチャネルを形成する。"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "ギャップ結合では、コネキシンからなるコネクソンが隣接細胞の膜で向かい合い、細胞間の連絡チャネルを形成します。これは細胞を機械的につなぐだけの構造や、核膜孔とは異なります。本問では構造の対応を扱い、通過できる分子の大きさを一律の数値で規定することはしません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "核膜孔は核と細胞質の間の構造で、隣接細胞間のギャップ結合ではありません。"
+        },
+        {
+          "label": "2",
+          "text": "細胞外コラーゲンではなく、両細胞膜の蛋白質複合体が通路を形成します。"
+        },
+        {
+          "label": "3",
+          "text": "ギャップ結合による連絡は、染色体の融合を意味しません。"
+        },
+        {
+          "label": "4",
+          "text": "細胞と基底膜の接着ではなく、隣接細胞同士の連絡構造です。"
+        },
+        {
+          "label": "5",
+          "text": "正解です。向かい合うコネクソンが連続チャネルを作ります。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Leeds · Junctions",
+          "url": "https://histology.leeds.ac.uk/home/cell/cell_junctions/",
+          "locator": "Gap Junctionsのconnexins / connexon / continuous channelの本文を確認。分子量の単位や糖の透過性についての一律の記載は採用せず、構造と細胞間連絡に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-15"
     }
   ]
 }
