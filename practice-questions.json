@@ -4679,5 +4679,280 @@
       }
     ],
     "checkedAt": "2026-12-15"
+  },
+  {
+    "id": "practice-0086",
+    "kind": "practice",
+    "number": 86,
+    "domain": "消化器",
+    "topic": "胃主細胞の分泌極性",
+    "title": "胃主細胞の分泌極性",
+    "prompt": "胃底腺の主細胞を電子顕微鏡で観察しました。粗面小胞体と、放出を待つ大型分泌顆粒がそれぞれ豊富な場所の組合せを、粗面小胞体、顆粒の順に1つ選んでください。",
+    "options": [
+      "腺腔側・基底側",
+      "基底側・腺腔側",
+      "ともに基底側",
+      "ともに腺腔側",
+      "基底側・核内"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      2
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "主細胞はペプシノゲンなどを分泌します。基底側には蛋白合成を担う粗面小胞体が発達し、ゴルジ装置を経た分泌顆粒は放出先である腺腔に面した細胞頂部に集まります。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "合成に関わる構造と放出前の顆粒の分布が逆です。"
+      },
+      {
+        "label": "2",
+        "text": "正解です。基底側での合成と頂部からの放出を対応させます。"
+      },
+      {
+        "label": "3",
+        "text": "顆粒が集中するのは腺腔側です。"
+      },
+      {
+        "label": "4",
+        "text": "粗面小胞体は基底側に発達します。"
+      },
+      {
+        "label": "5",
+        "text": "放出前の顆粒は頂部の細胞質にあります。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Minnesota · EM 026 Chief Cell",
+        "url": "https://www.histologyguide.com/EM-view/EM-026-chief-cell/01-photo-1.html",
+        "locator": "Rough Endoplasmic Reticulum 本文と Secretion Granules の説明。胃主細胞の分泌物と細胞内分布を確認。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  {
+    "id": "practice-0087",
+    "kind": "practice",
+    "number": 87,
+    "domain": "技術",
+    "topic": "マッソン染色の対照標本",
+    "title": "マッソン染色の対照標本",
+    "prompt": "膠原線維を青く染めるマッソン・トリクローム染色で、筋束とその周囲の膠原線維を含む対照切片を観察します。期待される色を筋束、膠原線維の順に1つ選んでください。",
+    "options": [
+      "青・赤",
+      "赤・赤",
+      "青・青",
+      "赤・青",
+      "無色・青"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      4
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "この染色法では筋は赤く、膠原線維は青く染まります。既知の筋束と周囲の結合組織を対にして見ると、両者の色の違いを確認できます。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "筋と膠原線維の色が逆です。"
+      },
+      {
+        "label": "2",
+        "text": "膠原線維には青色を期待します。"
+      },
+      {
+        "label": "3",
+        "text": "筋束には赤色を期待します。"
+      },
+      {
+        "label": "4",
+        "text": "正解です。筋束の赤と膠原線維の青が対照をなします。"
+      },
+      {
+        "label": "5",
+        "text": "筋束も赤く染まります。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Columbia University · Histology Laboratory Manual",
+        "url": "https://www1.columbia.edu/itc/hs/medical/sbpm_histology_2009/histology/histology_stain2.html",
+        "locator": "Masson’s Trichrome Stain の筋と膠原線維の染色結果を確認。青色を用いる処方に限定。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  {
+    "id": "practice-0088",
+    "kind": "practice",
+    "number": 88,
+    "domain": "呼吸器",
+    "topic": "喉頭蓋の軟骨基質",
+    "title": "喉頭蓋の軟骨基質",
+    "prompt": "喉頭蓋の支持組織に軟骨小腔があり、特殊染色で軟骨細胞を取り囲む弾性線維の網が明瞭になりました。この組織を1つ選んでください。",
+    "options": [
+      "硝子軟骨",
+      "線維軟骨",
+      "弾性軟骨",
+      "平滑筋",
+      "弾性線維に富む靱帯"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      3
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "喉頭蓋の弾性軟骨では、軟骨細胞の周囲に弾性線維が網状に分布します。通常のHE染色では硝子軟骨と似て見えるため、線維の分布が鑑別の手がかりです。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "気管にみられる硝子軟骨にはこの密な弾性線維網が特徴的ではありません。"
+      },
+      {
+        "label": "2",
+        "text": "線維軟骨では太い膠原線維束が目立ちます。"
+      },
+      {
+        "label": "3",
+        "text": "正解です。部位と軟骨基質の線維網が一致します。"
+      },
+      {
+        "label": "4",
+        "text": "平滑筋細胞は軟骨小腔に収まりません。"
+      },
+      {
+        "label": "5",
+        "text": "弾性線維だけに注目すると、軟骨小腔と軟骨細胞を説明できません。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Leeds · Types of cartilage",
+        "url": "https://histology.leeds.ac.uk/home/bone/cartilage_types/",
+        "locator": "The three types of cartilage の部位一覧と Elastic cartilage の基質・HE染色の説明を確認。特定の染色液の性能は対象外。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  {
+    "id": "practice-0089",
+    "kind": "practice",
+    "number": 89,
+    "domain": "婦人科",
+    "topic": "卵母細胞を包む透明帯",
+    "title": "卵母細胞を包む透明帯",
+    "prompt": "発育中の卵胞で、卵母細胞とそのすぐ外側の顆粒膜細胞の間に、核を含まない糖蛋白質の層が見えます。この層の名称を1つ選んでください。",
+    "options": [
+      "透明帯",
+      "放線冠",
+      "卵丘",
+      "卵胞腔",
+      "卵胞膜内層"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      1
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "透明帯は卵母細胞の表面を包む糖蛋白質の層です。透明帯の外側に接する細胞の集まりと区別するには、核の有無と卵母細胞からの位置関係に注目します。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "正解です。卵母細胞と顆粒膜細胞の間に形成されます。"
+      },
+      {
+        "label": "2",
+        "text": "放線冠は透明帯の外側を囲む細胞層です。"
+      },
+      {
+        "label": "3",
+        "text": "卵丘は卵母細胞を支え卵胞腔へ突出する顆粒膜細胞の集まりです。"
+      },
+      {
+        "label": "4",
+        "text": "卵胞腔は液体を含む空間です。"
+      },
+      {
+        "label": "5",
+        "text": "卵胞膜内層は顆粒膜より外側に位置します。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Leeds · Ovarian follicles",
+        "url": "https://histology.leeds.ac.uk/home/female/frs_ovarian_fol/",
+        "locator": "一次卵胞の zona pellucida と発育卵胞の antrum、cumulus oophorus、corona radiata の記述。正常卵胞の位置関係を確認。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-19"
+  },
+  {
+    "id": "practice-0090",
+    "kind": "practice",
+    "number": 90,
+    "domain": "体腔液・尿・その他",
+    "topic": "副腎髄質の分泌顆粒",
+    "title": "副腎髄質の分泌顆粒",
+    "prompt": "正常副腎の中央部から採取した組織で、髄質の内分泌細胞を確認しました。その分泌顆粒に蓄えられる物質の組合せを1つ選んでください。",
+    "options": [
+      "アルドステロンとコルチゾール",
+      "コルチゾールと副腎アンドロゲン",
+      "アルドステロンとアドレナリン",
+      "コルチゾールとノルアドレナリン",
+      "アドレナリンとノルアドレナリン"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      5
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "副腎髄質ではカテコールアミンが分泌顆粒に蓄えられます。皮質の各層で産生されるステロイドホルモンと、髄質の分泌物を区別します。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "両方とも皮質由来で、それぞれ球状帯と束状帯が主な産生部位です。"
+      },
+      {
+        "label": "2",
+        "text": "いずれも皮質で産生され、主に束状帯と網状帯に対応します。"
+      },
+      {
+        "label": "3",
+        "text": "アドレナリンは髄質由来ですが、アルドステロンは皮質球状帯由来です。"
+      },
+      {
+        "label": "4",
+        "text": "ノルアドレナリンは髄質由来ですが、コルチゾールは主に皮質束状帯由来です。"
+      },
+      {
+        "label": "5",
+        "text": "正解です。どちらも髄質に蓄えられるカテコールアミンです。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Leeds · Adrenal gland",
+        "url": "https://histology.leeds.ac.uk/home/glandular/adrenal/",
+        "locator": "皮質各層の分泌物と髄質の顆粒内カテコールアミンの記述を確認。髄質全体を対象とし、個々の細胞での共存は問わない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-19"
   }
 ]
