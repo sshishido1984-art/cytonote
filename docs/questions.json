@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -8476,6 +8476,281 @@
         }
       ],
       "checkedAt": "2026-12-19"
+    },
+    {
+      "id": "practice-0091",
+      "kind": "practice",
+      "number": 91,
+      "domain": "婦人科",
+      "topic": "コイロサイトの核と核周囲明庭",
+      "title": "コイロサイトの核と核周囲明庭",
+      "prompt": "子宮頸部の扁平上皮細胞に核周囲の明るい領域が見えます。典型的なコイロサイトの所見として最もよく合う組合せを1つ選んでください。",
+      "options": [
+        "小型円形核と細い均一な明庭",
+        "腫大した淡い核と目立つ核小体のみ",
+        "腫大した濃染核、核縁の不整と広く不整形な明庭",
+        "正常大の平滑な核と広い明庭",
+        "小型の濃縮核と細胞辺縁の空胞"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "核周囲の抜けを見つけたら、その形と核の異型を別々に確認します。典型例では核が大きく濃くなり、核の輪郭が不整で、その周囲に広い不整形の明庭がみられます。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "小型の円形核と均一な明庭では核異型が乏しい所見です。"
+        },
+        {
+          "label": "2",
+          "text": "核小体の目立ち方だけでは核濃染や核縁不整を示せません。"
+        },
+        {
+          "label": "3",
+          "text": "正解です。核の異型と特徴的な明庭がそろっています。"
+        },
+        {
+          "label": "4",
+          "text": "明庭が広くても核の腫大や輪郭不整が欠けています。"
+        },
+        {
+          "label": "5",
+          "text": "細胞辺縁の空胞は核を取り囲む明庭とは位置が違います。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Cervical Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2025/06/Cervical-cytology.pdf",
+          "locator": "Low-Grade Squamous Intraepithelial Lesion の核所見と Perinuclear Halos の形を確認。典型像の認識に限定し、個別標本の判定やHPV型の推定は扱わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "practice-0092",
+      "kind": "practice",
+      "number": 92,
+      "domain": "体腔液・尿・その他",
+      "topic": "中皮細胞間の窓の見つけ方",
+      "title": "中皮細胞間の窓の見つけ方",
+      "prompt": "胸水標本で隣り合う中皮細胞に「窓」があると記録されました。焦点を合わせて確認すべき場所を1つ選んでください。",
+      "options": [
+        "一つの核の内部",
+        "隣接する細胞の向かい合う辺縁の間",
+        "核とその周囲の細胞質の境界",
+        "細胞集塊の外周と背景の境界",
+        "一つの細胞の細胞質内"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "中皮細胞の表面には微絨毛があります。隣り合う細胞の縁をたどると、互いの間に小さな隙間が見えることがあります。この隙間が「窓」です。窓だけで良悪性を決めることはできません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "核内の明るい部分を指す用語ではありません。"
+        },
+        {
+          "label": "2",
+          "text": "正解です。向かい合う二つの細胞の間を観察します。"
+        },
+        {
+          "label": "3",
+          "text": "核周囲は同じ細胞の内部にあります。"
+        },
+        {
+          "label": "4",
+          "text": "集塊の外側の空間には向かい合う細胞がありません。"
+        },
+        {
+          "label": "5",
+          "text": "細胞質内の空胞と区別するには両側の細胞境界を追います。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Effusion Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2020/04/Effusion-Cytology-2.pdf",
+          "locator": "Normal Components の Mesothelial Cells、Lacy skirt と windows の記載を確認。表面微絨毛と細胞間隙の関係に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "practice-0093",
+      "kind": "practice",
+      "number": 93,
+      "domain": "呼吸器",
+      "topic": "喀痰の粘液らせんと結晶",
+      "title": "喀痰の粘液らせんと結晶",
+      "prompt": "喘息発作後の喀痰に、濃く染まる芯を淡い粘液が取り巻く構造と、細長い菱形の結晶が混在しています。前者と後者の名称を順に1つ選んでください。",
+      "options": [
+        "シャルコー・ライデン結晶とクルシュマンらせん体",
+        "好酸球とクルシュマンらせん体",
+        "クルシュマンらせん体と好酸球",
+        "シャルコー・ライデン結晶と好酸球",
+        "クルシュマンらせん体とシャルコー・ライデン結晶"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "クルシュマンらせん体では中心の濃い部分と周囲の淡い粘液に注目します。シャルコー・ライデン結晶は好酸球に由来する細長い結晶です。好酸球そのものと、そこから生じた結晶を区別します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "粘液性構造と結晶の順序が逆です。"
+        },
+        {
+          "label": "2",
+          "text": "濃い芯を粘液が囲むのはらせん体で、菱形の結晶はらせん体ではありません。"
+        },
+        {
+          "label": "3",
+          "text": "前者は合いますが、後者は好酸球に由来する結晶です。"
+        },
+        {
+          "label": "4",
+          "text": "前者は粘液性構造であり、後者に細胞の形態はありません。"
+        },
+        {
+          "label": "5",
+          "text": "正解です。粘液の巻き方と結晶の外形がそれぞれ一致します。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Loyola University Chicago · Pulmonary Pathology, Asthma",
+          "url": "https://www.meddean.luc.edu/lumen/meded/medicine/pulmonar/path/lpath9c.htm",
+          "locator": "Asthma 冒頭の発作後の喀痰所見。らせん体の芯と粘液、結晶の形と好酸球との関連を確認。疾患特異性は問わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "practice-0094",
+      "kind": "practice",
+      "number": 94,
+      "domain": "総論",
+      "topic": "末梢血の単球を見分ける",
+      "title": "末梢血の単球を見分ける",
+      "prompt": "正常末梢血の塗抹標本で、白血球の中でも大型で、核の片側が深くくぼみ腎臓のような形を示す細胞を見つけました。分葉はなく、粗大な顆粒も目立ちません。最も典型的に合う細胞を1つ選んでください。",
+      "options": [
+        "単球",
+        "分葉核好中球",
+        "好酸球",
+        "好塩基球",
+        "小リンパ球"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "単球は末梢血の白血球の中で大型です。核には深いくぼみがみられ、腎形や馬蹄形を示すことがあります。核のくぼみを、細い部分で複数の核葉がつながる分葉と区別します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "正解です。大型の細胞と深くくぼんだ核の組合せが合います。"
+        },
+        {
+          "label": "2",
+          "text": "分葉核好中球なら複数の核葉が識別できます。"
+        },
+        {
+          "label": "3",
+          "text": "典型的な好酸球では強く好酸性に染まる顆粒が目立ちます。"
+        },
+        {
+          "label": "4",
+          "text": "好塩基球では濃く染まる粗大な顆粒が目立ちます。"
+        },
+        {
+          "label": "5",
+          "text": "小リンパ球は小型で、丸い核が細胞の大部分を占めます。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Southern Illinois University · Blood Cells",
+          "url": "https://histology.siu.edu/intro/bldcells.htm",
+          "locator": "Leukocytes の Monocytes と各顆粒球、リンパ球の形態記述。正常末梢血塗抹での典型的な大きさ・核形・顆粒を比較。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "practice-0095",
+      "kind": "practice",
+      "number": 95,
+      "domain": "技術",
+      "topic": "酸性ホスファターゼ反応で示す小器官",
+      "title": "酸性ホスファターゼ反応で示す小器官",
+      "prompt": "酵素組織化学の実習で、酸性ホスファターゼの作用で遊離したリン酸を鉛塩として捕捉し、硫化鉛の黒い沈着に変えました。この反応で分布を調べる代表的な細胞小器官を1つ選んでください。",
+      "options": [
+        "ミトコンドリア",
+        "リボソーム",
+        "中心体",
+        "リソソーム",
+        "核小体"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "リソソームには酸性ホスファターゼが含まれます。この方法では酵素の作用で生じたリン酸を沈殿させ、黒い反応産物として観察します。黒色は酵素そのものの色ではありません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "ミトコンドリアの呼吸鎖の活性を示す反応ではありません。"
+        },
+        {
+          "label": "2",
+          "text": "リボソームの蛋白合成を検出する操作は含まれていません。"
+        },
+        {
+          "label": "3",
+          "text": "中心体の微小管形成を可視化する反応ではありません。"
+        },
+        {
+          "label": "4",
+          "text": "正解です。リソソームに含まれる酸性ホスファターゼの活性を利用します。"
+        },
+        {
+          "label": "5",
+          "text": "核小体でのリボソームRNA合成を標識する方法ではありません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Histology Laboratory Manual",
+          "url": "https://www1.columbia.edu/itc/hs/medical/sbpm_histology_2009/histology/histology_stain2.html",
+          "locator": "Acid phosphatase reaction の標的小器官、リン酸鉛の沈殿と硫化鉛への変換を確認。代表的用途に限定し、酵素の局在が一か所だけとは仮定しない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-20"
     }
   ]
 }
