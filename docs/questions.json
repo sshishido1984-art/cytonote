@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -8751,6 +8751,281 @@
         }
       ],
       "checkedAt": "2026-12-20"
+    },
+    {
+      "id": "practice-0096",
+      "kind": "practice",
+      "number": 96,
+      "domain": "消化器",
+      "topic": "耳下腺穿刺で背景を読む",
+      "title": "耳下腺穿刺で背景を読む",
+      "prompt": "耳下腺の穿刺標本に、豊富な好酸性顆粒状の細胞質をもつ異型の乏しい上皮集塊があります。ワルチン腫瘍の典型像を支持する追加所見として、最も適切なものを1つ選んでください。",
+      "options": [
+        "上皮集塊のほかには赤血球だけがみられる",
+        "異染性を示す線維状の基質に筋上皮細胞が混じる",
+        "正常な唾液腺房だけが散在する",
+        "多数のリンパ球に加え、組織球と無定形の残渣がみられる",
+        "リンパ球を欠き、同じ上皮細胞だけが続く"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "顆粒状の細胞質をもつオンコサイトを見つけたら、集塊の外にも目を向けます。リンパ球に富む背景に、嚢胞内容を示唆する組織球や残渣が加わると、ワルチン腫瘍に典型的な組合せになります。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "血液だけではリンパ組織や嚢胞成分の存在を判断できません。"
+        },
+        {
+          "label": "2",
+          "text": "線維状の異染性基質と筋上皮細胞の組合せは多形腺腫を考える手がかりです。"
+        },
+        {
+          "label": "3",
+          "text": "正常腺房は周囲の唾液腺からも採取されます。"
+        },
+        {
+          "label": "4",
+          "text": "正解です。リンパ組織と嚢胞成分の両方を示唆します。"
+        },
+        {
+          "label": "5",
+          "text": "オンコサイトだけではオンコサイトーマなどとの区別が困難です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Salivary Gland",
+          "url": "https://schaberg.faculty.ucdavis.edu/salivary-gland/",
+          "locator": "Warthin’s tumor、Pleomorphic adenoma、Oncocytic lesion の標本記載を比較。典型像を支持する所見に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "practice-0097",
+      "kind": "practice",
+      "number": 97,
+      "domain": "技術",
+      "topic": "リンパ節の鍍銀標本で線維を見分ける",
+      "title": "リンパ節の鍍銀標本で線維を見分ける",
+      "prompt": "リンパ節を鍍銀し、アゾカルミンで対比染色しました。皮質のリンパ小節を支える細い網目と、外側の被膜の太い膠原線維が見えます。この方法での色を網目、被膜の順に1つ選んでください。",
+      "options": [
+        "赤褐色・黒色",
+        "黒色・赤褐色",
+        "黒色・黒色",
+        "赤褐色・赤褐色",
+        "無色・黒色"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "細い細網線維は銀の沈着で黒く見え、リンパ小節の支持構造をたどれます。被膜のⅠ型コラーゲン線維はアゾカルミンで赤褐色に染まります。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "銀で黒く見える細網線維と対比染色された被膜の色が逆です。"
+        },
+        {
+          "label": "2",
+          "text": "正解です。黒い網目と赤褐色の被膜が区別できます。"
+        },
+        {
+          "label": "3",
+          "text": "被膜の太い膠原線維はこの標本では赤褐色です。"
+        },
+        {
+          "label": "4",
+          "text": "細網線維には銀が沈着し、黒く見えます。"
+        },
+        {
+          "label": "5",
+          "text": "網目は黒く可視化され、被膜は赤褐色です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Reticular Connective Tissue",
+          "url": "https://histologylab.ctl.columbia.edu/lab03/reticular-connective-tissue/",
+          "locator": "リンパ節の cortical nodules と capsule の記載を確認。アゾカルミン対比染色を併用した教材の標本に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "practice-0098",
+      "kind": "practice",
+      "number": 98,
+      "domain": "呼吸器",
+      "topic": "肺小細胞癌の核の圧排像",
+      "title": "肺小細胞癌の核の圧排像",
+      "prompt": "気管支擦過標本で、細胞質が乏しく、隣の細胞の核に押されて互いの核の輪郭がかみ合う小型細胞集塊を認めます。肺小細胞癌の典型像と最も整合するクロマチンと核小体の組合せを1つ選んでください。",
+      "options": [
+        "微細顆粒状で核小体は目立たない",
+        "微細顆粒状で大型核小体が明瞭",
+        "粗大な塊状で核小体は目立たない",
+        "粗大な塊状で大型核小体が明瞭",
+        "均一な無構造で大型核小体が複数ある"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "核が互いに押し合って輪郭が変形する所見を核モールディングと呼びます。肺小細胞癌の典型例では細胞質が少なく、核内には細かい顆粒状のクロマチンが見え、核小体は目立ちません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "正解です。核の外形に加えて核内の所見も一致します。"
+        },
+        {
+          "label": "2",
+          "text": "クロマチンの細かさは合いますが、大型核小体が目立つ点が合いません。"
+        },
+        {
+          "label": "3",
+          "text": "核小体の所見は合いますが、粗い塊状のクロマチンは典型像と異なります。"
+        },
+        {
+          "label": "4",
+          "text": "クロマチンの粗さと核小体の目立ち方がともに異なります。"
+        },
+        {
+          "label": "5",
+          "text": "微細な顆粒状の構造を欠き、大型核小体も目立つため合いません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Lung Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2024/06/Lung-Cyto.pdf",
+          "locator": "Small Cell Carcinoma の細胞質量、nuclear molding、クロマチンと核小体を確認。典型像の比較に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "practice-0099",
+      "kind": "practice",
+      "number": 99,
+      "domain": "婦人科",
+      "topic": "頸部細胞診で酵母と仮性菌糸を読む",
+      "title": "頸部細胞診で酵母と仮性菌糸を読む",
+      "prompt": "子宮頸部の塗抹標本に、卵円形の酵母様構造と分枝する仮性菌糸が一緒にみられます。この組合せが最も強く示唆するものを1つ選んでください。",
+      "options": [
+        "細菌性腟症に伴う細菌叢の変化",
+        "単純ヘルペスウイルスによる細胞変化",
+        "カンジダ属の存在",
+        "放線菌の集塊",
+        "扁平上皮細胞のコイロサイトーシス"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "カンジダを考える手がかりは、糸状の構造とともに酵母型が見えることです。背景の炎症の強さだけで判断せず、両方の形を探します。細胞像から症状の有無までは判断できません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "細菌性腟症では小型の細菌が扁平上皮細胞の表面を覆うクルー細胞が手がかりです。"
+        },
+        {
+          "label": "2",
+          "text": "ヘルペスでは核の圧排やすりガラス状の核など、宿主細胞の核変化に注目します。"
+        },
+        {
+          "label": "3",
+          "text": "正解です。酵母型と仮性菌糸の組合せが特徴です。"
+        },
+        {
+          "label": "4",
+          "text": "放線菌は細菌で、酵母型と仮性菌糸の組合せを示しません。"
+        },
+        {
+          "label": "5",
+          "text": "コイロサイトーシスは扁平上皮細胞の核異型と核周囲の明庭に注目する所見です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Cervical Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2025/06/Cervical-cytology.pdf",
+          "locator": "Candida、Herpes、Shift in flora、Actinomyces、LSIL の形態記載を比較。菌種の確定や治療適応は扱わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "practice-0100",
+      "kind": "practice",
+      "number": 100,
+      "domain": "体腔液・尿・その他",
+      "topic": "甲状腺乳頭癌で注目する核所見",
+      "title": "甲状腺乳頭癌で注目する核所見",
+      "prompt": "甲状腺穿刺標本で、細胞集塊の形だけでは乳頭状構造かどうか判断できません。乳頭癌の典型的な核所見を探すとき、併せて確認したい二つの所見を1つ選んでください。",
+      "options": [
+        "核の縦溝と細胞質内の粘液空胞",
+        "核の縦溝と核外のコロイド塊",
+        "核内細胞質封入体と集塊中心の血管",
+        "核内細胞質封入体と細胞質の好酸性顆粒",
+        "核の縦溝と核内細胞質封入体"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "核の長軸に沿う溝と、核内に細胞質が入り込んだように見える封入体が手がかりです。核内細胞質封入体は核内偽封入体とも呼ばれます。これらはほかの核所見や集塊構造と合わせて評価します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "粘液空胞は細胞質の所見です。核の縦溝だけが該当します。"
+        },
+        {
+          "label": "2",
+          "text": "コロイド塊は核の外にあり、核内の構造ではありません。"
+        },
+        {
+          "label": "3",
+          "text": "血管は集塊構造を評価する手がかりです。核の形態とは分けて記録します。"
+        },
+        {
+          "label": "4",
+          "text": "好酸性顆粒は細胞質の所見で、核内細胞質封入体とは観察する場所が違います。"
+        },
+        {
+          "label": "5",
+          "text": "正解です。核の輪郭に沿う溝と核内に見える偽封入体を確認します。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Thyroid Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2023/11/Thyroid-Cytology.pdf",
+          "locator": "Papillary Thyroid Carcinoma の Architecture と核所見の longitudinal nuclear grooves、INPI を確認。単独所見の特異性は問わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-21"
     }
   ]
 }
