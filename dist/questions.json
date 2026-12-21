@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -9026,6 +9026,281 @@
         }
       ],
       "checkedAt": "2026-12-21"
+    },
+    {
+      "id": "practice-0101",
+      "kind": "practice",
+      "number": 101,
+      "domain": "総論",
+      "topic": "間期核の染まり方と転写",
+      "title": "間期核の染まり方と転写",
+      "prompt": "間期核の電子顕微鏡像で、領域Aには凝集した濃いクロマチンが、領域Bには分散した淡いクロマチンが見えます。一般に転写が活発な側の領域とその名称を1つ選んでください。",
+      "options": [
+        "Aのユークロマチン",
+        "Aのヘテロクロマチン",
+        "Bのヘテロクロマチン",
+        "Bのユークロマチン",
+        "AとBに共通する核小体"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "クロマチンが分散している領域Bはユークロマチン（真正染色質）です。一般に転写が活発な領域は淡く見えます。濃く見える部分ほど転写が活発だと考えないようにしましょう。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "Aは凝集しているのでヘテロクロマチンに相当します。"
+        },
+        {
+          "label": "2",
+          "text": "Aの名称は合っていますが、一般に転写活性は低い側です。"
+        },
+        {
+          "label": "3",
+          "text": "Bの分散した状態はユークロマチンに対応します。"
+        },
+        {
+          "label": "4",
+          "text": "正解です。分散した構造と転写活性を関連付けます。"
+        },
+        {
+          "label": "5",
+          "text": "核小体は、凝集度の異なる二つの染色質を総称する言葉ではありません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Texas A&M University · Nucleus and Mitosis",
+          "url": "https://vetmed.tamu.edu/files/histology-resources/2%20VIBS%20443%20and%20602%20Histology%20Lectures/PDF/8%20Nucleus%20and%20Mitosis.pdf",
+          "locator": "Heterochromatin と Euchromatin の模式図と転写活性の対比を確認。染色質の一般的な傾向に限定し、個別遺伝子の発現量は問わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "practice-0102",
+      "kind": "practice",
+      "number": 102,
+      "domain": "消化器",
+      "topic": "膵の充実性偽乳頭状腫瘍の細胞配列",
+      "title": "膵の充実性偽乳頭状腫瘍の細胞配列",
+      "prompt": "膵腫瘤の穿刺標本に、小型で比較的均一な細胞が多数散在しています。充実性偽乳頭状腫瘍（SPN）を考えたとき、集塊で偽乳頭状の配列を最もよく示す所見を1つ選んでください。",
+      "options": [
+        "均一な細胞が平面的な蜂巣状シートを作る",
+        "細く分岐する血管を含む間質の軸に細胞が付着する",
+        "細胞が中心の空隙を囲んで小さな腺腔を作る",
+        "孤立した細胞だけが血液中に浮遊する",
+        "細胞成分のない粘液様物質が広がる"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "SPNでは細胞同士の結合が緩く、散在する細胞に混じって、細い血管を含む間質に沿って細胞が残ることがあります。低倍率で枝分かれを探し、軸と細胞の位置関係を確かめます。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "平面的なシートからは間質の軸に沿う配列を確認できません。"
+        },
+        {
+          "label": "2",
+          "text": "正解です。分岐した繊細な軸に細胞が付着する点が手がかりです。"
+        },
+        {
+          "label": "3",
+          "text": "中心が腔である配列と、中心に血管を含む軸がある配列を区別します。"
+        },
+        {
+          "label": "4",
+          "text": "孤立細胞はSPNでもみられますが、集塊の構造は評価できません。"
+        },
+        {
+          "label": "5",
+          "text": "粘液様の間質があっても、細胞の付着がなければ配列は確認できません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Utah · ARUP, Solid pseudopapillary neoplasm",
+          "url": "https://arup.utah.edu/sites/default/files/Edu_Media/pdfs/mcmurtry-panc-pcap25_lecture-slides.pdf",
+          "locator": "Solid pseudopapillary neoplasm（SPN）の細胞の均一性、結合性、delicate fibrovascular cores の記載を確認。形態の理解に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "practice-0103",
+      "kind": "practice",
+      "number": 103,
+      "domain": "婦人科",
+      "topic": "表層細胞と中層細胞の核を比較する",
+      "title": "表層細胞と中層細胞の核を比較する",
+      "prompt": "子宮頸部の正常扁平上皮細胞を比較します。どちらも多角形で細胞質が豊富です。甲は小さな濃縮核、乙は甲より大きくクロマチンが微細顆粒状の円形核をもちます。甲、乙の順で最も適切な組合せを1つ選んでください。",
+      "options": [
+        "表層細胞・中層細胞",
+        "中層細胞・表層細胞",
+        "傍基底細胞・中層細胞",
+        "表層細胞・傍基底細胞",
+        "中層細胞・頸管腺細胞"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "表層細胞は細胞質が豊富で核が小さく濃縮します。中層細胞も細胞質が豊富ですが、核はより大きく微細なクロマチンを観察できます。細胞質の色だけに頼らず核の大きさと質感を比較します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "正解です。甲の濃縮核と乙の微細な核クロマチンがそれぞれ対応します。"
+        },
+        {
+          "label": "2",
+          "text": "核の特徴が逆です。小さな濃縮核は表層細胞に典型的です。"
+        },
+        {
+          "label": "3",
+          "text": "傍基底細胞では甲のような豊富な細胞質は典型的ではありません。"
+        },
+        {
+          "label": "4",
+          "text": "乙は細胞質が豊富な多角形の細胞で、中層細胞に合います。"
+        },
+        {
+          "label": "5",
+          "text": "甲の濃縮核は表層細胞を示唆し、乙には頸管腺細胞に典型的な円柱形や核の偏在が示されていません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Cervical Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2025/06/Cervical-cytology.pdf",
+          "locator": "The Cells の Superficial、Intermediate、Basal/Parabasal、Endocervical Cells の核と細胞質を比較。正常細胞の典型像に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "practice-0104",
+      "kind": "practice",
+      "number": 104,
+      "domain": "技術",
+      "topic": "コンゴーレッド染色と偏光観察",
+      "title": "コンゴーレッド染色と偏光観察",
+      "prompt": "アミロイド沈着が確認されている陽性対照切片をコンゴーレッドで染色しました。明視野で赤色から桃色に見える沈着部を偏光で観察したとき、典型的に期待する所見を1つ選んでください。",
+      "options": [
+        "核だけが青く染まる",
+        "沈着部に黒い顆粒が析出する",
+        "沈着部が完全に消え、常に暗く見える",
+        "細胞質全体が均一な赤色蛍光を発する",
+        "沈着部にリンゴ緑色の複屈折がみられる"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "明視野で赤色から桃色の沈着部を確認し、偏光で同じ位置を観察します。コンゴーレッドで染まったアミロイドの典型的な所見はリンゴ緑色の複屈折です。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "確認する対象は細胞外の沈着物です。核の色では判定しません。"
+        },
+        {
+          "label": "2",
+          "text": "この染色では黒い沈殿の形成を指標にしません。"
+        },
+        {
+          "label": "3",
+          "text": "典型的な陽性像では偏光下で複屈折を確認できます。"
+        },
+        {
+          "label": "4",
+          "text": "蛍光観察と偏光観察は異なり、観察対象も細胞質全体ではありません。"
+        },
+        {
+          "label": "5",
+          "text": "正解です。明視野で確認した沈着部の複屈折を評価します。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Utah · Congo Red, Putchler’s Modification",
+          "url": "https://webpath.med.utah.edu/HISTHTML/MANUALS/CONGORED.PDF",
+          "locator": "Principle、Control、Results で細胞外沈着、陽性対照、明視野の色と典型的な偏光所見を確認。アミロイドの病型は扱わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "practice-0105",
+      "kind": "practice",
+      "number": 105,
+      "domain": "体腔液・尿・その他",
+      "topic": "尿細胞診の依頼書と採取方法",
+      "title": "尿細胞診の依頼書と採取方法",
+      "prompt": "腫瘍の検索を目的に膀胱を洗浄して得た検体が届きました。フロリダ大学病理検査室の提出要領に照らし、依頼書で採取方法を正確に伝える記載を1つ選んでください。",
+      "options": [
+        "自然尿",
+        "カテーテル尿",
+        "膀胱洗浄液",
+        "尿路由来、採取法不明",
+        "膀胱由来の液体、採取法は省略"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "この提出要領では自然尿、カテーテル尿、膀胱洗浄液を区別して伝えます。採取に使った器具だけで判断せず、洗浄して回収した液体であることを記載します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "自然排尿で得た検体を指すため、今回の採取方法と異なります。"
+        },
+        {
+          "label": "2",
+          "text": "カテーテルで尿を採取する場合と、膀胱を洗浄して回収する場合は区別します。"
+        },
+        {
+          "label": "3",
+          "text": "正解です。膀胱を洗浄して得たことが明確に伝わります。"
+        },
+        {
+          "label": "4",
+          "text": "洗浄による採取と判明しているため、不明とする必要はありません。"
+        },
+        {
+          "label": "5",
+          "text": "臓器名だけでは尿を採取したのか洗浄液を回収したのか区別できません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Florida · Specimen Collection Procedures: Cytology",
+          "url": "https://pathlabs.ufl.edu/client-services/specimen-shipping/specimen-collection-procedures-cytology/",
+          "locator": "Urinary tract (for cancer detection) の提出時に明記する検体区分を確認。同施設の採取法の表記に限定し、保存条件は問わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-22"
     }
   ]
 }
