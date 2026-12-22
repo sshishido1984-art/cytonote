@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -9301,6 +9301,281 @@
         }
       ],
       "checkedAt": "2026-12-22"
+    },
+    {
+      "id": "practice-0106",
+      "kind": "practice",
+      "number": 106,
+      "domain": "総論",
+      "topic": "間期の核と細胞質をつなぐ構造",
+      "title": "間期の核と細胞質をつなぐ構造",
+      "prompt": "間期の細胞で、核内で組み立てられたリボソーム大サブユニットが細胞質へ移動します。核膜を越えるときに通る構造を1つ選んでください。",
+      "options": [
+        "核小体",
+        "核膜孔複合体",
+        "粗面小胞体の内腔",
+        "ゴルジ装置の小胞",
+        "中間径フィラメント"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "間期には核膜が保たれたまま、核膜孔複合体を介して核内と細胞質の間で物質が移動します。リボソーム大サブユニットの組み立てに関わる場所と、核から出るときの通路を区別します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "核小体はサブユニットの形成に関わりますが、核膜を貫く通路ではありません。"
+        },
+        {
+          "label": "2",
+          "text": "正解です。核膜孔複合体が核と細胞質の間の輸送を担います。"
+        },
+        {
+          "label": "3",
+          "text": "粗面小胞体の内腔に入ってから細胞質に出る経路ではありません。"
+        },
+        {
+          "label": "4",
+          "text": "核内からのサブユニットの輸送にゴルジ小胞は使われません。"
+        },
+        {
+          "label": "5",
+          "text": "中間径フィラメントは核膜を支える役割をもち、輸送孔を通る経路とは異なります。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Texas A&M University · Nucleus and Mitosis",
+          "url": "https://vetmed.tamu.edu/files/histology-resources/2%20VIBS%20443%20and%20602%20Histology%20Lectures/PDF/8%20Nucleus%20and%20Mitosis.pdf",
+          "locator": "Nuclear envelope の nuclear cytoplasmic exchange と Ribosomal large subunit の記載を確認。間期の輸送経路に限定し、孔径は問わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "practice-0107",
+      "kind": "practice",
+      "number": 107,
+      "domain": "消化器",
+      "topic": "唾液腺の穿刺標本で基質と細胞を対応させる",
+      "title": "唾液腺の穿刺標本で基質と細胞を対応させる",
+      "prompt": "唾液腺の穿刺標本で異染性を示す基質が目立ちます。多形腺腫の典型像に最もよく合う基質の形と細胞の組合せを1つ選んでください。",
+      "options": [
+        "境界明瞭な硝子様球を小型の基底細胞様細胞が取り囲む",
+        "嚢胞内容に組織球だけが混じる",
+        "リンパ球に富む背景にオンコサイトの集塊がある",
+        "線維状の基質に異型の乏しい筋上皮細胞と上皮細胞が混じる",
+        "血液を背景に正常腺房のみがみられる"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "異染性が見えたら、基質が線維状に広がるか、境界の明瞭な球状かを確認します。多形腺腫の典型例では線維状の基質と、そこに混じる上皮細胞および筋上皮細胞が手がかりです。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "基底細胞様細胞が硝子様球を囲む配列では、ほかの基底細胞様腫瘍も鑑別に挙がります。"
+        },
+        {
+          "label": "2",
+          "text": "嚢胞内容と組織球だけでは上皮と筋上皮の両成分を確認できません。"
+        },
+        {
+          "label": "3",
+          "text": "この組合せはワルチン腫瘍を考える手がかりです。"
+        },
+        {
+          "label": "4",
+          "text": "正解です。基質の形と二つの細胞成分がそろっています。"
+        },
+        {
+          "label": "5",
+          "text": "正常腺房だけでは腫瘍性の基質と細胞の関係を評価できません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Salivary Gland",
+          "url": "https://schaberg.faculty.ucdavis.edu/salivary-gland/",
+          "locator": "Pleomorphic adenoma、Basaloid salivary gland neoplasm、Warthin’s tumor の穿刺所見を比較。典型像の識別に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "practice-0108",
+      "kind": "practice",
+      "number": 108,
+      "domain": "呼吸器",
+      "topic": "気管支擦過標本で角化を見分ける",
+      "title": "気管支擦過標本で角化を見分ける",
+      "prompt": "気管支擦過のパパニコロウ染色で、濃染する不整な核をもつ多角形の異型細胞を認めます。角化を伴う扁平上皮癌を支持する細胞質の特徴を1つ選んでください。",
+      "options": [
+        "淡く泡沫状で境界が不鮮明",
+        "ほとんど見えず裸核状",
+        "厚みがあり橙色に染まり境界が明瞭",
+        "大きな粘液空胞で核が一側に偏る",
+        "頂部にそろった線毛をもつ"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "角化した扁平上皮癌細胞では、パパニコロウ染色で厚い細胞質が橙色に染まり、輪郭がくっきり見えることがあります。橙色だけで悪性とせず、核の不整や濃染も併せて評価します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "淡く境界が不鮮明な細胞質は、角化細胞の厚く明瞭な輪郭と合いません。"
+        },
+        {
+          "label": "2",
+          "text": "裸核状では角化を示す細胞質を確認できません。"
+        },
+        {
+          "label": "3",
+          "text": "正解です。厚い細胞質の橙色好性と明瞭な境界が手がかりです。"
+        },
+        {
+          "label": "4",
+          "text": "粘液による核の偏在は粘液産生を考える所見です。"
+        },
+        {
+          "label": "5",
+          "text": "線毛は気道の線毛円柱上皮を見分ける手がかりです。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Lung Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2024/06/Lung-Cyto.pdf",
+          "locator": "Squamous Cell Carcinoma の Orangeophilia on Pap、細胞境界、核形を確認。角化を示す例に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "practice-0109",
+      "kind": "practice",
+      "number": 109,
+      "domain": "婦人科",
+      "topic": "子宮頸部細胞診でみる核の辺縁化",
+      "title": "子宮頸部細胞診でみる核の辺縁化",
+      "prompt": "頸部標本の多核細胞で、隣り合う核が互いに押し合って変形し、クロマチンが核の縁に偏っています。この三つの所見がそろうとき、最も考えやすいものを1つ選んでください。",
+      "options": [
+        "単純ヘルペスウイルスによる細胞変化",
+        "カンジダの仮性菌糸",
+        "細菌性腟症のクルー細胞",
+        "コイロサイトの核周囲明庭",
+        "正常表層細胞の核濃縮"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "ヘルペスによる代表的な変化は、多核化、核同士の圧排による変形、クロマチンの辺縁化です。核の内側でクロマチンが偏っているのか、核の外側の細胞質が明るいのかを区別します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "正解です。多核化、核の圧排、クロマチンの辺縁化がそろいます。"
+        },
+        {
+          "label": "2",
+          "text": "仮性菌糸は真菌の構造で、上皮細胞の核変化とは異なります。"
+        },
+        {
+          "label": "3",
+          "text": "クルー細胞では細胞表面を覆う細菌に注目します。"
+        },
+        {
+          "label": "4",
+          "text": "核周囲明庭は核の外側にある細胞質の所見です。"
+        },
+        {
+          "label": "5",
+          "text": "表層細胞の小さな濃縮核では複数の核が押し合う像を説明できません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Cervical Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2025/06/Cervical-cytology.pdf",
+          "locator": "Herpes の 3 M’s と Candida、Clue Cells、LSIL、Superficial Cells の記述を比較。形態からの推定に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "practice-0110",
+      "kind": "practice",
+      "number": 110,
+      "domain": "技術",
+      "topic": "神経細胞の突起をたどる銀染色",
+      "title": "神経細胞の突起をたどる銀染色",
+      "prompt": "神経組織の実習で、ほぼ無色の背景に一部の細胞だけが黒く浮かび、細胞体から細い突起の先までたどれました。銀の沈着を利用してこの像を得る方法を1つ選んでください。",
+      "options": [
+        "ニッスル染色",
+        "マッソン・トリクローム染色",
+        "PAS反応",
+        "酸性ホスファターゼ反応",
+        "ゴルジ鍍銀法"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "ゴルジ鍍銀法では神経細胞やグリア細胞の一部に銀が沈着します。周囲の細胞の多くが染まらないため、個々の細胞体から伸びる突起を追いやすくなります。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "ニッスル染色は塩基性色素で核酸に富む部分を染めます。"
+        },
+        {
+          "label": "2",
+          "text": "筋や膠原線維を色分けする方法で、突起に銀を沈着させません。"
+        },
+        {
+          "label": "3",
+          "text": "PAS反応では糖質などを赤紫色に示します。"
+        },
+        {
+          "label": "4",
+          "text": "黒い反応産物を生じる方法もありますが、リソソームの酵素活性を利用します。"
+        },
+        {
+          "label": "5",
+          "text": "正解です。まばらに染まる細胞の突起を銀の沈着によって観察できます。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Histology Laboratory Manual",
+          "url": "https://www1.columbia.edu/itc/hs/medical/sbpm_histology_2009/histology/histology_stain2.html",
+          "locator": "Golgi Silver Method の銀沈着と染色される細胞の分布を確認。Nissl、Masson、PAS、Acid phosphatase reaction の原理を比較。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-23"
     }
   ]
 }
