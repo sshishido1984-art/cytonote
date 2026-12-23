@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -9576,6 +9576,287 @@
         }
       ],
       "checkedAt": "2026-12-23"
+    },
+    {
+      "id": "practice-0111",
+      "kind": "practice",
+      "number": 111,
+      "domain": "体腔液・尿・その他",
+      "topic": "骨盤洗浄液の球状構造を読む",
+      "title": "骨盤洗浄液の球状構造を読む",
+      "prompt": "骨盤洗浄液の細胞診で、球状の構造物を見つけました。コラーゲンボールの典型像に合う中心部と表面の組合せを1つ選んでください。",
+      "options": [
+        "中心は空洞で表面は多層の異型腺細胞",
+        "中心は膠原線維で表面は単層の中皮細胞",
+        "中心は中皮細胞で表面は厚い膠原線維",
+        "中心は壊死物質で表面は好中球",
+        "中心から表面まで均一なリンパ球"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "コラーゲンボールでは球状の膠原線維を一層の中皮細胞が覆います。骨盤洗浄液で偶然みられる良性所見です。球状という外形に加え、中心の成分と表面の細胞の層数を確認します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "膠原線維の芯がなく、表面の細胞種も層数も合いません。"
+        },
+        {
+          "label": "2",
+          "text": "正解です。膠原線維が内側、中皮細胞が外側です。"
+        },
+        {
+          "label": "3",
+          "text": "中皮細胞と膠原線維の位置が逆です。"
+        },
+        {
+          "label": "4",
+          "text": "壊死物質と好中球は典型的な構成成分とは異なります。"
+        },
+        {
+          "label": "5",
+          "text": "リンパ球だけの集まりでは膠原線維の芯も中皮細胞の被覆もありません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Effusion Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2020/04/Effusion-Cytology-2.pdf",
+          "locator": "Collagen Balls の中心成分、被覆細胞、骨盤洗浄液での意義を確認。由来臓器は断定しない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "practice-0112",
+      "kind": "practice",
+      "number": 112,
+      "domain": "総論",
+      "topic": "紡錘体と染色体の接続部",
+      "title": "紡錘体と染色体の接続部",
+      "prompt": "有糸分裂中の染色体を追跡するため、セントロメア領域に形成され、紡錘体微小管と染色体をつなぐタンパク質複合体に目印を付けます。標的となる構造を1つ選んでください。",
+      "options": [
+        "中心小体",
+        "核膜孔複合体",
+        "核小体",
+        "テロメア",
+        "動原体（キネトコア）"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "動原体は染色体のセントロメア領域に形成され、紡錘体の微小管と染色体を結びます。染色体を分配するときに微小管が結合する側の構造に注目しましょう。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "中心小体は動物細胞の中心体を構成します。染色体側の結合部ではありません。"
+        },
+        {
+          "label": "2",
+          "text": "核膜孔複合体は核と細胞質の間の輸送に関わります。"
+        },
+        {
+          "label": "3",
+          "text": "核小体はリボソームの形成に関わります。"
+        },
+        {
+          "label": "4",
+          "text": "テロメアは染色体の末端にある構造です。"
+        },
+        {
+          "label": "5",
+          "text": "正解です。動原体がセントロメア領域と紡錘体微小管をつなぎます。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Texas A&M University · Nucleus and Mitosis",
+          "url": "https://vetmed.tamu.edu/files/histology-resources/2%20VIBS%20443%20and%20602%20Histology%20Lectures/PDF/8%20Nucleus%20and%20Mitosis.pdf",
+          "locator": "Why chromosomes, kinetochores, and centrioles? と Chromosome movement で動原体の染色体分配への関与と微小管の区分を確認。",
+          "kind": "大学教材（本文確認）"
+        },
+        {
+          "title": "Harvard Medical School · Kinetochores",
+          "url": "https://crystal.harvard.edu/kinetochores/",
+          "locator": "冒頭のセントロメアと紡錘体微小管の接続を確認。酵母の微小管数は一般化しない。",
+          "kind": "大学資料（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "practice-0113",
+      "kind": "practice",
+      "number": 113,
+      "domain": "消化器",
+      "topic": "膵嚢胞の穿刺液にみられる上皮細胞",
+      "title": "膵嚢胞の穿刺液にみられる上皮細胞",
+      "prompt": "膵の漿液性嚢胞腺腫を想定して穿刺液を観察します。蛋白性の残渣と血液の中に少数の上皮細胞がみられました。典型的な細胞の形と豊富な細胞内成分の組合せを1つ選んでください。",
+      "options": [
+        "高円柱状・粘液",
+        "扁平・ケラチン",
+        "立方状・グリコーゲン",
+        "立方状・粘液",
+        "高円柱状・グリコーゲン"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "膵の漿液性嚢胞腺腫ではグリコーゲンに富む立方状の上皮細胞が特徴です。穿刺液にはこうした細胞が少数しか含まれないことがあるため、背景の残渣と上皮細胞を区別して探します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "高円柱状で粘液を豊富に含む細胞は粘液産生性の病変を考える手がかりです。"
+        },
+        {
+          "label": "2",
+          "text": "扁平な角化細胞はこの腫瘍の典型的な被覆上皮とは異なります。"
+        },
+        {
+          "label": "3",
+          "text": "正解です。形は立方状で、グリコーゲンに富みます。"
+        },
+        {
+          "label": "4",
+          "text": "形は合いますが、特徴的な細胞内成分はグリコーゲンです。"
+        },
+        {
+          "label": "5",
+          "text": "成分は合いますが、典型的な細胞は立方状です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Utah · ARUP, Serous cystadenoma",
+          "url": "https://arup.utah.edu/sites/default/files/Edu_Media/pdfs/mcmurtry-panc-pcap25_lecture-slides.pdf",
+          "locator": "Serous cystadenoma（SCA）の Cytology 欄で背景、上皮の量、形とグリコーゲンを確認。嚢胞液の生化学的基準は対象外。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "practice-0114",
+      "kind": "practice",
+      "number": 114,
+      "domain": "呼吸器",
+      "topic": "気管支上皮のクレオラ小体",
+      "title": "気管支上皮のクレオラ小体",
+      "prompt": "気管支上皮由来の集塊を観察しています。クレオラ小体の典型的な集塊構造と核所見の組合せを1つ選んでください。",
+      "options": [
+        "立体的な集塊で、腫大した明るい核の輪郭は平滑",
+        "立体的な集塊で、核が互いに強く圧排され角張る",
+        "平面的なシートで、均一な小型細胞の核細胞質比が高い",
+        "平面的なシートで、全細胞の核が小さく濃縮する",
+        "孤立細胞が主体で、著しい核形不整を伴う"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "クレオラ小体は気管支上皮が立体的に集まったものです。核の腫大があっても、核内が明るく核の輪郭が滑らかという点を併せて評価します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "正解です。集塊の厚み、核の明るさ、核縁の滑らかさが一致します。"
+        },
+        {
+          "label": "2",
+          "text": "強い核の圧排と角張りは、平滑な核縁という特徴に合いません。"
+        },
+        {
+          "label": "3",
+          "text": "均一で核細胞質比の高い細胞がシート状に並ぶ像は基底細胞過形成を考える手がかりです。"
+        },
+        {
+          "label": "4",
+          "text": "平面状の配列も核濃縮も典型像と異なります。"
+        },
+        {
+          "label": "5",
+          "text": "孤立性の出現と強い核形不整では、立体的な上皮集塊と平滑な核縁を説明できません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Lung Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2024/06/Lung-Cyto.pdf",
+          "locator": "Creola body、Basal (reserve) cell hyperplasia、Small Cell Carcinoma の配列と核所見を比較。背景疾患の特定は行わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "practice-0115",
+      "kind": "practice",
+      "number": 115,
+      "domain": "婦人科",
+      "topic": "頸部標本で洋梨形の構造を識別する",
+      "title": "頸部標本で洋梨形の構造を識別する",
+      "prompt": "子宮頸部の塗抹標本に、洋梨形から卵円形の構造が散在しています。内部には偏在する淡い細長い核と赤い細胞質内顆粒が見え、一部には鞭毛も確認できます。最も合うものを1つ選んでください。",
+      "options": [
+        "カンジダの酵母型",
+        "クルー細胞",
+        "ヘルペスによる多核細胞",
+        "腟トリコモナス",
+        "正常な表層扁平上皮細胞"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "腟トリコモナスの識別には外形に加え、淡く細長い核の偏在と赤い顆粒が手がかりになります。鞭毛が見えれば参考になりますが、すべての個体で見えるとは限りません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "酵母型は卵円形に見えても鞭毛をもちません。"
+        },
+        {
+          "label": "2",
+          "text": "クルー細胞は表面が多数の細菌に覆われた扁平上皮細胞です。"
+        },
+        {
+          "label": "3",
+          "text": "ヘルペスによる多核細胞では、複数の核が押し合う像などに注目します。"
+        },
+        {
+          "label": "4",
+          "text": "正解です。外形、核の偏在、顆粒、鞭毛が一致します。"
+        },
+        {
+          "label": "5",
+          "text": "表層細胞は豊富な細胞質と小さな濃縮核をもつ多角形の細胞です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Cervical Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2025/06/Cervical-cytology.pdf",
+          "locator": "Trichomonas Vaginalis の形、核、顆粒と鞭毛を確認。Candida、Clue Cells、Herpes、Superficial Cells と形態を比較。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-24"
     }
   ]
 }
