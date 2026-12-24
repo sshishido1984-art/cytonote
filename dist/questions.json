@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -9857,6 +9857,281 @@
         }
       ],
       "checkedAt": "2026-12-24"
+    },
+    {
+      "id": "practice-0116",
+      "kind": "practice",
+      "number": 116,
+      "domain": "消化器",
+      "topic": "膵穿刺標本に混じる消化管上皮",
+      "title": "膵穿刺標本に混じる消化管上皮",
+      "prompt": "膵の超音波内視鏡下穿刺標本に、核の間隔がそろった大きな平面状の上皮集塊を認めます。胃の表層粘液上皮よりも十二指腸上皮の混入を支持する所見を1つ選んでください。",
+      "options": [
+        "細胞の配列が規則的である",
+        "核の大きさがほぼ均一である",
+        "杯細胞が散在し、腔側に刷子縁が見える",
+        "小集塊の各細胞が頂部に粘液をもち、刷子縁を欠く",
+        "上皮細胞の集塊が複数ある"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "穿刺経路にある消化管の上皮が混入することがあります。十二指腸上皮ではシートの中に杯細胞が点在し、集塊の腔側に刷子縁を確認できます。集塊の中央と辺縁の両方を観察しましょう。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "配列の規則性は胃と十二指腸のどちらの上皮でもみられます。"
+        },
+        {
+          "label": "2",
+          "text": "核の大きさが均一というだけでは由来を絞れません。"
+        },
+        {
+          "label": "3",
+          "text": "正解です。杯細胞と刷子縁の組合せが小腸上皮を支持します。"
+        },
+        {
+          "label": "4",
+          "text": "この所見はむしろ胃の表層粘液上皮に合います。"
+        },
+        {
+          "label": "5",
+          "text": "集塊数だけでは採取された上皮の種類を判別できません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Utah · ARUP, Pancreatic Cytology — Contaminants",
+          "url": "https://arup.utah.edu/sites/default/files/Edu_Media/pdfs/mcmurtry-panc-pcap25_lecture-slides.pdf",
+          "locator": "Contaminants の Duodenal epithelium と Gastric epithelium の集塊、粘液、杯細胞、刷子縁を比較。典型的な混入像に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "practice-0117",
+      "kind": "practice",
+      "number": 117,
+      "domain": "総論",
+      "topic": "血小板を生み出す細胞",
+      "title": "血小板を生み出す細胞",
+      "prompt": "骨髄標本で非常に大型の細胞を見つけました。大きく分葉した核をもち、細胞質の一部が血小板となります。この細胞を1つ選んでください。",
+      "options": [
+        "巨核球",
+        "巨赤芽球",
+        "分葉核好中球",
+        "単球",
+        "形質細胞"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "巨核球の細胞質の一部が分かれて血小板になります。母細胞の大きさと核の分葉に加え、血小板が細胞質に由来することを押さえましょう。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "正解です。大型の分葉核をもつ巨核球が血小板の供給源です。"
+        },
+        {
+          "label": "2",
+          "text": "巨赤芽球は赤血球系の細胞です。大型でも血小板の母細胞ではありません。"
+        },
+        {
+          "label": "3",
+          "text": "好中球にも分葉核がありますが、血小板を産生する細胞ではありません。"
+        },
+        {
+          "label": "4",
+          "text": "単球の核にはくぼみがみられますが、巨核球のように血小板を生じません。"
+        },
+        {
+          "label": "5",
+          "text": "形質細胞は抗体産生を担う細胞です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Southern Illinois University · Blood Cells",
+          "url": "https://histology.siu.edu/intro/bldcells.htm",
+          "locator": "Platelets の巨核球の大きさ、分葉核、血小板の細胞質由来を確認。正常の血小板形成に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "practice-0118",
+      "kind": "practice",
+      "number": 118,
+      "domain": "技術",
+      "topic": "ライト染色で乾燥塗抹を固定する成分",
+      "title": "ライト染色で乾燥塗抹を固定する成分",
+      "prompt": "乾燥した血液塗抹標本にライト染色液を載せ、希釈する前の段階を考えます。コロンビア大学の教材にある処方で、色素の溶媒を兼ねて標本を固定する成分を1つ選んでください。",
+      "options": [
+        "蒸留水",
+        "エオシン",
+        "メチレン青",
+        "メタノール",
+        "ホルムアルデヒド"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "この処方では色素を無水メタノールに溶かしています。乾燥塗抹に染色液を載せると、メタノールによる固定と色素による染色が始まります。後から加える水とは役割が違います。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "蒸留水は後から染色液を希釈するために加えます。"
+        },
+        {
+          "label": "2",
+          "text": "エオシンは染色に関わる色素成分です。"
+        },
+        {
+          "label": "3",
+          "text": "メチレン青は染色に関わる色素で、溶媒ではありません。"
+        },
+        {
+          "label": "4",
+          "text": "正解です。メタノールが色素を溶かし、乾燥標本の固定も担います。"
+        },
+        {
+          "label": "5",
+          "text": "ホルムアルデヒドにも固定作用がありますが、この処方の溶媒ではありません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Histology Laboratory Manual",
+          "url": "https://www1.columbia.edu/itc/hs/medical/sbpm_histology_2009/histology/histology_stain2.html",
+          "locator": "Wright’s Blood Stain の溶媒、乾燥塗抹の固定、蒸留水を加える順序を確認。教材記載の処方に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "practice-0119",
+      "kind": "practice",
+      "number": 119,
+      "domain": "呼吸器",
+      "topic": "気管支の杯細胞と粘液空胞",
+      "title": "気管支の杯細胞と粘液空胞",
+      "prompt": "気管支擦過標本で、線毛円柱上皮に混じる正常な杯細胞を探しています。粘液を十分に蓄えた杯細胞の典型的な細胞質と核の組合せを1つ選んでください。",
+      "options": [
+        "細胞質は乏しく、円形核が細胞の大半を占める",
+        "粘液空胞が広く、楕円形から扁平な核が基底側にある",
+        "粘液空胞が広く、扁平な核が腔側の先端にある",
+        "厚い角化細胞質の中央に濃縮核がある",
+        "多量の炭粉を含む細胞質に腎形核がある"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "杯細胞では細胞質の広い範囲を粘液空胞が占め、核は基底側に寄ります。隣接する線毛細胞の線毛を目印に腔側を確かめると、核の位置を判断しやすくなります。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "粘液を十分に蓄えた杯細胞では空胞が目立ち、核が細胞の大半を占める像にはなりません。"
+        },
+        {
+          "label": "2",
+          "text": "正解です。粘液空胞と基底側の核を組み合わせて判断します。"
+        },
+        {
+          "label": "3",
+          "text": "核の位置が逆です。典型例では腔側から離れた基底側にあります。"
+        },
+        {
+          "label": "4",
+          "text": "厚い角化細胞質は扁平上皮への分化を考える所見です。"
+        },
+        {
+          "label": "5",
+          "text": "炭粉の取り込みは貪食細胞を考える手がかりで、粘液空胞とは区別します。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Lung Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2024/06/Lung-Cyto.pdf",
+          "locator": "Goblet cells の線毛細胞との混在、粘液空胞、核の形と位置を確認。正常形態を対象とし、細胞数だけで腫瘍性を判定しない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "practice-0120",
+      "kind": "practice",
+      "number": 120,
+      "domain": "体腔液・尿・その他",
+      "topic": "胸水で中皮細胞以外の集団を探す",
+      "title": "胸水で中皮細胞以外の集団を探す",
+      "prompt": "胸水標本で、背景の中皮細胞とは異なる細胞集団があるかを調べています。転移性腺癌を疑って追加評価する手がかりとして最も適切な所見を1つ選んでください。",
+      "options": [
+        "中皮細胞の数だけが増えている",
+        "中皮細胞同士の間に小さな窓がある",
+        "膠原線維の球を単層の中皮細胞が覆う",
+        "同じ形態の中皮細胞に二核のものが混じる",
+        "中皮細胞とは別に、細胞境界が明瞭で粘液空胞や細胞質内腔をもつ集団がある"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "まず背景の中皮細胞を基準にして、細胞の輪郭や細胞質が異なる集団を探します。別の集団に粘液空胞や細胞質内腔があれば転移性腺癌を鑑別に挙げます。形態だけで原発臓器までは決められません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "中皮細胞の数が増えても、それだけでは別の細胞集団があるとはいえません。"
+        },
+        {
+          "label": "2",
+          "text": "細胞間の窓は中皮細胞を認識する手がかりです。"
+        },
+        {
+          "label": "3",
+          "text": "コラーゲンボールの構造で、表面の細胞は中皮細胞です。"
+        },
+        {
+          "label": "4",
+          "text": "二核という特徴だけでは中皮細胞以外の集団を示せません。"
+        },
+        {
+          "label": "5",
+          "text": "正解です。背景との形態差と腺系への分化を示唆する所見がそろいます。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Effusion Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2020/04/Effusion-Cytology-2.pdf",
+          "locator": "Malignant Effusions の Metastatic Adenocarcinoma で第二の細胞集団、細胞境界、粘液空胞、細胞質内腔を確認。Mesothelial Cells と Collagen Balls を参照。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-25"
     }
   ]
 }
