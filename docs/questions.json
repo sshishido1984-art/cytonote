@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -10132,6 +10132,287 @@
         }
       ],
       "checkedAt": "2026-12-25"
+    },
+    {
+      "id": "practice-0121",
+      "kind": "practice",
+      "number": 121,
+      "domain": "婦人科",
+      "topic": "放射線治療後の核と細胞質の大きさ",
+      "title": "放射線治療後の核と細胞質の大きさ",
+      "prompt": "放射線治療後の子宮頸部標本で、核の大きな細胞を認めました。典型的な放射線性変化を支持する核と細胞質の組合せを1つ選んでください。",
+      "options": [
+        "核だけが腫大し、細胞質はごくわずかである",
+        "核は小さく濃縮し、細胞質も縮小している",
+        "核と細胞質がともに大きく、核細胞質比は保たれ、細胞質に空胞がある",
+        "核は腫大し、細胞質が縮小して核細胞質比が著しく上昇している",
+        "核の大きさは変わらず、細胞質だけが拡大している"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "放射線の影響で核が大きくなっても、細胞質も広くなれば核細胞質比は保たれます。空胞や多核化を伴うこともあります。核の大きさだけで判断せず、細胞全体との比率を見ます。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "核だけが大きくなると核細胞質比は上がります。"
+        },
+        {
+          "label": "2",
+          "text": "核と細胞の縮小は、ここで注目する細胞の大型化とは逆の変化です。"
+        },
+        {
+          "label": "3",
+          "text": "正解です。細胞全体の大型化と細胞質の空胞が典型像に合います。"
+        },
+        {
+          "label": "4",
+          "text": "核の腫大と細胞質の縮小が重なると比率は保たれません。"
+        },
+        {
+          "label": "5",
+          "text": "細胞質だけの拡大では観察された核の腫大を説明できません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Cervical Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2025/06/Cervical-cytology.pdf",
+          "locator": "Radiation Changes の cytomegaly、核細胞質比、空胞、多核化を確認。典型的な変化に限定し、再発の有無は判定しない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "id": "practice-0122",
+      "kind": "practice",
+      "number": 122,
+      "domain": "消化器",
+      "topic": "膵嚢胞液の細胞所見とアミラーゼ",
+      "title": "膵嚢胞液の細胞所見とアミラーゼ",
+      "prompt": "膵嚢胞の穿刺液で炎症細胞とヘマトイジン様色素がみられ、被覆上皮に相当する細胞は確認できません。膵仮性嚢胞の典型像に最も合う嚢胞液の検査結果を1つ選んでください。",
+      "options": [
+        "アミラーゼ高値・CEA低値",
+        "アミラーゼ低値・CEA高値",
+        "アミラーゼ高値・CEA高値",
+        "アミラーゼ低値・CEA低値",
+        "アミラーゼ活性を検出せず、CEAのみ高値"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "膵仮性嚢胞では、炎症性の背景や上皮の欠如に加え、嚢胞液のアミラーゼ高値とCEA低値が手がかりです。穿刺液に上皮が見当たらないだけでは、採取量の問題もあり確定できません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "正解です。炎症性の細胞像と両方の検査所見が整合します。"
+        },
+        {
+          "label": "2",
+          "text": "アミラーゼとCEAの高低がともに逆です。"
+        },
+        {
+          "label": "3",
+          "text": "アミラーゼは合いますが、CEA高値は典型像に合いません。"
+        },
+        {
+          "label": "4",
+          "text": "CEAは合いますが、アミラーゼ低値は典型像から外れます。"
+        },
+        {
+          "label": "5",
+          "text": "アミラーゼ活性が検出されずCEAが高い点は、どちらも典型的な組合せと異なります。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Utah · ARUP, Pancreatic Cytology — Pseudocyst",
+          "url": "https://arup.utah.edu/sites/default/files/Edu_Media/pdfs/mcmurtry-panc-pcap25_lecture-slides.pdf",
+          "locator": "Pseudocyst の Cytology と Chemistry 欄で上皮の欠如、炎症、色素、アミラーゼとCEAの傾向を確認。判定閾値は問わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "id": "practice-0123",
+      "kind": "practice",
+      "number": 123,
+      "domain": "呼吸器",
+      "topic": "肺カルチノイドのクロマチンと細胞質",
+      "title": "肺カルチノイドのクロマチンと細胞質",
+      "prompt": "気管支の腫瘤から採取した標本で、結合の緩い小型細胞が多数みられます。肺カルチノイドの典型像を支持する所見を1つ選んでください。",
+      "options": [
+        "角張った核が互いに圧排し合い、細胞質が極めて乏しい",
+        "核が基底側に押され、粘液空胞が細胞質を占める",
+        "濃縮した核と厚い橙色の角化細胞質がある",
+        "円形から卵円形の核にごま塩状のクロマチンがあり、細胞質は顆粒状である",
+        "核の上方に終末板があり、腔側に線毛が並ぶ"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "カルチノイドでは、円形から卵円形の核の中に濃淡のある細かな点状のクロマチンが分布します。ごま塩状とも呼ばれるこの所見と、顆粒状の細胞質を組み合わせて評価します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "強い核の圧排と乏しい細胞質は小細胞癌を考える手がかりです。"
+        },
+        {
+          "label": "2",
+          "text": "粘液空胞と基底側の核は杯細胞にみられる組合せです。"
+        },
+        {
+          "label": "3",
+          "text": "厚い橙色の細胞質は角化を示唆します。"
+        },
+        {
+          "label": "4",
+          "text": "正解です。核形、クロマチン、細胞質の性状が一致します。"
+        },
+        {
+          "label": "5",
+          "text": "終末板と線毛は線毛円柱上皮の特徴です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Lung Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2024/06/Lung-Cyto.pdf",
+          "locator": "Carcinoid tumor の細胞結合、核形、クロマチンと細胞質を確認。Small Cell Carcinoma、Goblet cells、Squamous Cell Carcinoma と比較。カルチノイドの亜型分類は扱わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "id": "practice-0124",
+      "kind": "practice",
+      "number": 124,
+      "domain": "体腔液・尿・その他",
+      "topic": "甲状腺髄様癌の由来と免疫染色",
+      "title": "甲状腺髄様癌の由来と免疫染色",
+      "prompt": "甲状腺穿刺で、形質細胞に似た細胞と紡錘形細胞が散在し、背景にアミロイド様物質がみられます。髄様癌を疑ったとき、由来細胞とその分化を支持する免疫染色の組合せを1つ選んでください。",
+      "options": [
+        "甲状腺濾胞上皮細胞・サイログロブリン",
+        "傍濾胞細胞（C細胞）・カルシトニン",
+        "副甲状腺主細胞・副甲状腺ホルモン",
+        "傍濾胞細胞（C細胞）・サイログロブリン",
+        "甲状腺濾胞上皮細胞・カルシトニン"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "甲状腺髄様癌は傍濾胞細胞（C細胞）に由来し、腫瘍細胞のカルシトニン陽性が診断を支持します。細胞の形が多様なため、形質細胞様という形の名前と実際の由来を区別します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "濾胞上皮への分化を示す組合せです。髄様癌の由来とは異なります。"
+        },
+        {
+          "label": "2",
+          "text": "正解です。C細胞由来とカルシトニン陽性が対応します。"
+        },
+        {
+          "label": "3",
+          "text": "副甲状腺の細胞とホルモンの組合せです。"
+        },
+        {
+          "label": "4",
+          "text": "由来は合いますが、C細胞への分化を確認する目的にはカルシトニンが適します。"
+        },
+        {
+          "label": "5",
+          "text": "染色対象は合いますが、由来は濾胞上皮細胞ではなくC細胞です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Thyroid Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2023/11/Thyroid-Cytology.pdf",
+          "locator": "Medullary Carcinoma の由来、カルシトニン染色、形質細胞様・紡錘形の形態、アミロイドを確認。免疫染色単独の確定診断は扱わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-26"
+    },
+    {
+      "id": "practice-0125",
+      "kind": "practice",
+      "number": 125,
+      "domain": "技術",
+      "topic": "髄鞘を黒く染める試薬",
+      "title": "髄鞘を黒く染める試薬",
+      "prompt": "神経組織の標本で、不飽和脂質に反応して髄鞘を黒く染め、電子顕微鏡用標本の固定にも使われる試薬を1つ選んでください。",
+      "options": [
+        "クレシル紫",
+        "コンゴーレッド",
+        "エオシン",
+        "メチレン青",
+        "四酸化オスミウム"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "四酸化オスミウムは不飽和脂質に反応し、脂質に富む髄鞘を黒く示します。電子顕微鏡標本の作製では固定剤としても使われます。染色対象と固定作用の両方が手がかりです。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "クレシル紫はニッスル染色で核酸に富む部分を示す色素です。"
+        },
+        {
+          "label": "2",
+          "text": "コンゴーレッドはアミロイドの検出に使われます。"
+        },
+        {
+          "label": "3",
+          "text": "エオシンは細胞質などを赤から桃色に染める酸性色素です。"
+        },
+        {
+          "label": "4",
+          "text": "メチレン青はニッスル染色にも使う塩基性色素です。"
+        },
+        {
+          "label": "5",
+          "text": "正解です。脂質の黒染と電子顕微鏡用の固定に利用されます。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Histology Laboratory Manual",
+          "url": "https://www1.columbia.edu/itc/hs/medical/sbpm_histology_2009/histology/histology_stain2.html",
+          "locator": "Osmic Acid or Osmium Tetroxide の不飽和脂質、髄鞘の黒染と固定用途を確認。Nissl の色素例と比較。",
+          "kind": "大学教材（本文確認）"
+        },
+        {
+          "title": "University of Utah · Congo Red, Putchler’s Modification",
+          "url": "https://webpath.med.utah.edu/HISTHTML/MANUALS/CONGORED.PDF",
+          "locator": "Principle、Control、Results で細胞外沈着、陽性対照、明視野の色と典型的な偏光所見を確認。アミロイドの病型は扱わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-26"
     }
   ]
 }
