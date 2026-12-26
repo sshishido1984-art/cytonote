@@ -6891,5 +6891,280 @@
       }
     ],
     "checkedAt": "2026-12-26"
+  },
+  {
+    "id": "practice-0126",
+    "kind": "practice",
+    "number": 126,
+    "domain": "総論",
+    "topic": "成熟赤血球と血小板の区別",
+    "title": "成熟赤血球と血小板の区別",
+    "prompt": "ヒトの末梢血で、核をもたない赤血球と血小板を見分けます。正常な成熟赤血球の形と主な内容物の組合せを1つ選んでください。",
+    "options": [
+      "両面がくぼんだ円盤状で、ヘモグロビンに富む",
+      "巨核球から分かれた小片で、顆粒を含む",
+      "球形で、大きな円形核が大半を占める",
+      "両面がくぼんだ円盤状で、中央に濃縮核が残る",
+      "不整形で、分葉核と細かな顆粒をもつ"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      1
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "正常な成熟赤血球は両面がくぼんだ円盤状で、内部にヘモグロビンを豊富に含みます。血小板も核をもたないので、形や大きさにも注目します。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "正解です。両凹円盤状の形と豊富なヘモグロビンが特徴です。"
+      },
+      {
+        "label": "2",
+        "text": "巨核球の細胞質から生じる小片は血小板です。"
+      },
+      {
+        "label": "3",
+        "text": "核が大半を占める像は小リンパ球などにみられます。"
+      },
+      {
+        "label": "4",
+        "text": "成熟赤血球には濃縮核も残りません。"
+      },
+      {
+        "label": "5",
+        "text": "分葉核をもつのは好中球などの白血球です。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Southern Illinois University · Blood Cells",
+        "url": "https://histology.siu.edu/intro/bldcells.htm",
+        "locator": "Red blood cells の成熟時の核、円盤状の形とヘモグロビン、Platelets の由来を確認。ヒト正常末梢血に限定。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-27"
+  },
+  {
+    "id": "practice-0127",
+    "kind": "practice",
+    "number": 127,
+    "domain": "婦人科",
+    "topic": "頸管腺細胞の見え方と観察方向",
+    "title": "頸管腺細胞の見え方と観察方向",
+    "prompt": "正常な頸管腺細胞の集塊を二つ観察しました。甲は上皮面に垂直な方向から、乙は上皮を横から見た像です。典型的な配列を甲、乙の順に1つ選んでください。",
+    "options": [
+      "柵状・蜂巣状",
+      "両方とも柵状",
+      "両方とも蜂巣状",
+      "蜂巣状・柵状",
+      "孤立散在性・蜂巣状"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      4
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "円柱形の頸管腺細胞を上から見ると、隣り合う細胞の境界が蜂の巣のように見えます。横からは細胞の長軸が並び、柵のような帯状の配列になります。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "二つの観察方向が逆です。"
+      },
+      {
+        "label": "2",
+        "text": "甲では細胞の断面が並ぶため蜂巣状に見えます。"
+      },
+      {
+        "label": "3",
+        "text": "乙では長軸に沿った細胞の並びが見えます。"
+      },
+      {
+        "label": "4",
+        "text": "正解です。同じ円柱上皮でも観察方向で配列の見え方が変わります。"
+      },
+      {
+        "label": "5",
+        "text": "甲は連続した上皮集塊で、乙に典型的なのは柵状配列です。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "UC Davis · Cervical Cytology",
+        "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2025/06/Cervical-cytology.pdf",
+        "locator": "The Cells の Endocervical Cells にある En face と From side を比較。正常集塊の向きと配列に限定。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-27"
+  },
+  {
+    "id": "practice-0128",
+    "kind": "practice",
+    "number": 128,
+    "domain": "呼吸器",
+    "topic": "肺非小細胞癌の免疫染色を読む",
+    "title": "肺非小細胞癌の免疫染色を読む",
+    "prompt": "肺原発の非小細胞癌で、形態だけでは腺系か扁平上皮系か判断しにくい症例です。免疫染色で腫瘍細胞がTTF-1陽性、Napsin A陽性、p40陰性でした。最も適切な解釈を1つ選んでください。",
+    "options": [
+      "p40陰性が扁平上皮分化を支持する",
+      "腺癌を支持する組合せである",
+      "この結果で上皮内腺癌と確定できる",
+      "この結果で微少浸潤性腺癌と確定できる",
+      "TTF-1とNapsin Aがともに陽性なら腺扁平上皮癌と確定できる"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      2
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "TTF-1とNapsin Aの陽性は肺腺癌を支持します。扁平上皮分化の指標であるp40は陰性です。分化の方向を考える検査と、病変全体の浸潤の程度を評価する検査を区別します。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "扁平上皮分化を支持するのはp40の陽性所見です。"
+      },
+      {
+        "label": "2",
+        "text": "正解です。腺系を支持する二つの陽性所見が一致します。"
+      },
+      {
+        "label": "3",
+        "text": "この染色結果だけでは浸潤がないことを証明できません。"
+      },
+      {
+        "label": "4",
+        "text": "浸潤の大きさはこの染色結果から測定できません。"
+      },
+      {
+        "label": "5",
+        "text": "二つの陽性所見はともに腺系を支持し、扁平上皮成分の証明にはなりません。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "UC Davis · Lung Cytology",
+        "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2024/06/Lung-Cyto.pdf",
+        "locator": "Adenocarcinoma と Squamous Cell Carcinoma の IHC、上皮内・微少浸潤・浸潤の区別に関する注意を確認。肺原発を前提とした分化の推定に限定。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-27"
+  },
+  {
+    "id": "practice-0129",
+    "kind": "practice",
+    "number": 129,
+    "domain": "体腔液・尿・その他",
+    "topic": "橋本病でみられる濾胞上皮の変化",
+    "title": "橋本病でみられる濾胞上皮の変化",
+    "prompt": "甲状腺穿刺標本で、大小さまざまなリンパ球に混じり、豊富な顆粒状細胞質と明瞭な核小体をもつ大型の上皮細胞を認めます。橋本病でみられるこの上皮の変化を1つ選んでください。",
+    "options": [
+      "角化を伴う扁平上皮化生",
+      "粘液産生を伴う杯細胞化生",
+      "細胞質の乏しい小型細胞への変化",
+      "脂肪滴による細胞質の空胞化",
+      "好酸性細胞化生（Hürthle細胞化生）"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      5
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "橋本病では多彩なリンパ球を背景に、濾胞上皮が大型化し、顆粒状の細胞質が豊富になることがあります。これが好酸性細胞化生です。核小体が目立つという一点だけで腫瘍と決めず、背景も確認します。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "角化を示す所見は示されていません。"
+      },
+      {
+        "label": "2",
+        "text": "粘液をためた空胞と豊富な顆粒状細胞質は区別します。"
+      },
+      {
+        "label": "3",
+        "text": "大型で細胞質が豊富という観察結果に反します。"
+      },
+      {
+        "label": "4",
+        "text": "顆粒状の細胞質は脂肪滴による空胞化とは異なります。"
+      },
+      {
+        "label": "5",
+        "text": "正解です。大型の細胞、豊富な顆粒状細胞質、目立つ核小体が一致します。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "UC Davis · Thyroid Cytology",
+        "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2023/11/Thyroid-Cytology.pdf",
+        "locator": "Lymphocytic Thyroiditis の polymorphic lymphocytes と Hürthle/Oncocytic metaplasia の記載を確認。橋本病に伴う形態変化を対象とする。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-27"
+  },
+  {
+    "id": "practice-0130",
+    "kind": "practice",
+    "number": 130,
+    "domain": "消化器",
+    "topic": "膵神経内分泌腫瘍の散在細胞を読む",
+    "title": "膵神経内分泌腫瘍の散在細胞を読む",
+    "prompt": "膵腫瘤の穿刺標本で、きれいな背景に結合の緩い集塊と孤立細胞が多数みられます。膵神経内分泌腫瘍の典型像を支持する細胞形態を1つ選んでください。",
+    "options": [
+      "厚い角化細胞質をもつ奇妙な形の細胞が多い",
+      "粘液空胞で核が辺縁に押された細胞が多い",
+      "形質細胞様の細胞が多く、丸みのあるそろった核に粗い顆粒状クロマチンを認める",
+      "細胞の大きさが著しく不ぞろいで、巨大な多形核が目立つ",
+      "刷子縁をもつ平面状の上皮に杯細胞が点在する"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      3
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "膵神経内分泌腫瘍の典型例では、孤立した細胞に注目すると形質細胞に似た姿がみられます。比較的均一な円形から卵円形の核と顆粒状のクロマチンを併せて確認します。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "角化は扁平上皮分化を考える所見です。"
+      },
+      {
+        "label": "2",
+        "text": "大きな粘液空胞は粘液産生を示唆します。"
+      },
+      {
+        "label": "3",
+        "text": "正解です。形質細胞様の外形と核の均一性、クロマチンの性状がそろいます。"
+      },
+      {
+        "label": "4",
+        "text": "著しい多形性はここで問う均一な細胞像に合いません。"
+      },
+      {
+        "label": "5",
+        "text": "刷子縁と杯細胞の組合せでは十二指腸上皮の混入を考えます。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Utah · ARUP, Pancreatic neuroendocrine tumors",
+        "url": "https://arup.utah.edu/sites/default/files/Edu_Media/pdfs/mcmurtry-panc-pcap25_lecture-slides.pdf",
+        "locator": "Pancreatic neuroendocrine tumors の結合性、細胞形、核、クロマチンと Contaminants の十二指腸上皮を確認。悪性度分類は扱わない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-27"
   }
 ]
