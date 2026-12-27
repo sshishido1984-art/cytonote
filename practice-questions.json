@@ -7166,5 +7166,280 @@
       }
     ],
     "checkedAt": "2026-12-27"
+  },
+  {
+    "id": "practice-0131",
+    "kind": "practice",
+    "number": 131,
+    "domain": "総論",
+    "topic": "末梢血の顆粒球を染色性から識別する",
+    "title": "末梢血の顆粒球を染色性から識別する",
+    "prompt": "正常末梢血の塗抹標本で、細胞質の特殊顆粒が塩基性色素で強く染まる顆粒球を認めました。通常は白血球全体の1％未満を占めるこの細胞を1つ選んでください。",
+    "options": [
+      "好酸球",
+      "好中球",
+      "単球",
+      "好塩基球",
+      "小リンパ球"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      4
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "好塩基球は正常末梢血では少数で、塩基性色素に強く染まる特殊顆粒をもちます。顆粒球を区別するときは、核の形とともに顆粒がどの色素に親和性を示すかを確認します。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "好酸球の特殊顆粒はエオシンなどの酸性色素で強く染まります。"
+      },
+      {
+        "label": "2",
+        "text": "好中球の特殊顆粒は酸性・塩基性のいずれの色素にも強い親和性を示しません。"
+      },
+      {
+        "label": "3",
+        "text": "単球は単核白血球に分類されます。"
+      },
+      {
+        "label": "4",
+        "text": "正解です。特殊顆粒の染色性と通常の出現頻度が一致します。"
+      },
+      {
+        "label": "5",
+        "text": "小リンパ球は核が細胞の大部分を占める単核白血球です。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Southern Illinois University · Blood Cells",
+        "url": "https://histology.siu.edu/intro/bldcells.htm",
+        "locator": "Granulocytes の Neutrophils、Eosinophils、Basophils で特殊顆粒の染色性と通常の分画を比較。正常末梢血での目安に限定。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "practice-0132",
+    "kind": "practice",
+    "number": 132,
+    "domain": "技術",
+    "topic": "ニッスル染色で示される細胞質の構造",
+    "title": "ニッスル染色で示される細胞質の構造",
+    "prompt": "クレシル紫によるニッスル染色で、神経細胞の核の外にも濃い塊が見えました。細胞質のこの染色性を主に説明する構造を1つ選んでください。",
+    "options": [
+      "脂質を多く含む髄鞘",
+      "リボソームに富む粗面小胞体と遊離リボソームの集まり",
+      "核内のヘテロクロマチン",
+      "核小体",
+      "細胞外の膠原線維束"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      2
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "クレシル紫は塩基性色素です。ニッスル染色では核酸に富む部分が染まり、神経細胞の細胞質ではリボソームRNAに富む領域が目立ちます。核内にも染まる構造があるため、位置を区別します。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "髄鞘は軸索を包む構造で、細胞体内の塊には対応しません。"
+      },
+      {
+        "label": "2",
+        "text": "正解です。粗面小胞体に付着したリボソームと遊離リボソームが染色性に関わります。"
+      },
+      {
+        "label": "3",
+        "text": "ヘテロクロマチンも染まりますが、場所は核内です。"
+      },
+      {
+        "label": "4",
+        "text": "核小体も核酸に富みますが、細胞質にはありません。"
+      },
+      {
+        "label": "5",
+        "text": "膠原線維は細胞外にあり、神経細胞の細胞質内の塊とは異なります。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Columbia University · Histology Laboratory Manual",
+        "url": "https://www1.columbia.edu/itc/hs/medical/sbpm_histology_2009/histology/histology_stain2.html",
+        "locator": "Nissl と Cresyl violet の項で色素の性質、標的となる核酸、リボソーム、粗面小胞体、核内構造を確認。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "practice-0133",
+    "kind": "practice",
+    "number": 133,
+    "domain": "婦人科",
+    "topic": "頸部の未熟な扁平上皮細胞で核を評価する",
+    "title": "頸部の未熟な扁平上皮細胞で核を評価する",
+    "prompt": "子宮頸部の標本で細胞質が乏しく、核細胞質比の高い扁平上皮系細胞を認めました。高度扁平上皮内病変（HSIL）を最も支持する追加所見を1つ選んでください。",
+    "options": [
+      "核縁が平滑で、クロマチンが均一に分布する",
+      "核は均一な円形で、細胞の重なりだけが目立つ",
+      "核縁は平滑で、核周囲の明庭だけが目立つ",
+      "細胞が小さく、核の輪郭とクロマチンは評価できない",
+      "核の輪郭が著しく不整で、クロマチンの分布も不規則である"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      5
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "核細胞質比が高い細胞を見つけたら、核の輪郭と内部の両方を観察します。著しい核縁不整と不規則なクロマチンがそろうとHSILを支持します。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "平滑な核縁と均一なクロマチンからは強い核異型を読み取れません。"
+      },
+      {
+        "label": "2",
+        "text": "重なりだけでは個々の細胞の核異型を示せません。"
+      },
+      {
+        "label": "3",
+        "text": "核周囲の明庭は細胞質の所見で、核異型を示す根拠にはなりません。"
+      },
+      {
+        "label": "4",
+        "text": "小型というだけでは判定できず、評価できる核を探す必要があります。"
+      },
+      {
+        "label": "5",
+        "text": "正解です。核の外形と内部の両方に異型があります。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "UC Davis · Cervical Cytology",
+        "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2025/06/Cervical-cytology.pdf",
+        "locator": "High-Grade Squamous Intraepithelial Lesion の細胞質量、核細胞質比、核の輪郭とクロマチンを確認。形態上の支持所見に限定。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "practice-0134",
+    "kind": "practice",
+    "number": 134,
+    "domain": "呼吸器",
+    "topic": "肺胞マクロファージの泡沫状細胞質",
+    "title": "肺胞マクロファージの泡沫状細胞質",
+    "prompt": "気管支肺胞洗浄液で泡沫状のマクロファージが目立ち、細胞質内の滴状物がオイル赤O染色で赤く染まりました。陽性所見を最もよく説明する物質を1つ選んでください。",
+    "options": [
+      "脂質",
+      "ヘモジデリン",
+      "炭粉",
+      "グリコーゲン",
+      "核酸"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      1
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "オイル赤O染色の陽性所見は、マクロファージが脂質を取り込んでいることを支持します。泡沫状という外観だけでなく、滴状物の染色性を確認します。原因疾患まではこの所見だけで特定できません。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "正解です。脂質を含む滴が赤く染まります。"
+      },
+      {
+        "label": "2",
+        "text": "ヘモジデリンは鉄を含む色素で、鉄染色が鑑別に役立ちます。"
+      },
+      {
+        "label": "3",
+        "text": "炭粉は黒色の粒子として観察され、脂質染色で赤くなる滴とは異なります。"
+      },
+      {
+        "label": "4",
+        "text": "グリコーゲンの確認にはPAS反応と消化試験の組合せが役立ちます。"
+      },
+      {
+        "label": "5",
+        "text": "核酸はオイル赤Oで示す脂質滴の成分としては該当しません。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "UC Davis · Lung Cytology",
+        "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2024/06/Lung-Cyto.pdf",
+        "locator": "Macrophages の anthracotic pigment、hemosiderin と Lipid-laden macrophages の泡沫状形態、Oil Red O 陽性を確認。原因の特定は対象外。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "practice-0135",
+    "kind": "practice",
+    "number": 135,
+    "domain": "体腔液・尿・その他",
+    "topic": "甲状腺穿刺で小濾胞の頻度を読む",
+    "title": "甲状腺穿刺で小濾胞の頻度を読む",
+    "prompt": "甲状腺穿刺の細胞量が十分な標本で、乳頭癌に特徴的な核所見はみられません。良性の濾胞性結節よりも濾胞性腫瘍を疑う根拠として最も適切な組合せを1つ選んでください。",
+    "options": [
+      "コロイドが豊富で、小濾胞が一つだけある",
+      "コロイドが豊富で、平面的な細胞集塊が主体である",
+      "コロイドが乏しく、小濾胞状の集塊が繰り返し現れて標本の主体を占める",
+      "コロイドが豊富で、嚢胞内容を取り込んだ組織球が多い",
+      "コロイドが乏しく、多彩なリンパ球が大半を占める"
+    ],
+    "format": "single",
+    "selectCount": 1,
+    "answer": [
+      3
+    ],
+    "status": "researched",
+    "revision": 1,
+    "explanation": "小濾胞が少数なら良性結節にもみられます。標本全体を見渡し、コロイドが乏しいうえに小濾胞状配列が優勢かを確認します。この所見だけで濾胞癌とは確定できません。",
+    "optionNotes": [
+      {
+        "label": "1",
+        "text": "小濾胞が一つだけでは優勢な配列とはいえません。"
+      },
+      {
+        "label": "2",
+        "text": "豊富なコロイドと平面的な配列は良性結節に合います。"
+      },
+      {
+        "label": "3",
+        "text": "正解です。小濾胞の反復とコロイドの少なさがそろいます。"
+      },
+      {
+        "label": "4",
+        "text": "組織球は良性結節の嚢胞変性でも出現します。"
+      },
+      {
+        "label": "5",
+        "text": "多彩なリンパ球が主体ならリンパ球性甲状腺炎なども考えます。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "UC Davis · Thyroid Cytology",
+        "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2023/11/Thyroid-Cytology.pdf",
+        "locator": "Benign Follicular Nodular Disease、Follicular Neoplasm、Lymphocytic Thyroiditis の小濾胞の比重、コロイド量、背景細胞を比較。腺腫と癌の鑑別は扱わない。",
+        "kind": "大学教材（本文確認）"
+      }
+    ],
+    "checkedAt": "2026-12-28"
   }
 ]
