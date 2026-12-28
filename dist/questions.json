@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -10963,6 +10963,287 @@
         }
       ],
       "checkedAt": "2026-12-28"
+    },
+    {
+      "id": "practice-0136",
+      "kind": "practice",
+      "number": 136,
+      "domain": "消化器",
+      "topic": "膵穿刺で同じ集塊内の核を比較する",
+      "title": "膵穿刺で同じ集塊内の核を比較する",
+      "prompt": "膵穿刺標本に腺管由来と考えられる集塊があります。膵腺癌を疑う手がかりとして、同じ集塊の中で最も注目すべき所見を1つ選んでください。",
+      "options": [
+        "核の間隔が一定で、平面状に並ぶ",
+        "核の大きさがそろい、腔側に刷子縁がある",
+        "核の大小不同が著しく、核細胞質比が高く、立体的に配列が乱れる",
+        "核が均一で、頂部に粘液をもつ細胞が整然と並ぶ",
+        "形のそろった杯細胞が規則的なシート内に点在する"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "膵腺癌では蜂の巣状の配列が崩れ、細胞が不規則に重なって見えることがあります。同じ腺管に由来する細胞同士で核の大きさを比べ、核細胞質比も確認します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "等間隔で平面的な配列は規則性が保たれた像です。"
+        },
+        {
+          "label": "2",
+          "text": "刷子縁をもつ均一な細胞では十二指腸上皮の混入も考えます。"
+        },
+        {
+          "label": "3",
+          "text": "正解です。核の大小不同と集塊の構造の乱れが重なっています。"
+        },
+        {
+          "label": "4",
+          "text": "頂部に粘液をもつ規則的な配列は胃上皮の混入でもみられます。"
+        },
+        {
+          "label": "5",
+          "text": "平面的なシートに杯細胞が点在する像は腸上皮を考える手がかりです。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Utah · ARUP, Pancreatic Cytology — Adenocarcinoma",
+          "url": "https://arup.utah.edu/sites/default/files/Edu_Media/pdfs/mcmurtry-panc-pcap25_lecture-slides.pdf",
+          "locator": "Adenocarcinoma の立体的集塊、核細胞質比、同一腺管内の anisonucleosis と Contaminants の消化管上皮を比較。形態だけで確定しない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "practice-0137",
+      "kind": "practice",
+      "number": 137,
+      "domain": "総論",
+      "topic": "好中球の成熟と核の形",
+      "title": "好中球の成熟と核の形",
+      "prompt": "末梢血塗抹で好中球系の細胞を比較します。甲の核は連続した帯状で明瞭な分葉がなく、乙の核は細い部分でつながる複数の核葉に分かれています。甲と乙の対応として適切なものを1つ選んでください。",
+      "options": [
+        "甲は桿状核球、乙は分葉核球で、乙の方が成熟している",
+        "甲は分葉核球、乙は桿状核球で、甲の方が成熟している",
+        "甲と乙はともに桿状核球である",
+        "甲と乙はともに分葉核球である",
+        "甲は桿状核球、乙は分葉核球で、甲の方が成熟している"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "好中球の成熟過程では、連続した帯状の核から明瞭な分葉を示す核へと変化します。核の曲がり方だけでなく、核葉をつなぐ細い部分があるかを観察します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "正解です。帯状の甲が桿状核球で、分葉の明瞭な乙がより成熟した段階です。"
+        },
+        {
+          "label": "2",
+          "text": "核の形と名称が逆です。甲に明瞭な分葉はありません。"
+        },
+        {
+          "label": "3",
+          "text": "乙には複数の核葉があるため桿状核球には該当しません。"
+        },
+        {
+          "label": "4",
+          "text": "甲には核葉を区別できる分葉がありません。"
+        },
+        {
+          "label": "5",
+          "text": "名称は合っていますが、成熟の順序が逆です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Southern Illinois University · Blood Cells",
+          "url": "https://histology.siu.edu/intro/bldcells.htm",
+          "locator": "Neutrophils の bands と segs の核形と成熟順を確認。好中球系と分かっている典型例に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "practice-0138",
+      "kind": "practice",
+      "number": 138,
+      "domain": "技術",
+      "topic": "酵素反応で黒く見える最終産物",
+      "title": "酵素反応で黒く見える最終産物",
+      "prompt": "アルカリホスファターゼの活性部位にリン酸カルシウムを沈着させ、次にリン酸コバルトに変換しました。コロンビア大学の教材にあるこの方法で、最終的に黒く見える物質を1つ選んでください。",
+      "options": [
+        "リン酸カルシウム",
+        "リン酸コバルト",
+        "硫化鉛",
+        "硫化コバルト",
+        "金属銀"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "酵素が働いた場所に最初に生じる沈殿と、観察時に見える物質を分けて考えます。この方法ではリン酸カルシウムからリン酸コバルトを経て、黒色の硫化コバルトができます。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "最初に生じる沈殿で、最終産物ではありません。"
+        },
+        {
+          "label": "2",
+          "text": "コバルトを含みますが、黒色の産物に変換する前の段階です。"
+        },
+        {
+          "label": "3",
+          "text": "硫化鉛は同教材の酸性ホスファターゼ反応で生じる黒色の産物です。"
+        },
+        {
+          "label": "4",
+          "text": "正解です。リン酸コバルトから硫化コバルトに変換して観察します。"
+        },
+        {
+          "label": "5",
+          "text": "銀を用いる鍍銀法とは反応の仕組みが異なります。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Histology Laboratory Manual",
+          "url": "https://www1.columbia.edu/itc/hs/medical/sbpm_histology_2009/histology/histology_stain2.html",
+          "locator": "Alkaline phosphatase の沈殿と変換順序を確認。Acid phosphatase reaction の鉛を使う方法と比較し、教材記載の処方に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "practice-0139",
+      "kind": "practice",
+      "number": 139,
+      "domain": "婦人科",
+      "topic": "閉経後の頸部標本で萎縮を見分ける",
+      "title": "閉経後の頸部標本で萎縮を見分ける",
+      "prompt": "閉経後の頸部標本で、核細胞質比の高い傍基底細胞が多数みられます。萎縮による変化を最も支持する追加所見を1つ選んでください。",
+      "options": [
+        "細胞ごとに核の輪郭が著しく異なり、クロマチンが不均等である",
+        "核縁が平滑で、微細顆粒状のクロマチンをもち、似た細胞が並ぶ",
+        "広い核周囲明庭を伴う濃染した不整核が目立つ",
+        "複数の核が互いに圧排し、クロマチンが核縁に偏る",
+        "豊富な細胞質と小型濃縮核をもつ表層細胞が優勢である"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "低エストロゲン状態では成熟した表層細胞が減り、核細胞質比の高い未熟な細胞が目立ちます。萎縮では核の輪郭が滑らかで、周囲にもよく似た核をもつ細胞が見つかります。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "著しい核縁不整と不均等なクロマチンは高度扁平上皮内病変との鑑別を要します。"
+        },
+        {
+          "label": "2",
+          "text": "正解です。核縁、クロマチン、隣り合う細胞の均一性が合います。"
+        },
+        {
+          "label": "3",
+          "text": "核異型と広い核周囲明庭はコイロサイトを考える手がかりです。"
+        },
+        {
+          "label": "4",
+          "text": "核の圧排とクロマチンの辺縁化はヘルペスによる変化を示唆します。"
+        },
+        {
+          "label": "5",
+          "text": "表層細胞優位の成熟像は低エストロゲンによる典型的な萎縮像と異なります。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Cervical Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2025/06/Cervical-cytology.pdf",
+          "locator": "Atrophy の低エストロゲン状態、細胞構成、核形とクロマチンを確認。HSIL、LSIL、Herpes、Superficial Cells と比較。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "practice-0140",
+      "kind": "practice",
+      "number": 140,
+      "domain": "呼吸器",
+      "topic": "呼吸器標本の鉄含有小体",
+      "title": "呼吸器標本の鉄含有小体",
+      "prompt": "呼吸器細胞診で、細長い芯の両端が膨らんだダンベル状の小体を認めました。鉄含有小体（ferruginous body）の構造を最もよく説明するものを1つ選んでください。",
+      "options": [
+        "濃い粘液の芯を淡い粘液がらせん状に覆う",
+        "脂質滴がマクロファージの細胞質を満たす",
+        "好酸球に由来する細長い菱形の結晶が並ぶ",
+        "黒い炭粉がマクロファージの中に集まる",
+        "線維状の粒子を鉄塩を含む蛋白質が覆う"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "鉄含有小体は線維状の粒子の表面に鉄を含む蛋白質が付着した構造です。両端が膨らんだ形が手がかりです。芯が石綿の場合がありますが、外形だけで線維の種類までは確定できません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "粘液が芯を取り巻く構造はクルシュマンらせん体に合います。"
+        },
+        {
+          "label": "2",
+          "text": "脂質滴を取り込んだ細胞は泡沫状に見えます。"
+        },
+        {
+          "label": "3",
+          "text": "好酸球由来の菱形の結晶はシャルコー・ライデン結晶です。"
+        },
+        {
+          "label": "4",
+          "text": "炭粉を含む細胞内の黒色粒子には、設問のような芯と被覆の関係がありません。"
+        },
+        {
+          "label": "5",
+          "text": "正解です。線維状の芯と鉄を含む被覆が特徴です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Lung Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2024/06/Lung-Cyto.pdf",
+          "locator": "Ferruginous bodies の形状、芯と被覆成分、Macrophages の炭粉と脂質を確認。曝露歴や疾患は推定しない。",
+          "kind": "大学教材（本文確認）"
+        },
+        {
+          "title": "Loyola University Chicago · Pulmonary Pathology, Asthma",
+          "url": "https://www.meddean.luc.edu/lumen/meded/medicine/pulmonar/path/lpath9c.htm",
+          "locator": "Asthma 冒頭の発作後の喀痰所見。らせん体の芯と粘液、結晶の形と好酸球との関連を確認。疾患特異性は問わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-29"
     }
   ]
 }
