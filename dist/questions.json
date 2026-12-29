@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -11244,6 +11244,281 @@
         }
       ],
       "checkedAt": "2026-12-29"
+    },
+    {
+      "id": "practice-0141",
+      "kind": "practice",
+      "number": 141,
+      "domain": "消化器",
+      "topic": "膵腺房細胞癌の細胞質と核",
+      "title": "膵腺房細胞癌の細胞質と核",
+      "prompt": "膵腫瘤の穿刺標本に、多数の比較的均一な多角形細胞がみられます。腺房細胞癌の典型像に最もよく合う追加所見を1つ選んでください。",
+      "options": [
+        "大きな粘液空胞が核を細胞の端に押しやる",
+        "細胞質に顆粒を認め、核には粗く凝集したクロマチンと核小体がみえる",
+        "腔側に刷子縁があり、杯細胞が点在する",
+        "角化した細胞質が厚く、核は小さく濃縮している",
+        "細い血管を軸にして細胞が偽乳頭状に並ぶ"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "腺房細胞癌では、多角形の細胞に顆粒状の細胞質がみられます。細胞の形が比較的そろっていても、クロマチンの凝集や核小体に注目します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "粘液空胞による核の偏在は粘液産生を示唆します。"
+        },
+        {
+          "label": "2",
+          "text": "正解です。細胞質の顆粒と核内の所見がともに合います。"
+        },
+        {
+          "label": "3",
+          "text": "刷子縁と杯細胞がそろう場合は十二指腸上皮の混入を考えます。"
+        },
+        {
+          "label": "4",
+          "text": "角化と核濃縮は扁平上皮系の特徴です。"
+        },
+        {
+          "label": "5",
+          "text": "繊細な血管を軸とする配列は充実性偽乳頭状腫瘍を考える手がかりです。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Utah · ARUP, Acinar Cell Carcinoma",
+          "url": "https://arup.utah.edu/sites/default/files/Edu_Media/pdfs/mcmurtry-panc-pcap25_lecture-slides.pdf",
+          "locator": "Acinar Cell Carcinoma の細胞量、形、顆粒、核所見を確認。Contaminants、Solid pseudopapillary neoplasm と比較。形態単独で確定しない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "practice-0142",
+      "kind": "practice",
+      "number": 142,
+      "domain": "総論",
+      "topic": "粘膜の結合組織にみられる小型細胞",
+      "title": "粘膜の結合組織にみられる小型細胞",
+      "prompt": "正常粘膜の組織切片で、上皮の下に小さな円形の核が点在しています。核の周りの細胞質はごく薄く、裸核のように見えます。典型的な形態が最もよく合う細胞を1つ選んでください。",
+      "options": [
+        "形質細胞",
+        "好酸球",
+        "分葉核好中球",
+        "小リンパ球",
+        "単球"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "小リンパ球では円形の核が細胞の大部分を占めます。組織切片で核だけに見えるのは細胞質が目立たないためです。粘膜の結合組織でも観察されます。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "形質細胞は抗体産生に関わる粗面小胞体が発達し、好塩基性の細胞質が目立ちます。"
+        },
+        {
+          "label": "2",
+          "text": "好酸球では好酸性の顆粒が目立ち、二葉核を示すことがよくあります。"
+        },
+        {
+          "label": "3",
+          "text": "分葉核好中球では複数の核葉を区別できます。"
+        },
+        {
+          "label": "4",
+          "text": "正解です。小さな円形核と目立たない細胞質が合います。"
+        },
+        {
+          "label": "5",
+          "text": "単球はより大型で、核に深いくぼみをもつことがあります。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Southern Illinois University · Blood Cells",
+          "url": "https://histology.siu.edu/intro/bldcells.htm",
+          "locator": "Lymphocytes の粘膜付近での分布と組織切片での核・細胞質を確認。Plasma cells、Granulocytes、Monocytes と形態を比較。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "practice-0143",
+      "kind": "practice",
+      "number": 143,
+      "domain": "技術",
+      "topic": "アザン染色で核と膠原線維を見分ける",
+      "title": "アザン染色で核と膠原線維を見分ける",
+      "prompt": "コロンビア大学の教材に記載されたマロリー・アザン染色で、結合組織の膠原線維と線維芽細胞の核を観察します。期待される色を膠原線維、核の順に1つ選んでください。",
+      "options": [
+        "赤色・青色",
+        "黒色・赤色",
+        "青色・赤色",
+        "青色・青色",
+        "赤色・赤色"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "この処方では膠原線維が青く、核が赤く染まります。細胞質の色は細胞の種類で変わるため、線維束とその間にある核を別々に確認します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "膠原線維と核の色が逆です。"
+        },
+        {
+          "label": "2",
+          "text": "核の色は合いますが、膠原線維の黒染はこの処方の所見ではありません。"
+        },
+        {
+          "label": "3",
+          "text": "正解です。青い膠原線維の間に赤い核がみえます。"
+        },
+        {
+          "label": "4",
+          "text": "膠原線維は青色ですが、核は赤色です。"
+        },
+        {
+          "label": "5",
+          "text": "核は赤色ですが、膠原線維は青色です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Histology Laboratory Manual",
+          "url": "https://www1.columbia.edu/itc/hs/medical/sbpm_histology_2009/histology/histology_stain2.html",
+          "locator": "Mallory Azan の膠原線維、核、細胞質の染色結果を確認。教材の処方に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "practice-0144",
+      "kind": "practice",
+      "number": 144,
+      "domain": "体腔液・尿・その他",
+      "topic": "甲状腺の低分化癌と未分化癌を比較する",
+      "title": "甲状腺の低分化癌と未分化癌を比較する",
+      "prompt": "甲状腺穿刺標本に壊死と核分裂像を認めます。低分化癌よりも未分化癌を強く疑う追加所見を1つ選んでください。",
+      "options": [
+        "核の形と大きさが著しく不ぞろいで、肉腫を思わせる異型紡錘形細胞が混じる",
+        "均一な細胞が主体で、核細胞質比が高い",
+        "コロイドが少ない",
+        "アポトーシス像がみられる",
+        "採取された細胞が多い"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "壊死や核分裂像は低分化癌にもみられます。未分化癌を疑う手がかりは、著しい核の多形性や肉腫様の形態です。異常な核分裂像を伴うこともあります。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "正解です。高度の多形性と肉腫様の形態が重要な違いです。"
+        },
+        {
+          "label": "2",
+          "text": "均一で核細胞質比の高い集団は低分化癌にもみられます。"
+        },
+        {
+          "label": "3",
+          "text": "低分化癌でもコロイドが乏しい場合があります。"
+        },
+        {
+          "label": "4",
+          "text": "アポトーシス像は低分化癌でも出現します。"
+        },
+        {
+          "label": "5",
+          "text": "低分化癌でも細胞量が多い標本が得られます。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Thyroid Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2023/11/Thyroid-Cytology.pdf",
+          "locator": "Poorly Differentiated Thyroid Carcinoma と Undifferentiated (Anaplastic) Thyroid Carcinoma の核多形性、紡錘形細胞、背景を比較。二者間の形態上の鑑別に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "practice-0145",
+      "kind": "practice",
+      "number": 145,
+      "domain": "婦人科",
+      "topic": "頸管腺細胞の線毛と核の重なり",
+      "title": "頸管腺細胞の線毛と核の重なり",
+      "prompt": "子宮頸部標本で、頸管腺由来の集塊に軽い核腫大があり、核が異なる高さに並んでいます。腔側の縁には明瞭な線毛があります。最もよく合う化生を1つ選んでください。",
+      "options": [
+        "角化を伴う扁平上皮化生",
+        "杯細胞を伴う腸上皮化生",
+        "未熟扁平上皮化生",
+        "好酸性顆粒が目立つオンコサイト化生",
+        "卵管上皮化生"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "卵管上皮化生では、卵管に似た線毛をもつ上皮が頸管に出現します。核が異なる高さに並ぶため重層して見え、反応性に腫大することもあります。集塊の腔側をたどって線毛を確認します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "角化した扁平上皮では腔側に並ぶ線毛を説明できません。"
+        },
+        {
+          "label": "2",
+          "text": "杯細胞の粘液や刷子縁と、個々の線毛とは区別します。"
+        },
+        {
+          "label": "3",
+          "text": "未熟扁平上皮では線毛をもつ多列円柱上皮の像になりません。"
+        },
+        {
+          "label": "4",
+          "text": "細胞質の好酸性顆粒と腔側に突出する線毛は異なる構造です。"
+        },
+        {
+          "label": "5",
+          "text": "正解です。線毛と多列状の核配列の組合せが合います。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Cervical Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2025/06/Cervical-cytology.pdf",
+          "locator": "Tubal metaplasia の線毛、多列状配列、反応性核腫大を確認。線毛だけで腫瘍を除外する設問ではない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-30"
     }
   ]
 }
