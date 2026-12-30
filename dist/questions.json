@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -11519,6 +11519,287 @@
         }
       ],
       "checkedAt": "2026-12-30"
+    },
+    {
+      "id": "practice-0146",
+      "kind": "practice",
+      "number": 146,
+      "domain": "消化器",
+      "topic": "唾液腺の嚢胞液で粘液だけが採れた場合",
+      "title": "唾液腺の嚢胞液で粘液だけが採れた場合",
+      "prompt": "唾液腺の嚢胞性病変を穿刺しました。標本には細胞外粘液だけがあり、評価できる上皮細胞はありません。この所見から判断できる範囲として最も適切なものを1つ選んでください。",
+      "options": [
+        "粘液があれば粘表皮癌と確定できる",
+        "異型細胞が見えないので腫瘍を除外できる",
+        "粘液貯留嚢胞だけが考えられる",
+        "良性の嚢胞に加えて低悪性度粘表皮癌も鑑別に残る",
+        "細胞外粘液は正常腺房の採取を証明する"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "細胞外粘液は良性の嚢胞でも低悪性度粘表皮癌でも採取され得ます。上皮細胞を評価できないため、粘液の存在だけで病変の種類を決めることはできません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "良性の粘液性病変でも同じ内容物が得られます。"
+        },
+        {
+          "label": "2",
+          "text": "上皮細胞そのものが採れていないため、異型の有無を評価できません。"
+        },
+        {
+          "label": "3",
+          "text": "粘液貯留嚢胞は候補の一つですが、ほかの病変も残ります。"
+        },
+        {
+          "label": "4",
+          "text": "正解です。粘液の存在と上皮細胞の評価の可否を分けて考えます。"
+        },
+        {
+          "label": "5",
+          "text": "正常腺房を確認するには腺房細胞の形態が必要です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Salivary Gland",
+          "url": "https://schaberg.faculty.ucdavis.edu/salivary-gland/",
+          "locator": "細胞外粘液のみの穿刺例（exclusively extracellular mucin）の鑑別を確認。報告カテゴリーや治療方針は問わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "practice-0147",
+      "kind": "practice",
+      "number": 147,
+      "domain": "総論",
+      "topic": "炎症部位で増える貪食細胞の由来",
+      "title": "炎症部位で増える貪食細胞の由来",
+      "prompt": "炎症を起こした結合組織で、壊れた細胞の残渣を取り込むマクロファージが増えています。血液から組織へ移動して、このマクロファージの集団を補う細胞を1つ選んでください。",
+      "options": [
+        "好塩基球",
+        "単球",
+        "形質細胞",
+        "血小板",
+        "好中球"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "炎症時には血中の単球が組織に移動し、マクロファージに分化して細胞残渣などを処理します。ここでは炎症時に加わる細胞の由来を扱います。すべての組織常在マクロファージの由来を一律には説明できません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "好塩基球は顆粒球の一種で、単球からマクロファージへの分化経路には含まれません。"
+        },
+        {
+          "label": "2",
+          "text": "正解です。血中から移動した単球が組織の貪食細胞を補います。"
+        },
+        {
+          "label": "3",
+          "text": "形質細胞は抗体の分泌を担います。"
+        },
+        {
+          "label": "4",
+          "text": "血小板は巨核球の細胞質から生じた断片です。"
+        },
+        {
+          "label": "5",
+          "text": "好中球も貪食しますが、貪食能があることとマクロファージの前駆細胞であることは別です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Southern Illinois University · Blood Cells",
+          "url": "https://histology.siu.edu/intro/bldcells.htm",
+          "locator": "Monocytes の炎症時の血中単球の流入と貪食機能を確認。Granulocytes、Plasma cells、Platelets と比較。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "practice-0148",
+      "kind": "practice",
+      "number": 148,
+      "domain": "技術",
+      "topic": "退行性ヘマトキシリン染色の分別",
+      "title": "退行性ヘマトキシリン染色の分別",
+      "prompt": "退行性ヘマトキシリン染色で標本をいったん濃く染めました。次に余分な色素を取り除き、核の染まり具合を調節する分別に使う液を1つ選んでください。",
+      "options": [
+        "エオシン液",
+        "シッフ試薬",
+        "硝酸銀液",
+        "ヘマトキシリン液",
+        "酸アルコール"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "退行性染色では、先に十分染めた後で余分な色素を除きます。ヘマトキシリンの分別には酸アルコールなどを用います。核を染める操作と、染まった色素を除く操作を区別しましょう。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "エオシンは主に細胞質などを染める対比染色に使います。"
+        },
+        {
+          "label": "2",
+          "text": "シッフ試薬はPAS反応などでアルデヒド基を検出します。"
+        },
+        {
+          "label": "3",
+          "text": "硝酸銀は鍍銀法などに使い、ここでの分別液には該当しません。"
+        },
+        {
+          "label": "4",
+          "text": "ヘマトキシリン液は最初に核を染めるための液です。"
+        },
+        {
+          "label": "5",
+          "text": "正解です。酸アルコールで余分なヘマトキシリンの染色を取り除きます。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Histology Laboratory Manual",
+          "url": "https://www1.columbia.edu/itc/hs/medical/sbpm_histology_2009/histology/histology_stain2.html",
+          "locator": "Hematoxylin and Eosin の regressive stain と acid alcohol の説明を確認。退行性染色に限定し、分別時間や濃度は問わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "practice-0149",
+      "kind": "practice",
+      "number": 149,
+      "domain": "呼吸器",
+      "topic": "呼吸器細胞診でみる類澱粉小体",
+      "title": "呼吸器細胞診でみる類澱粉小体",
+      "prompt": "呼吸器由来の標本で類澱粉小体（corpora amylacea）を探しています。典型的な形状と構成成分の組合せを1つ選んでください。",
+      "options": [
+        "同心円状の層をもつ非石灰化の球状物で、糖蛋白質からなる",
+        "両端の膨らんだ線維状物で、鉄を含む蛋白質に覆われる",
+        "細長い菱形の結晶で、好酸球に由来する",
+        "濃い芯の周囲に粘液が巻き付くらせん状の構造である",
+        "黒色の細かな粒子で、炭粉からなる"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "類澱粉小体は糖蛋白質からなる球状物で、中心を囲むように層が重なります。典型像では石灰化を伴いません。この所見だけで特定の疾患を診断することはできません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "正解です。球形、同心円状の層、糖蛋白質という組合せが合います。"
+        },
+        {
+          "label": "2",
+          "text": "線維を鉄含有蛋白質が覆うのは鉄含有小体です。"
+        },
+        {
+          "label": "3",
+          "text": "好酸球由来の菱形結晶はシャルコー・ライデン結晶です。"
+        },
+        {
+          "label": "4",
+          "text": "粘液が芯を取り巻くのはクルシュマンらせん体です。"
+        },
+        {
+          "label": "5",
+          "text": "炭粉は黒い粒子で、糖蛋白質の層状構造とは異なります。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Lung Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2024/06/Lung-Cyto.pdf",
+          "locator": "Corpora amylacea の形状、石灰化の有無、組成、非特異性を確認。Ferruginous bodies と比較。",
+          "kind": "大学教材（本文確認）"
+        },
+        {
+          "title": "Loyola University Chicago · Pulmonary Pathology, Asthma",
+          "url": "https://www.meddean.luc.edu/lumen/meded/medicine/pulmonar/path/lpath9c.htm",
+          "locator": "Asthma 冒頭の発作後の喀痰所見。らせん体の芯と粘液、結晶の形と好酸球との関連を確認。疾患特異性は問わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "practice-0150",
+      "kind": "practice",
+      "number": 150,
+      "domain": "体腔液・尿・その他",
+      "topic": "胸水のLE細胞とタルト細胞",
+      "title": "胸水のLE細胞とタルト細胞",
+      "prompt": "胸水中で核物質を貪食した細胞を観察しています。古典的なLE細胞とタルト細胞を区別するため、取り込んだ側の細胞を確認しました。LE細胞、タルト細胞の順で適切な組合せを1つ選んでください。",
+      "options": [
+        "マクロファージ・好中球",
+        "好中球・中皮細胞",
+        "好中球・マクロファージ",
+        "中皮細胞・マクロファージ",
+        "リンパ球・好中球"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "取り込まれた核物質に加え、貪食した細胞自身の核を探します。古典的なLE細胞では好中球が、タルト細胞ではマクロファージが核物質を取り込んでいます。所見単独で全身性エリテマトーデスとは確定できません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "貪食した細胞の順序が逆です。"
+        },
+        {
+          "label": "2",
+          "text": "LE細胞の方は合いますが、タルト細胞で核物質を取り込むのはマクロファージです。"
+        },
+        {
+          "label": "3",
+          "text": "正解です。貪食した細胞が好中球かマクロファージかで区別します。"
+        },
+        {
+          "label": "4",
+          "text": "タルト細胞の方は合いますが、古典的なLE細胞では好中球が貪食します。"
+        },
+        {
+          "label": "5",
+          "text": "古典的なLE細胞は好中球で、タルト細胞はマクロファージです。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Effusion Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2020/04/Effusion-Cytology-2.pdf",
+          "locator": "全身性エリテマトーデスに伴う胸膜炎の LE cells と Tart cells の説明で、貪食する細胞種と診断上の限界を確認。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2026-12-31"
     }
   ]
 }
