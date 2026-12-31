@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -11800,6 +11800,281 @@
         }
       ],
       "checkedAt": "2026-12-31"
+    },
+    {
+      "id": "practice-0151",
+      "kind": "practice",
+      "number": 151,
+      "domain": "技術",
+      "topic": "PAS反応で過ヨウ素酸が担う役割",
+      "title": "PAS反応で過ヨウ素酸が担う役割",
+      "prompt": "PAS反応で、シッフ試薬を作用させる前に過ヨウ素酸で処理します。この段階で糖質の一部に生じ、次の発色に関わる官能基を1つ選んでください。",
+      "options": [
+        "アミノ基",
+        "スルホ基",
+        "アルデヒド基",
+        "リン酸基",
+        "チオール基"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "過ヨウ素酸は糖質中の隣り合う水酸基をもつ部分などを酸化し、アルデヒド基を生じさせます。続いてシッフ試薬がこの基と反応すると赤紫色を呈します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "アミノ基の生成を利用して発色させる方法ではありません。"
+        },
+        {
+          "label": "2",
+          "text": "過ヨウ素酸処理でスルホ基を導入する工程はありません。"
+        },
+        {
+          "label": "3",
+          "text": "正解です。酸化によって生じたアルデヒド基が発色の手がかりです。"
+        },
+        {
+          "label": "4",
+          "text": "過ヨウ素酸による酸化は糖のリン酸化とは異なります。"
+        },
+        {
+          "label": "5",
+          "text": "チオール基は硫黄を含む官能基で、ここでシッフ試薬が検出する対象ではありません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Histology Laboratory Manual",
+          "url": "https://www1.columbia.edu/itc/hs/medical/sbpm_histology_2009/histology/histology_stain2.html",
+          "locator": "Periodic Acid Schiff and Hematoxylin の過ヨウ素酸処理で生じる官能基とシッフ試薬の発色を確認。糖質の種類の同定は扱わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "practice-0152",
+      "kind": "practice",
+      "number": 152,
+      "domain": "消化器",
+      "topic": "唾液腺の基底細胞様集塊と硝子様球",
+      "title": "唾液腺の基底細胞様集塊と硝子様球",
+      "prompt": "唾液腺腫瘤の穿刺標本で、細胞質の乏しい基底細胞様の細胞が、境界明瞭な硝子様の基質球を多数取り囲んでいます。次のうち、この像から最も考えやすい腫瘍を1つ選んでください。",
+      "options": [
+        "ワルチン腫瘍",
+        "粘表皮癌",
+        "扁平上皮癌",
+        "オンコサイトーマ",
+        "腺様嚢胞癌"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "腺様嚢胞癌では、基底細胞様の細胞と丸い硝子様基質が特徴的な組合せです。ほかの基底細胞様腫瘍でも似た像を示すため、基質球だけで確定せず周囲の細胞も観察します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "ワルチン腫瘍ではオンコサイトとリンパ球に富む背景に注目します。"
+        },
+        {
+          "label": "2",
+          "text": "粘表皮癌では粘液産生細胞などの上皮成分が手がかりです。"
+        },
+        {
+          "label": "3",
+          "text": "角化を示す異型細胞や角化物が扁平上皮分化の手がかりです。"
+        },
+        {
+          "label": "4",
+          "text": "オンコサイトーマでは好酸性で顆粒状の豊富な細胞質が目立ちます。"
+        },
+        {
+          "label": "5",
+          "text": "正解です。基底細胞様の細胞と多数の硝子様基質球が一致します。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Salivary Gland",
+          "url": "https://schaberg.faculty.ucdavis.edu/salivary-gland/",
+          "locator": "Adenoid cystic carcinoma と Basaloid salivary gland neoplasm の基質球と細胞像を比較。Warthin’s tumor、Oncocytic lesion、悪性疑いの記載も参照。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "practice-0153",
+      "kind": "practice",
+      "number": 153,
+      "domain": "婦人科",
+      "topic": "頸部の修復細胞と核小体",
+      "title": "頸部の修復細胞と核小体",
+      "prompt": "炎症を背景とする子宮頸部標本で、腫大した核と明瞭な核小体をもつ細胞がみられました。典型的な修復像を最も支持する追加所見を1つ選んでください。",
+      "options": [
+        "平面的な集塊で細胞が一方向に流れるように並び、核縁は滑らかである",
+        "核縁の切れ込みが著しく、クロマチンが不均等に分布する",
+        "角化した異型細胞が壊死物質の中に散在する",
+        "複数の核が互いに押し合い、クロマチンが核の辺縁に偏る",
+        "細胞質が極めて乏しく、核細胞質比が著しく高い"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "修復細胞は核小体が目立っても、平面的なシートを作り、細胞が流れるように並びます。核の輪郭は丸みを帯び、クロマチンは淡く繊細です。核小体の大きさだけで判断しないことが重要です。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "正解です。配列の方向性と整った核縁が修復像を支持します。"
+        },
+        {
+          "label": "2",
+          "text": "強い核縁不整とクロマチンの偏りは異形成との鑑別を要します。"
+        },
+        {
+          "label": "3",
+          "text": "壊死を背景とした異型角化細胞では扁平上皮癌などを考えます。"
+        },
+        {
+          "label": "4",
+          "text": "核の圧排とクロマチンの辺縁化はヘルペスによる変化を示唆します。"
+        },
+        {
+          "label": "5",
+          "text": "典型的な修復像では核が大きくても核細胞質比が保たれます。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Cervical Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2025/06/Cervical-cytology.pdf",
+          "locator": "Classic Repair の流れるような配列、核縁、核小体、核細胞質比を確認。HSIL、浸潤を疑う所見、Herpes と比較。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "practice-0154",
+      "kind": "practice",
+      "number": 154,
+      "domain": "呼吸器",
+      "topic": "反応性気管支上皮の集塊辺縁",
+      "title": "反応性気管支上皮の集塊辺縁",
+      "prompt": "肺炎後の気管支擦過標本で核が腫大した乳頭状の上皮集塊を認めます。反応性の線毛円柱上皮を考える際、集塊の腔側で探すと役立つ構造の組合せを1つ選んでください。",
+      "options": [
+        "線維性の軸と毛細血管",
+        "核溝と核内細胞質封入体",
+        "角化真珠と異常角化細胞",
+        "終末板と線毛",
+        "粘液空胞と偏在核"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "炎症に伴って気管支上皮の核が大きくなり、集塊が乳頭状に見えることがあります。腔側の縁をたどり、線毛とその基部の終末板が残っているかを確認します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "線維血管性の軸は乳頭状構造の内部にあるため、腔側の線毛を確認する指標にはなりません。"
+        },
+        {
+          "label": "2",
+          "text": "どちらも核の所見で、細胞表面の構造ではありません。"
+        },
+        {
+          "label": "3",
+          "text": "角化真珠や異常角化は扁平上皮分化に関わる所見です。"
+        },
+        {
+          "label": "4",
+          "text": "正解です。線毛と終末板の残存は反応性変化を考える手がかりです。"
+        },
+        {
+          "label": "5",
+          "text": "粘液空胞と偏在核は杯細胞など粘液を含む細胞でみられます。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Lung Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2024/06/Lung-Cyto.pdf",
+          "locator": "炎症時の Respiratory epithelium の核腫大、乳頭状配列、terminal bars と cilia を確認。線毛のみで悪性を除外しない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "practice-0155",
+      "kind": "practice",
+      "number": 155,
+      "domain": "体腔液・尿・その他",
+      "topic": "体腔液で子宮内膜症を疑う三つの成分",
+      "title": "体腔液で子宮内膜症を疑う三つの成分",
+      "prompt": "骨盤内の腹水に、子宮内膜腺に似た小型の円柱上皮と内膜間質に似た細胞がみられました。子宮内膜症の古典的な三徴を満たすために、さらに探す細胞を1つ選んでください。",
+      "options": [
+        "炭粉を取り込んだマクロファージ",
+        "ヘモジデリンを取り込んだマクロファージ",
+        "核物質を取り込んだ好中球",
+        "線毛をもつ卵管型上皮細胞",
+        "膠原線維の球を覆う中皮細胞"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "子宮内膜症を考える三つの成分は内膜腺、内膜間質、ヘモジデリンを取り込んだマクロファージです。腺と間質の位置関係が分かりにくいときはセルブロックも参考になります。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "炭粉は血液の分解に由来するヘモジデリンとは異なります。"
+        },
+        {
+          "label": "2",
+          "text": "正解です。出血の痕跡を示唆する鉄含有色素に注目します。"
+        },
+        {
+          "label": "3",
+          "text": "核物質を貪食した好中球は古典的なLE細胞の所見です。"
+        },
+        {
+          "label": "4",
+          "text": "卵管型の線毛上皮は異所性卵管上皮を考える手がかりです。"
+        },
+        {
+          "label": "5",
+          "text": "この組合せはコラーゲンボールの構成に合います。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Effusion Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2020/04/Effusion-Cytology-2.pdf",
+          "locator": "Endometriosis の Triad とセルブロックの記載を確認。卵管型上皮、LE cells、Collagen Balls と比較。三徴の各成分だけで確定しない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2027-01-01"
     }
   ]
 }
