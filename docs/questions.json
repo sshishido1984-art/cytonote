@@ -1,6 +1,6 @@
 {
   "version": 5,
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "answerPolicy": "オリジナル予想問題と過去問の独自解答。学会公式の教材ではありません。",
   "questions": [
     {
@@ -12075,6 +12075,281 @@
         }
       ],
       "checkedAt": "2027-01-01"
+    },
+    {
+      "id": "practice-0156",
+      "kind": "practice",
+      "number": 156,
+      "domain": "総論",
+      "topic": "網赤血球を識別する光学信号",
+      "title": "網赤血球を識別する光学信号",
+      "prompt": "アイオワ大学の検査案内に記載された網赤血球の自動計数法では、核酸を染色した細胞をフローサイトメトリーで調べます。細胞を識別する二次元分布の二つの軸を1つ選んでください。",
+      "options": [
+        "前方散乱光と側方散乱光",
+        "前方散乱光と側方蛍光",
+        "側方散乱光と側方蛍光",
+        "前方蛍光と側方散乱光",
+        "前方蛍光と側方蛍光"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        2
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "この方法は前方に散乱する光と、核酸染色によって生じる側方の蛍光を組み合わせて網赤血球を数えます。光を受ける方向と、散乱光か蛍光かを分けて整理しましょう。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "両方が散乱光で、核酸染色に由来する蛍光の軸がありません。"
+        },
+        {
+          "label": "2",
+          "text": "正解です。前方の散乱光と側方の蛍光を使います。"
+        },
+        {
+          "label": "3",
+          "text": "蛍光の方向は合いますが、散乱光は前方で測定します。"
+        },
+        {
+          "label": "4",
+          "text": "散乱光と蛍光を受ける方向が逆です。"
+        },
+        {
+          "label": "5",
+          "text": "二つとも蛍光で、前方散乱光が含まれません。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Iowa · Reticulocyte Count (Automated)",
+          "url": "https://www.healthcare.uiowa.edu/path_handbook/handbook/test1664.html",
+          "locator": "Methodology の Flow Cytometry で核酸染色と二次元分布の両軸を確認。同施設の記載法に限定。",
+          "kind": "大学検査案内（本文確認）"
+        }
+      ],
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "practice-0157",
+      "kind": "practice",
+      "number": 157,
+      "domain": "技術",
+      "topic": "リンタングステン酸ヘマトキシリン染色の色調",
+      "title": "リンタングステン酸ヘマトキシリン染色の色調",
+      "prompt": "コロンビア大学の組織学教材で紹介されたマロリーのリンタングステン酸ヘマトキシリン染色で、星状膠細胞のグリア線維を観察します。グリア線維と膠原線維の色をこの順に1つ選んでください。",
+      "options": [
+        "淡赤色・青色",
+        "青色・黒色",
+        "黒色・淡赤色",
+        "青色・淡赤色",
+        "淡赤色・淡赤色"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        4
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "この教材の処方では星状膠細胞のグリア線維が青く染まり、膠原線維は淡赤色に見えます。青く染まる線維の種類を、膠原線維が青く染まるアザン染色と区別します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "二つの線維の色が逆です。"
+        },
+        {
+          "label": "2",
+          "text": "グリア線維は青色ですが、膠原線維は淡赤色です。"
+        },
+        {
+          "label": "3",
+          "text": "膠原線維は合いますが、グリア線維は青色です。"
+        },
+        {
+          "label": "4",
+          "text": "正解です。グリア線維の青と膠原線維の淡赤色を見分けます。"
+        },
+        {
+          "label": "5",
+          "text": "二つは同色にならず、グリア線維は青色に染まります。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Columbia University · Histology Laboratory Manual",
+          "url": "https://www1.columbia.edu/itc/hs/medical/sbpm_histology_2009/histology/histology_stain2.html",
+          "locator": "Mallory’s phosphotungstic Acid Hematoxylin のグリア線維と膠原線維の色調を確認。Mallory Azan の膠原線維と比較。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "practice-0158",
+      "kind": "practice",
+      "number": 158,
+      "domain": "婦人科",
+      "topic": "頸部標本で放射状に広がる糸状の集塊",
+      "title": "頸部標本で放射状に広がる糸状の集塊",
+      "prompt": "子宮内避妊具を使用している人の頸部標本で、細い糸状の構造が綿球のように絡み、集塊の周辺で放射状に広がっています。形態から最も考えやすいものを1つ選んでください。",
+      "options": [
+        "放線菌様微生物",
+        "腟トリコモナス",
+        "カンジダの仮性菌糸",
+        "クルー細胞",
+        "ヘルペスによる多核細胞"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        1
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "放線菌様微生物では細い糸状の菌体が集まり、辺縁で放射状に伸びる像が手がかりです。避妊具の使用は参考情報であり、使用歴だけで判定することはできません。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "正解です。細い菌体の絡み合いと放射状の配列が一致します。"
+        },
+        {
+          "label": "2",
+          "text": "トリコモナスは卵円形や洋梨形の原虫です。"
+        },
+        {
+          "label": "3",
+          "text": "カンジダの仮性菌糸は比較的太く、酵母型を伴うことがあります。"
+        },
+        {
+          "label": "4",
+          "text": "クルー細胞では扁平上皮細胞の表面を小さな細菌が覆います。"
+        },
+        {
+          "label": "5",
+          "text": "核が互いに圧排される上皮細胞の変化で、糸状の菌体とは異なります。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Cervical Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2025/06/Cervical-cytology.pdf",
+          "locator": "Actinomyces の避妊具との関連、菌体の太さと集塊辺縁を確認。Candida、Trichomonas、Clue Cells、Herpes と比較。菌種の確定は扱わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "practice-0159",
+      "kind": "practice",
+      "number": 159,
+      "domain": "呼吸器",
+      "topic": "呼吸器細胞診で肉芽腫性炎症を読む",
+      "title": "呼吸器細胞診で肉芽腫性炎症を読む",
+      "prompt": "肺病変の標本に、細長くくびれのある核をもつ類上皮組織球の集団と多核巨細胞がみられます。明瞭な壊死はありません。最も適切な解釈を1つ選んでください。",
+      "options": [
+        "壊死がないので感染症を除外する",
+        "多核巨細胞だけで結核と確定する",
+        "核が細長いため腺癌と確定する",
+        "壊死がないのでサルコイドーシスと確定する",
+        "肉芽腫性炎症を考え、感染性と非感染性の両方を鑑別に残す"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        5
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "類上皮組織球と巨細胞の集まりは肉芽腫性炎症の手がかりです。壊死の有無だけでは原因を特定できません。感染症のほか、サルコイドーシスや異物に対する反応なども考えます。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "壊死が見えない標本でも感染症を除外できません。"
+        },
+        {
+          "label": "2",
+          "text": "多核巨細胞は結核以外でも出現します。"
+        },
+        {
+          "label": "3",
+          "text": "細長い核は類上皮組織球にもみられ、腺系の分化を示す根拠にはなりません。"
+        },
+        {
+          "label": "4",
+          "text": "壊死を伴わない肉芽腫はサルコイドーシスに特有ではありません。"
+        },
+        {
+          "label": "5",
+          "text": "正解です。炎症の形態と原因の特定を分けて考えます。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Lung Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2024/06/Lung-Cyto.pdf",
+          "locator": "Granulomatous Inflammation の細胞構成、核形、壊死の有無と鑑別疾患を確認。原因疾患の確定は問わない。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2027-01-02"
+    },
+    {
+      "id": "practice-0160",
+      "kind": "practice",
+      "number": 160,
+      "domain": "体腔液・尿・その他",
+      "topic": "甲状腺穿刺標本の細胞量を集塊ごとに判定する",
+      "title": "甲状腺穿刺標本の細胞量を集塊ごとに判定する",
+      "prompt": "甲状腺穿刺で、細胞量の判定に例外を適用しない標本を比較します。以下は観察に適した濾胞上皮細胞のみを数えた結果です。UC Davisの教材の最低基準を満たすものを1つ選んでください。",
+      "options": [
+        "各12個の集塊が5群",
+        "各9個の集塊が7群",
+        "各10個の集塊が6群",
+        "各15個の集塊が4群",
+        "各10個の集塊が5群と、各5個の集塊が2群"
+      ],
+      "format": "single",
+      "selectCount": 1,
+      "answer": [
+        3
+      ],
+      "status": "researched",
+      "revision": 1,
+      "explanation": "基本の目安は、よく観察できる濾胞上皮細胞を10個以上含む集塊が6群以上です。総細胞数が60個以上でも、一群の細胞数と条件を満たす群の数を別々に確認します。",
+      "optionNotes": [
+        {
+          "label": "1",
+          "text": "合計60個ですが、条件を満たす集塊は5群です。"
+        },
+        {
+          "label": "2",
+          "text": "合計63個でも、各群が9個で一群の最低数に届きません。"
+        },
+        {
+          "label": "3",
+          "text": "正解です。各群10個で、必要な6群がそろっています。"
+        },
+        {
+          "label": "4",
+          "text": "各群の細胞数は十分ですが、集塊は4群です。"
+        },
+        {
+          "label": "5",
+          "text": "各5個の小集塊を足し合わせて一群とは数えません。条件を満たすのは5群です。"
+        }
+      ],
+      "sources": [
+        {
+          "title": "UC Davis · Thyroid Cytology",
+          "url": "https://schaberg.faculty.ucdavis.edu/wp-content/uploads/sites/604/2023/11/Thyroid-Cytology.pdf",
+          "locator": "Adequacy Criteria の濾胞上皮細胞数と集塊数を確認。豊富なコロイドや炎症等の例外を除いた数量条件に限定。",
+          "kind": "大学教材（本文確認）"
+        }
+      ],
+      "checkedAt": "2027-01-02"
     }
   ]
 }
